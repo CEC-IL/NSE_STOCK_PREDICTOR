@@ -1,10 +1,4 @@
-// ------------------------------------------------------------------
-// Data types
-// ------------------------------------------------------------------
-// Each type below mirrors a Pydantic schema in
-// backend/app/schemas/stock.py. TypeScript uses them to check that we
-// only read fields the backend actually sends.
-// If you rename a field in the backend, rename it here too.
+// Each data type below mirrors the Pydantic schema in backend/app/schemas/stock.py.
 
 // One row on the home page table (GET /stocks).
 export type StockSummary = {
@@ -12,15 +6,13 @@ export type StockSummary = {
   name: string;
   sector: string;
   latest_price: number;
-  change_pct: number; // already a percentage, e.g. 2.37 means +2.37%
+  change_pct: number; 
   is_liquid: boolean;
 };
 
-// One trading day of history (GET /stocks/{symbol}/history).
-// "number | null" means the value can be missing, e.g. a 20-day average
-// does not exist for the first 19 days of a stock's history.
+// One trading day of history (GET /stocks/{symbol}/history)
 export type PriceHistoryItem = {
-  date: string; // FastAPI sends dates as text: "2025-10-31"
+  date: string; 
   price: number;
   daily_return: number | null;
   sma_5d: number | null;
@@ -28,7 +20,7 @@ export type PriceHistoryItem = {
   volatility_20d: number | null;
 };
 
-// One reason behind a forecast, e.g. "5-day average is above 20-day".
+// One reason behind a forecast
 export type FeatureDriver = {
   feature_name: string;
   impact: "bullish" | "bearish" | "neutral";
@@ -36,16 +28,14 @@ export type FeatureDriver = {
 };
 
 // The forecast for one stock (GET /predictions/{symbol}).
-// The values in quotes are the only ones the backend can send, so
-// TypeScript will warn us about a typo such as "Up" instead of "UP".
 export type Direction = "UP" | "DOWN" | "UNCHANGED";
 
 export type PredictionResponse = {
   symbol: string;
   target_window: string;
   prediction_direction: Direction;
-  up_probability: number; // 0–100
-  expected_return_range: string; // e.g. "-2.4% to +2.7%"
+  up_probability: number;
+  expected_return_range: string;
   confidence_level: "Low" | "Moderate" | "High";
   top_drivers: FeatureDriver[];
   disclaimer: string;
