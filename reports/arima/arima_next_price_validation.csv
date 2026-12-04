@@ -1,0 +1,3 @@
+model,mae_next_price_ksh,rmse_next_price_ksh,negative_price_predictions
+Zero Return Baseline,1.2042317987698972,6.96389705434641,0
+"ARIMA(1,1,1)",1.4859744730498434,7.472693778455741,0

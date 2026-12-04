@@ -1,0 +1,2 @@
+model,n_estimators,max_depth,min_samples_leaf,mae_return_percentage_points,rmse_return_percentage_points,r2_return,mae_next_price_ksh,rmse_next_price_ksh,negative_price_predictions
+Random Forest Regressor,100,15,10,1.4359424746293334,4.023926505268442,-0.0636209677805879,1.2770564591640874,7.070269196633959,0

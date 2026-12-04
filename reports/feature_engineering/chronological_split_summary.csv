@@ -1,0 +1,4 @@
+split,candidate_records,cross_boundary_records_removed,final_records,unique_stocks,first_observation_date,last_observation_date,first_target_date,last_target_date,mean_next_return_pct,median_next_return_pct
+Train,200499,72,200427,99,2007-01-02,2020-02-27,2007-01-03,2020-02-28,0.5663379089045105,0.0
+Validation,49250,70,49180,73,2020-03-02,2022-12-21,2020-03-03,2022-12-22,0.01351422719524581,0.0
+Test,50709,75,50634,78,2022-12-23,2025-10-29,2022-12-28,2025-10-30,0.11797407045883346,0.0

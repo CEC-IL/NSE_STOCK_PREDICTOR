@@ -1,0 +1,7 @@
+year,source_records,unique_weekend_dates,affected_stocks,records_with_day_price,records_with_adjusted_price,records_with_volume,positive_volume_records,zero_volume_records
+2007,1079,25,53,1079,534,1079,1079,0
+2008,991,24,54,991,399,991,991,0
+2009,1438,25,59,1438,456,1438,1033,405
+2010,1714,29,62,1714,428,1714,1350,364
+2011,1728,29,61,1728,248,1728,1340,388
+2012,1536,24,68,1536,73,1536,1168,368

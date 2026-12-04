@@ -1,0 +1,19 @@
+model,actual_class,predicted_class,count
+XGBoost,Down,Down,10181
+XGBoost,Down,Unchanged,2354
+XGBoost,Down,Up,2537
+XGBoost,Unchanged,Down,4177
+XGBoost,Unchanged,Unchanged,14531
+XGBoost,Unchanged,Up,1196
+XGBoost,Up,Down,8014
+XGBoost,Up,Unchanged,2282
+XGBoost,Up,Up,3908
+Balanced XGBoost,Down,Down,9591
+Balanced XGBoost,Down,Unchanged,2509
+Balanced XGBoost,Down,Up,2972
+Balanced XGBoost,Unchanged,Down,3821
+Balanced XGBoost,Unchanged,Unchanged,14733
+Balanced XGBoost,Unchanged,Up,1350
+Balanced XGBoost,Up,Down,7350
+Balanced XGBoost,Up,Unchanged,2399
+Balanced XGBoost,Up,Up,4455

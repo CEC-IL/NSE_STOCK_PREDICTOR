@@ -1,0 +1,2 @@
+model,best_iteration,n_estimators,max_depth,learning_rate,mae_return_percentage_points,rmse_return_percentage_points,r2_return,mae_next_price_ksh,rmse_next_price_ksh,negative_price_predictions
+XGBoost Regressor,52,500,6,0.05,1.430116219633853,3.9326209299281967,-0.015900052586584,1.2857192653167284,7.152047569764314,0

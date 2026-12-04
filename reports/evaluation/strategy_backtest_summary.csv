@@ -1,0 +1,4 @@
+strategy,total_return_pct,max_drawdown_pct,period_win_rate_pct,rebalance_periods,total_trade_legs,transaction_cost_assumption
+Equal-Weight Buy & Hold (Top 15 Liquid),117.8,-19.25,58.57,140,15,0% (Buy & Hold reference)
+XGBoost 5D Signal Strategy (Gross),176.51,-19.74,65.33,140,230,0% frictionless
+XGBoost 5D Signal Strategy (Net after NSE Costs),-66.79,-68.89,38.67,140,230,1.75% one-way / 3.50% round-trip

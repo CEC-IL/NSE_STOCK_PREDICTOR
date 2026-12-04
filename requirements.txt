@@ -1,9 +1,37 @@
+﻿# Backend API
 fastapi>=0.115.0
-uvicorn>=0.32.0
+uvicorn[standard]>=0.32.0
 pydantic>=2.9.0
 pydantic-settings>=2.5.0
 sqlalchemy>=2.0.35
-pandas>=2.2.0
 python-dotenv>=1.0.1
+
+# Data processing
+pandas>=2.2.0
+numpy
+pyarrow
+
+# Data visualization
+matplotlib
+seaborn
+
+# Machine learning
 joblib>=1.4.2
 scikit-learn>=1.5.0
+xgboost
+statsmodels
+
+# Financial analysis
+ta
+
+# News collection
+requests
+beautifulsoup4
+feedparser
+lxml
+
+# Utilities
+tqdm
+
+# Reporting
+openpyxl

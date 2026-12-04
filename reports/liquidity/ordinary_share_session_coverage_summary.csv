@@ -1,0 +1,82 @@
+code,name,liquidity_class,first_observation_date,last_observation_date,calendar_years_in_observed_history,years_with_observations,years_with_no_observations,years_with_at_least_80pct_full_year_coverage,years_with_at_least_80pct_within_span_coverage,years_with_potential_within_span_gaps,median_full_year_session_coverage_pct,median_within_span_session_coverage_pct
+ABSA,ABSA Bank Kenya Plc,Liquid,2013-01-02,2025-10-31,13,13,0,13,13,0,100.0,100.0
+ACCS,AccessKenya Group,Liquid,2007-01-08,2012-12-31,6,6,0,5,5,1,100.0,100.0
+AMAC,Africa Mega Agricorp Plc,Insufficient Data,2025-01-02,2025-10-31,1,1,0,1,1,0,100.0,100.0
+ARM,Athi River Mining,Insufficient Data,2007-01-02,2025-10-31,19,19,0,19,19,0,100.0,100.0
+BAMB,Bamburi Cement,Liquid,2007-01-02,2025-10-31,19,19,0,19,19,0,100.0,100.0
+BAT,British American Tobacco Kenya,Liquid,2007-01-02,2025-10-31,19,19,0,19,19,0,100.0,100.0
+BAUM,A.Baumann,Illiquid,2007-01-16,2012-12-31,6,6,0,4,4,2,95.95141700404858,95.95141700404858
+BBK,Barclays Bank,Liquid,2007-01-02,2012-12-31,6,6,0,6,6,0,100.0,100.0
+BERG,Crown Berger,Liquid,2007-01-02,2012-12-31,6,6,0,6,6,0,99.79757085020242,99.79757085020242
+BKG,BK Group Plc,Insufficient Data,2018-12-03,2025-10-31,8,8,0,7,8,0,100.0,100.0
+BOC,B.O.C Kenya,Insufficient Data,2009-01-04,2025-10-31,17,17,0,17,17,0,100.0,100.0
+BRIT,British-American Investments,Liquid,2011-01-11,2025-10-31,15,15,0,14,14,1,100.0,100.0
+C&G,Car and General (K),Moderately Liquid,2007-01-02,2012-12-31,6,6,0,4,4,2,96.35627530364373,96.35627530364373
+CABL,E.A.Cables,Liquid,2007-01-02,2025-10-31,19,19,0,19,19,0,100.0,100.0
+CARB,Carbacid Investments,Liquid,2009-01-04,2025-10-31,17,17,0,17,17,0,100.0,100.0
+CFC,CFC Stanbic Holdings,Liquid,2007-01-03,2012-12-31,6,6,0,6,6,0,100.0,100.0
+CFCI,Liberty Kenya Holdings,Liquid,2012-01-02,2012-12-31,1,1,0,1,1,0,100.0,100.0
+CGEN,Car and General (K) Ltd,Insufficient Data,2013-01-02,2025-10-31,13,13,0,13,13,0,100.0,100.0
+CIC,CIC Insurance Group,Liquid,2012-01-02,2025-10-31,14,14,0,14,14,0,100.0,100.0
+CITY,City Trust,Moderately Liquid,2007-01-11,2012-12-31,6,6,0,4,4,2,95.95141700404858,95.95141700404858
+CMC,CMC Holdings,Liquid,2007-01-02,2012-12-31,6,6,0,6,6,0,100.0,100.0
+COOP,Co-operative Bank of Kenya,Liquid,2008-11-13,2025-10-31,18,18,0,17,17,1,100.0,100.0
+CRWN,Crown Paints Kenya Plc,Insufficient Data,2013-01-02,2025-10-31,13,13,0,13,13,0,100.0,100.0
+CTUM,Centum Investment Company Plc,Liquid,2013-01-02,2025-10-31,13,13,0,13,13,0,100.0,100.0
+DCON,Deacons (East Africa) Plc,Insufficient Data,2016-08-02,2025-10-31,10,10,0,9,10,0,100.0,100.0
+DTK,Diamond Trust Bank Kenya,Liquid,2007-01-02,2025-10-31,19,19,0,19,19,0,100.0,100.0
+EABL,East African Breweries,Liquid,2007-01-02,2025-10-31,19,19,0,19,19,0,100.0,100.0
+EGAD,Eaagads,Insufficient Data,2007-01-02,2025-10-31,19,19,0,17,17,2,100.0,100.0
+EQTY,Equity Bank,Liquid,2007-01-02,2025-10-31,19,19,0,19,19,0,100.0,100.0
+EVRD,Eveready East Africa,Liquid,2007-01-02,2025-10-31,19,19,0,19,19,0,100.0,100.0
+FIRE,Sameer Africa,Liquid,2007-01-02,2012-12-31,6,6,0,6,6,0,100.0,100.0
+FTGH,Flame Tree Group Holdings Ltd,Liquid,2014-11-06,2025-10-31,12,12,0,11,12,0,100.0,100.0
+HAFR,Home Afrika Ltd,Liquid,2013-07-15,2025-10-31,13,13,0,12,13,0,100.0,100.0
+HBE,Homeboyz Entertainment Plc,Insufficient Data,2022-01-03,2025-10-31,4,4,0,4,4,0,100.0,100.0
+HFCK,Housing Finance,Liquid,2007-01-02,2025-10-31,19,19,0,19,19,0,100.0,100.0
+ICDC,Centum Investment,Liquid,2007-01-02,2012-12-31,6,6,0,6,6,0,100.0,100.0
+IMH,I & M Holdings Plc,Liquid,2013-06-25,2025-10-31,13,13,0,12,13,0,100.0,100.0
+JUB,Jubilee Holdings,Liquid,2007-01-02,2025-10-31,19,19,0,19,19,0,100.0,100.0
+KAPC,Kapchorua Tea,Insufficient Data,2007-01-02,2025-10-31,19,19,0,17,17,2,100.0,100.0
+KCB,Kenya Commercial Bank,Liquid,2007-01-02,2025-10-31,19,19,0,19,19,0,100.0,100.0
+KEGN,KenGen,Liquid,2007-01-02,2025-10-31,19,19,0,19,19,0,100.0,100.0
+KENO,KenolKobil,Liquid,2007-01-02,2019-10-11,13,13,0,12,13,0,100.0,100.0
+KNRE,Kenya Re-Insurance Corporation,Liquid,2007-01-10,2025-10-31,19,19,0,18,18,1,100.0,100.0
+KPLC,Kenya Power and Lighting,Liquid,2007-01-02,2025-10-31,19,19,0,19,19,0,100.0,100.0
+KQ,Kenya Airways,Insufficient Data,2007-01-02,2025-10-31,19,19,0,19,19,0,100.0,100.0
+KUKZ,Kakuzi,Insufficient Data,2007-01-02,2025-10-31,19,19,0,17,17,2,100.0,100.0
+KURV,Kurwitu Ventures Ltd,Insufficient Data,2014-11-13,2025-10-31,12,12,0,11,12,0,100.0,100.0
+LBTY,Liberty Kenya Holdings Ltd,Liquid,2013-01-02,2025-10-31,13,13,0,13,13,0,100.0,100.0
+LIMT,Limuru Tea,Insufficient Data,2007-03-15,2025-10-31,19,19,0,17,17,2,100.0,100.0
+LKL,Longhorn Kenya,Liquid,2012-01-02,2025-10-31,14,14,0,14,14,0,100.0,100.0
+MASH,Marshalls (E.A.),Illiquid,2007-01-03,2012-12-31,6,6,0,4,4,2,95.95141700404858,95.95141700404858
+MSC,Mumias Sugar,Insufficient Data,2007-01-02,2025-10-31,19,17,2,17,17,0,100.0,100.0
+NBK,National Bank of Kenya,Insufficient Data,2007-01-02,2024-12-31,18,18,0,18,18,0,100.0,100.0
+NBV,Nairobi Business Ventures Ltd,Liquid,2016-06-21,2025-10-31,10,10,0,9,10,0,100.0,100.0
+NCBA,NCBA Group Plc,Liquid,2013-01-02,2025-10-31,13,13,0,13,13,0,100.0,100.0
+NIC,NIC Bank,Liquid,2007-01-02,2012-12-31,6,6,0,6,6,0,100.0,100.0
+NMG,Nation Media Group,Liquid,2007-01-02,2025-10-31,19,19,0,19,19,0,100.0,100.0
+NSE,Nairobi Securities Exchange Plc,Liquid,2014-09-09,2025-10-31,12,12,0,11,12,0,100.0,100.0
+OCH,Olympia Capital Holdings,Liquid,2007-01-02,2025-10-31,19,19,0,19,19,0,100.0,100.0
+ORCH,Kenya Orchards,Insufficient Data,2007-03-12,2024-12-31,18,17,1,16,16,1,100.0,100.0
+PAFR,Pan Africa Insurance Holdings,Liquid,2007-01-02,2012-12-31,6,6,0,5,5,1,97.77327935222672,97.77327935222672
+PORT,E.A.Portland Cement,Insufficient Data,2007-01-02,2025-10-31,19,19,0,17,17,2,100.0,100.0
+REA,Rea Vipingo Plantations,Liquid,2007-01-02,2012-12-31,6,6,0,6,6,0,100.0,100.0
+SASN,Sasini Tea and Coffee,Liquid,2007-01-02,2025-10-31,19,19,0,19,19,0,100.0,100.0
+SBIC,Stanbic Holdings Plc,Liquid,2013-01-02,2025-10-31,13,13,0,13,13,0,100.0,100.0
+SCAN,ScanGroup,Liquid,2007-01-02,2025-10-31,19,19,0,19,19,0,100.0,100.0
+SCBK,Standard Chartered Bank,Liquid,2007-01-02,2025-10-31,19,19,0,19,19,0,100.0,100.0
+SCOM,Safaricom,Liquid,2008-01-07,2025-10-31,18,18,0,17,17,1,100.0,100.0
+SGL,Standard Group,Insufficient Data,2007-01-02,2025-10-31,19,19,0,19,19,0,100.0,100.0
+SKL,Shri Krishana Overseas Plc,Insufficient Data,2025-07-24,2025-10-31,1,1,0,0,1,0,33.17307692307692,100.0
+SLAM,Sanlam Kenya Plc,Insufficient Data,2013-01-02,2025-10-31,13,13,0,13,13,0,100.0,100.0
+SMER,Sameer Africa Plc,Liquid,2013-01-02,2025-10-31,13,13,0,13,13,0,100.0,100.0
+TCL,Trans-Century,Liquid,2011-01-08,2025-10-31,15,15,0,14,14,1,100.0,100.0
+TOTL,Total Kenya,Liquid,2007-01-02,2025-10-31,19,19,0,19,19,0,100.0,100.0
+TPSE,TPS Eastern Africa (Serena),Liquid,2007-01-02,2025-10-31,19,19,0,19,19,0,100.0,100.0
+UCHM,Uchumi Supermarket,Liquid,2009-01-04,2025-10-31,17,17,0,17,17,0,100.0,100.0
+UMME,Umeme Ltd,Insufficient Data,2013-07-31,2025-10-31,13,13,0,12,13,0,100.0,100.0
+UNGA,Unga Group,Insufficient Data,2007-01-02,2025-10-31,19,19,0,19,19,0,100.0,100.0
+UTK,Unilever Tea Kenya,Illiquid,2007-01-02,2012-12-31,6,6,0,4,4,2,95.95141700404858,95.95141700404858
+WTK,Williamson Tea Kenya,Liquid,2007-01-02,2025-10-31,19,19,0,17,17,2,100.0,100.0
+XPRS,Express,Insufficient Data,2007-01-02,2025-10-31,19,19,0,19,19,0,100.0,100.0

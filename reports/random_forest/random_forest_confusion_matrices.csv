@@ -1,0 +1,19 @@
+model,actual_class,predicted_class,count
+Random Forest,Down,Down,9175
+Random Forest,Down,Unchanged,2672
+Random Forest,Down,Up,3225
+Random Forest,Unchanged,Down,3679
+Random Forest,Unchanged,Unchanged,14863
+Random Forest,Unchanged,Up,1362
+Random Forest,Up,Down,6949
+Random Forest,Up,Unchanged,2533
+Random Forest,Up,Up,4722
+Balanced Random Forest,Down,Down,8052
+Balanced Random Forest,Down,Unchanged,3003
+Balanced Random Forest,Down,Up,4017
+Balanced Random Forest,Unchanged,Down,3033
+Balanced Random Forest,Unchanged,Unchanged,15257
+Balanced Random Forest,Unchanged,Up,1614
+Balanced Random Forest,Up,Down,5871
+Balanced Random Forest,Up,Unchanged,2813
+Balanced Random Forest,Up,Up,5520

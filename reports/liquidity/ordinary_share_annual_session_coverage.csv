@@ -1,0 +1,1120 @@
+code,year,market_sessions_in_year,observed_stock_sessions,first_observation_date,last_observation_date,full_year_session_coverage_pct,expected_market_sessions_within_span,missing_market_sessions_within_span,within_span_session_coverage_pct,session_coverage_assessment,name,liquidity_class
+ABSA,2013,247,247,2013-01-02,2013-12-31,100.0,247,0,100.0,Broad full-year representation,ABSA Bank Kenya Plc,Liquid
+ABSA,2014,251,251,2014-01-02,2014-12-31,100.0,251,0,100.0,Broad full-year representation,ABSA Bank Kenya Plc,Liquid
+ABSA,2015,251,251,2015-01-02,2015-12-31,100.0,251,0,100.0,Broad full-year representation,ABSA Bank Kenya Plc,Liquid
+ABSA,2016,248,248,2016-01-04,2016-12-30,100.0,248,0,100.0,Broad full-year representation,ABSA Bank Kenya Plc,Liquid
+ABSA,2017,242,242,2017-01-03,2017-12-29,100.0,242,0,100.0,Broad full-year representation,ABSA Bank Kenya Plc,Liquid
+ABSA,2018,250,250,2018-01-02,2018-12-31,100.0,250,0,100.0,Broad full-year representation,ABSA Bank Kenya Plc,Liquid
+ABSA,2019,250,250,2019-01-02,2019-12-31,100.0,250,0,100.0,Broad full-year representation,ABSA Bank Kenya Plc,Liquid
+ABSA,2020,252,252,2020-01-02,2020-12-31,100.0,252,0,100.0,Broad full-year representation,ABSA Bank Kenya Plc,Liquid
+ABSA,2021,250,250,2021-01-04,2021-12-31,100.0,250,0,100.0,Broad full-year representation,ABSA Bank Kenya Plc,Liquid
+ABSA,2022,246,246,2022-01-03,2022-12-30,100.0,246,0,100.0,Broad full-year representation,ABSA Bank Kenya Plc,Liquid
+ABSA,2023,243,243,2023-01-03,2023-12-29,100.0,243,0,100.0,Broad full-year representation,ABSA Bank Kenya Plc,Liquid
+ABSA,2024,249,249,2024-01-02,2024-12-31,100.0,249,0,100.0,Broad full-year representation,ABSA Bank Kenya Plc,Liquid
+ABSA,2025,208,208,2025-01-02,2025-10-31,100.0,208,0,100.0,Broad full-year representation,ABSA Bank Kenya Plc,Liquid
+ACCS,2007,248,144,2007-01-08,2007-12-24,58.06451612903226,246,102,58.536585365853654,Potential gaps within observed span,AccessKenya Group,Liquid
+ACCS,2008,249,249,2008-01-02,2008-12-31,100.0,249,0,100.0,Broad full-year representation,AccessKenya Group,Liquid
+ACCS,2009,247,247,2009-01-04,2009-12-31,100.0,247,0,100.0,Broad full-year representation,AccessKenya Group,Liquid
+ACCS,2010,253,253,2010-01-02,2010-12-31,100.0,253,0,100.0,Broad full-year representation,AccessKenya Group,Liquid
+ACCS,2011,250,250,2011-01-02,2011-12-30,100.0,250,0,100.0,Broad full-year representation,AccessKenya Group,Liquid
+ACCS,2012,251,251,2012-01-02,2012-12-31,100.0,251,0,100.0,Broad full-year representation,AccessKenya Group,Liquid
+AMAC,2025,208,208,2025-01-02,2025-10-31,100.0,208,0,100.0,Broad full-year representation,Africa Mega Agricorp Plc,Insufficient Data
+ARM,2007,248,248,2007-01-02,2007-12-24,100.0,248,0,100.0,Broad full-year representation,Athi River Mining,Insufficient Data
+ARM,2008,249,247,2008-01-02,2008-12-31,99.19678714859438,249,2,99.19678714859438,Broad full-year representation,Athi River Mining,Insufficient Data
+ARM,2009,247,247,2009-01-04,2009-12-31,100.0,247,0,100.0,Broad full-year representation,Athi River Mining,Insufficient Data
+ARM,2010,253,253,2010-01-02,2010-12-31,100.0,253,0,100.0,Broad full-year representation,Athi River Mining,Insufficient Data
+ARM,2011,250,250,2011-01-02,2011-12-30,100.0,250,0,100.0,Broad full-year representation,Athi River Mining,Insufficient Data
+ARM,2012,251,251,2012-01-02,2012-12-31,100.0,251,0,100.0,Broad full-year representation,Athi River Mining,Insufficient Data
+ARM,2013,247,247,2013-01-02,2013-12-31,100.0,247,0,100.0,Broad full-year representation,Athi River Mining,Insufficient Data
+ARM,2014,251,251,2014-01-02,2014-12-31,100.0,251,0,100.0,Broad full-year representation,Athi River Mining,Insufficient Data
+ARM,2015,251,251,2015-01-02,2015-12-31,100.0,251,0,100.0,Broad full-year representation,Athi River Mining,Insufficient Data
+ARM,2016,248,248,2016-01-04,2016-12-30,100.0,248,0,100.0,Broad full-year representation,Athi River Mining,Insufficient Data
+ARM,2017,242,242,2017-01-03,2017-12-29,100.0,242,0,100.0,Broad full-year representation,Athi River Mining,Insufficient Data
+ARM,2018,250,250,2018-01-02,2018-12-31,100.0,250,0,100.0,Broad full-year representation,Athi River Mining,Insufficient Data
+ARM,2019,250,250,2019-01-02,2019-12-31,100.0,250,0,100.0,Broad full-year representation,Athi River Mining,Insufficient Data
+ARM,2020,252,252,2020-01-02,2020-12-31,100.0,252,0,100.0,Broad full-year representation,Athi River Mining,Insufficient Data
+ARM,2021,250,250,2021-01-04,2021-12-31,100.0,250,0,100.0,Broad full-year representation,Athi River Mining,Insufficient Data
+ARM,2022,246,246,2022-01-03,2022-12-30,100.0,246,0,100.0,Broad full-year representation,Athi River Mining,Insufficient Data
+ARM,2023,243,243,2023-01-03,2023-12-29,100.0,243,0,100.0,Broad full-year representation,Athi River Mining,Insufficient Data
+ARM,2024,249,249,2024-01-02,2024-12-31,100.0,249,0,100.0,Broad full-year representation,Athi River Mining,Insufficient Data
+ARM,2025,208,208,2025-01-02,2025-10-31,100.0,208,0,100.0,Broad full-year representation,Athi River Mining,Insufficient Data
+BAMB,2007,248,238,2007-01-02,2007-12-24,95.96774193548387,248,10,95.96774193548387,Broad full-year representation,Bamburi Cement,Liquid
+BAMB,2008,249,217,2008-01-02,2008-12-30,87.14859437751004,248,31,87.5,Broad full-year representation,Bamburi Cement,Liquid
+BAMB,2009,247,244,2009-01-04,2009-12-31,98.78542510121457,247,3,98.78542510121457,Broad full-year representation,Bamburi Cement,Liquid
+BAMB,2010,253,253,2010-01-02,2010-12-31,100.0,253,0,100.0,Broad full-year representation,Bamburi Cement,Liquid
+BAMB,2011,250,250,2011-01-02,2011-12-30,100.0,250,0,100.0,Broad full-year representation,Bamburi Cement,Liquid
+BAMB,2012,251,251,2012-01-02,2012-12-31,100.0,251,0,100.0,Broad full-year representation,Bamburi Cement,Liquid
+BAMB,2013,247,247,2013-01-02,2013-12-31,100.0,247,0,100.0,Broad full-year representation,Bamburi Cement,Liquid
+BAMB,2014,251,251,2014-01-02,2014-12-31,100.0,251,0,100.0,Broad full-year representation,Bamburi Cement,Liquid
+BAMB,2015,251,251,2015-01-02,2015-12-31,100.0,251,0,100.0,Broad full-year representation,Bamburi Cement,Liquid
+BAMB,2016,248,248,2016-01-04,2016-12-30,100.0,248,0,100.0,Broad full-year representation,Bamburi Cement,Liquid
+BAMB,2017,242,242,2017-01-03,2017-12-29,100.0,242,0,100.0,Broad full-year representation,Bamburi Cement,Liquid
+BAMB,2018,250,250,2018-01-02,2018-12-31,100.0,250,0,100.0,Broad full-year representation,Bamburi Cement,Liquid
+BAMB,2019,250,250,2019-01-02,2019-12-31,100.0,250,0,100.0,Broad full-year representation,Bamburi Cement,Liquid
+BAMB,2020,252,252,2020-01-02,2020-12-31,100.0,252,0,100.0,Broad full-year representation,Bamburi Cement,Liquid
+BAMB,2021,250,250,2021-01-04,2021-12-31,100.0,250,0,100.0,Broad full-year representation,Bamburi Cement,Liquid
+BAMB,2022,246,246,2022-01-03,2022-12-30,100.0,246,0,100.0,Broad full-year representation,Bamburi Cement,Liquid
+BAMB,2023,243,243,2023-01-03,2023-12-29,100.0,243,0,100.0,Broad full-year representation,Bamburi Cement,Liquid
+BAMB,2024,249,249,2024-01-02,2024-12-31,100.0,249,0,100.0,Broad full-year representation,Bamburi Cement,Liquid
+BAMB,2025,208,208,2025-01-02,2025-10-31,100.0,208,0,100.0,Broad full-year representation,Bamburi Cement,Liquid
+BAT,2007,248,245,2007-01-02,2007-12-24,98.79032258064517,248,3,98.79032258064517,Broad full-year representation,British American Tobacco Kenya,Liquid
+BAT,2008,249,240,2008-01-02,2008-12-31,96.3855421686747,249,9,96.3855421686747,Broad full-year representation,British American Tobacco Kenya,Liquid
+BAT,2009,247,245,2009-01-04,2009-12-31,99.19028340080972,247,2,99.19028340080972,Broad full-year representation,British American Tobacco Kenya,Liquid
+BAT,2010,253,253,2010-01-02,2010-12-31,100.0,253,0,100.0,Broad full-year representation,British American Tobacco Kenya,Liquid
+BAT,2011,250,250,2011-01-02,2011-12-30,100.0,250,0,100.0,Broad full-year representation,British American Tobacco Kenya,Liquid
+BAT,2012,251,251,2012-01-02,2012-12-31,100.0,251,0,100.0,Broad full-year representation,British American Tobacco Kenya,Liquid
+BAT,2013,247,247,2013-01-02,2013-12-31,100.0,247,0,100.0,Broad full-year representation,British American Tobacco Kenya,Liquid
+BAT,2014,251,251,2014-01-02,2014-12-31,100.0,251,0,100.0,Broad full-year representation,British American Tobacco Kenya,Liquid
+BAT,2015,251,251,2015-01-02,2015-12-31,100.0,251,0,100.0,Broad full-year representation,British American Tobacco Kenya,Liquid
+BAT,2016,248,248,2016-01-04,2016-12-30,100.0,248,0,100.0,Broad full-year representation,British American Tobacco Kenya,Liquid
+BAT,2017,242,242,2017-01-03,2017-12-29,100.0,242,0,100.0,Broad full-year representation,British American Tobacco Kenya,Liquid
+BAT,2018,250,250,2018-01-02,2018-12-31,100.0,250,0,100.0,Broad full-year representation,British American Tobacco Kenya,Liquid
+BAT,2019,250,250,2019-01-02,2019-12-31,100.0,250,0,100.0,Broad full-year representation,British American Tobacco Kenya,Liquid
+BAT,2020,252,252,2020-01-02,2020-12-31,100.0,252,0,100.0,Broad full-year representation,British American Tobacco Kenya,Liquid
+BAT,2021,250,250,2021-01-04,2021-12-31,100.0,250,0,100.0,Broad full-year representation,British American Tobacco Kenya,Liquid
+BAT,2022,246,246,2022-01-03,2022-12-30,100.0,246,0,100.0,Broad full-year representation,British American Tobacco Kenya,Liquid
+BAT,2023,243,243,2023-01-03,2023-12-29,100.0,243,0,100.0,Broad full-year representation,British American Tobacco Kenya,Liquid
+BAT,2024,249,249,2024-01-02,2024-12-31,100.0,249,0,100.0,Broad full-year representation,British American Tobacco Kenya,Liquid
+BAT,2025,208,208,2025-01-02,2025-10-31,100.0,208,0,100.0,Broad full-year representation,British American Tobacco Kenya,Liquid
+BAUM,2007,248,16,2007-01-16,2007-12-24,6.451612903225806,242,226,6.6115702479338845,Potential gaps within observed span,A.Baumann,Illiquid
+BAUM,2008,249,26,2008-01-02,2008-10-03,10.441767068273093,189,163,13.756613756613756,Potential gaps within observed span,A.Baumann,Illiquid
+BAUM,2009,247,227,2009-01-04,2009-12-31,91.90283400809717,247,20,91.90283400809717,Broad full-year representation,A.Baumann,Illiquid
+BAUM,2010,253,253,2010-01-02,2010-12-31,100.0,253,0,100.0,Broad full-year representation,A.Baumann,Illiquid
+BAUM,2011,250,250,2011-01-02,2011-12-30,100.0,250,0,100.0,Broad full-year representation,A.Baumann,Illiquid
+BAUM,2012,251,251,2012-01-02,2012-12-31,100.0,251,0,100.0,Broad full-year representation,A.Baumann,Illiquid
+BBK,2007,248,248,2007-01-02,2007-12-24,100.0,248,0,100.0,Broad full-year representation,Barclays Bank,Liquid
+BBK,2008,249,248,2008-01-02,2008-12-31,99.59839357429718,249,1,99.59839357429718,Broad full-year representation,Barclays Bank,Liquid
+BBK,2009,247,247,2009-01-04,2009-12-31,100.0,247,0,100.0,Broad full-year representation,Barclays Bank,Liquid
+BBK,2010,253,253,2010-01-02,2010-12-31,100.0,253,0,100.0,Broad full-year representation,Barclays Bank,Liquid
+BBK,2011,250,250,2011-01-02,2011-12-30,100.0,250,0,100.0,Broad full-year representation,Barclays Bank,Liquid
+BBK,2012,251,251,2012-01-02,2012-12-31,100.0,251,0,100.0,Broad full-year representation,Barclays Bank,Liquid
+BERG,2007,248,236,2007-01-02,2007-12-24,95.16129032258065,248,12,95.16129032258065,Broad full-year representation,Crown Berger,Liquid
+BERG,2008,249,226,2008-01-04,2008-12-31,90.76305220883533,248,22,91.12903225806451,Broad full-year representation,Crown Berger,Liquid
+BERG,2009,247,246,2009-01-04,2009-12-31,99.59514170040485,247,1,99.59514170040485,Broad full-year representation,Crown Berger,Liquid
+BERG,2010,253,253,2010-01-02,2010-12-31,100.0,253,0,100.0,Broad full-year representation,Crown Berger,Liquid
+BERG,2011,250,250,2011-01-02,2011-12-30,100.0,250,0,100.0,Broad full-year representation,Crown Berger,Liquid
+BERG,2012,251,251,2012-01-02,2012-12-31,100.0,251,0,100.0,Broad full-year representation,Crown Berger,Liquid
+BKG,2018,250,18,2018-12-03,2018-12-31,7.199999999999999,18,0,100.0,Partial-year history with good within-span coverage,BK Group Plc,Insufficient Data
+BKG,2019,250,250,2019-01-02,2019-12-31,100.0,250,0,100.0,Broad full-year representation,BK Group Plc,Insufficient Data
+BKG,2020,252,252,2020-01-02,2020-12-31,100.0,252,0,100.0,Broad full-year representation,BK Group Plc,Insufficient Data
+BKG,2021,250,250,2021-01-04,2021-12-31,100.0,250,0,100.0,Broad full-year representation,BK Group Plc,Insufficient Data
+BKG,2022,246,246,2022-01-03,2022-12-30,100.0,246,0,100.0,Broad full-year representation,BK Group Plc,Insufficient Data
+BKG,2023,243,243,2023-01-03,2023-12-29,100.0,243,0,100.0,Broad full-year representation,BK Group Plc,Insufficient Data
+BKG,2024,249,249,2024-01-02,2024-12-31,100.0,249,0,100.0,Broad full-year representation,BK Group Plc,Insufficient Data
+BKG,2025,208,208,2025-01-02,2025-10-31,100.0,208,0,100.0,Broad full-year representation,BK Group Plc,Insufficient Data
+BOC,2009,247,227,2009-01-04,2009-12-31,91.90283400809717,247,20,91.90283400809717,Broad full-year representation,B.O.C Kenya,Insufficient Data
+BOC,2010,253,253,2010-01-02,2010-12-31,100.0,253,0,100.0,Broad full-year representation,B.O.C Kenya,Insufficient Data
+BOC,2011,250,250,2011-01-02,2011-12-30,100.0,250,0,100.0,Broad full-year representation,B.O.C Kenya,Insufficient Data
+BOC,2012,251,251,2012-01-02,2012-12-31,100.0,251,0,100.0,Broad full-year representation,B.O.C Kenya,Insufficient Data
+BOC,2013,247,247,2013-01-02,2013-12-31,100.0,247,0,100.0,Broad full-year representation,B.O.C Kenya,Insufficient Data
+BOC,2014,251,251,2014-01-02,2014-12-31,100.0,251,0,100.0,Broad full-year representation,B.O.C Kenya,Insufficient Data
+BOC,2015,251,251,2015-01-02,2015-12-31,100.0,251,0,100.0,Broad full-year representation,B.O.C Kenya,Insufficient Data
+BOC,2016,248,248,2016-01-04,2016-12-30,100.0,248,0,100.0,Broad full-year representation,B.O.C Kenya,Insufficient Data
+BOC,2017,242,242,2017-01-03,2017-12-29,100.0,242,0,100.0,Broad full-year representation,B.O.C Kenya,Insufficient Data
+BOC,2018,250,250,2018-01-02,2018-12-31,100.0,250,0,100.0,Broad full-year representation,B.O.C Kenya,Insufficient Data
+BOC,2019,250,250,2019-01-02,2019-12-31,100.0,250,0,100.0,Broad full-year representation,B.O.C Kenya,Insufficient Data
+BOC,2020,252,252,2020-01-02,2020-12-31,100.0,252,0,100.0,Broad full-year representation,B.O.C Kenya,Insufficient Data
+BOC,2021,250,250,2021-01-04,2021-12-31,100.0,250,0,100.0,Broad full-year representation,B.O.C Kenya,Insufficient Data
+BOC,2022,246,246,2022-01-03,2022-12-30,100.0,246,0,100.0,Broad full-year representation,B.O.C Kenya,Insufficient Data
+BOC,2023,243,243,2023-01-03,2023-12-29,100.0,243,0,100.0,Broad full-year representation,B.O.C Kenya,Insufficient Data
+BOC,2024,249,249,2024-01-02,2024-12-31,100.0,249,0,100.0,Broad full-year representation,B.O.C Kenya,Insufficient Data
+BOC,2025,208,208,2025-01-02,2025-10-31,100.0,208,0,100.0,Broad full-year representation,B.O.C Kenya,Insufficient Data
+BRIT,2011,250,78,2011-01-11,2011-12-30,31.2,244,166,31.967213114754102,Potential gaps within observed span,British-American Investments,Liquid
+BRIT,2012,251,251,2012-01-02,2012-12-31,100.0,251,0,100.0,Broad full-year representation,British-American Investments,Liquid
+BRIT,2013,247,247,2013-01-02,2013-12-31,100.0,247,0,100.0,Broad full-year representation,British-American Investments,Liquid
+BRIT,2014,251,251,2014-01-02,2014-12-31,100.0,251,0,100.0,Broad full-year representation,British-American Investments,Liquid
+BRIT,2015,251,251,2015-01-02,2015-12-31,100.0,251,0,100.0,Broad full-year representation,British-American Investments,Liquid
+BRIT,2016,248,248,2016-01-04,2016-12-30,100.0,248,0,100.0,Broad full-year representation,British-American Investments,Liquid
+BRIT,2017,242,242,2017-01-03,2017-12-29,100.0,242,0,100.0,Broad full-year representation,British-American Investments,Liquid
+BRIT,2018,250,250,2018-01-02,2018-12-31,100.0,250,0,100.0,Broad full-year representation,British-American Investments,Liquid
+BRIT,2019,250,250,2019-01-02,2019-12-31,100.0,250,0,100.0,Broad full-year representation,British-American Investments,Liquid
+BRIT,2020,252,252,2020-01-02,2020-12-31,100.0,252,0,100.0,Broad full-year representation,British-American Investments,Liquid
+BRIT,2021,250,250,2021-01-04,2021-12-31,100.0,250,0,100.0,Broad full-year representation,British-American Investments,Liquid
+BRIT,2022,246,246,2022-01-03,2022-12-30,100.0,246,0,100.0,Broad full-year representation,British-American Investments,Liquid
+BRIT,2023,243,243,2023-01-03,2023-12-29,100.0,243,0,100.0,Broad full-year representation,British-American Investments,Liquid
+BRIT,2024,249,249,2024-01-02,2024-12-31,100.0,249,0,100.0,Broad full-year representation,British-American Investments,Liquid
+BRIT,2025,208,208,2025-01-02,2025-10-31,100.0,208,0,100.0,Broad full-year representation,British-American Investments,Liquid
+C&G,2007,248,149,2007-01-02,2007-12-24,60.08064516129033,248,99,60.08064516129033,Potential gaps within observed span,Car and General (K),Moderately Liquid
+C&G,2008,249,149,2008-01-07,2008-12-31,59.83935742971887,247,98,60.32388663967612,Potential gaps within observed span,Car and General (K),Moderately Liquid
+C&G,2009,247,229,2009-01-04,2009-12-31,92.71255060728745,247,18,92.71255060728745,Broad full-year representation,Car and General (K),Moderately Liquid
+C&G,2010,253,253,2010-01-02,2010-12-31,100.0,253,0,100.0,Broad full-year representation,Car and General (K),Moderately Liquid
+C&G,2011,250,250,2011-01-02,2011-12-30,100.0,250,0,100.0,Broad full-year representation,Car and General (K),Moderately Liquid
+C&G,2012,251,251,2012-01-02,2012-12-31,100.0,251,0,100.0,Broad full-year representation,Car and General (K),Moderately Liquid
+CABL,2007,248,248,2007-01-02,2007-12-24,100.0,248,0,100.0,Broad full-year representation,E.A.Cables,Liquid
+CABL,2008,249,248,2008-01-02,2008-12-31,99.59839357429718,249,1,99.59839357429718,Broad full-year representation,E.A.Cables,Liquid
+CABL,2009,247,247,2009-01-04,2009-12-31,100.0,247,0,100.0,Broad full-year representation,E.A.Cables,Liquid
+CABL,2010,253,253,2010-01-02,2010-12-31,100.0,253,0,100.0,Broad full-year representation,E.A.Cables,Liquid
+CABL,2011,250,250,2011-01-02,2011-12-30,100.0,250,0,100.0,Broad full-year representation,E.A.Cables,Liquid
+CABL,2012,251,251,2012-01-02,2012-12-31,100.0,251,0,100.0,Broad full-year representation,E.A.Cables,Liquid
+CABL,2013,247,247,2013-01-02,2013-12-31,100.0,247,0,100.0,Broad full-year representation,E.A.Cables,Liquid
+CABL,2014,251,251,2014-01-02,2014-12-31,100.0,251,0,100.0,Broad full-year representation,E.A.Cables,Liquid
+CABL,2015,251,251,2015-01-02,2015-12-31,100.0,251,0,100.0,Broad full-year representation,E.A.Cables,Liquid
+CABL,2016,248,248,2016-01-04,2016-12-30,100.0,248,0,100.0,Broad full-year representation,E.A.Cables,Liquid
+CABL,2017,242,242,2017-01-03,2017-12-29,100.0,242,0,100.0,Broad full-year representation,E.A.Cables,Liquid
+CABL,2018,250,250,2018-01-02,2018-12-31,100.0,250,0,100.0,Broad full-year representation,E.A.Cables,Liquid
+CABL,2019,250,250,2019-01-02,2019-12-31,100.0,250,0,100.0,Broad full-year representation,E.A.Cables,Liquid
+CABL,2020,252,252,2020-01-02,2020-12-31,100.0,252,0,100.0,Broad full-year representation,E.A.Cables,Liquid
+CABL,2021,250,250,2021-01-04,2021-12-31,100.0,250,0,100.0,Broad full-year representation,E.A.Cables,Liquid
+CABL,2022,246,246,2022-01-03,2022-12-30,100.0,246,0,100.0,Broad full-year representation,E.A.Cables,Liquid
+CABL,2023,243,243,2023-01-03,2023-12-29,100.0,243,0,100.0,Broad full-year representation,E.A.Cables,Liquid
+CABL,2024,249,249,2024-01-02,2024-12-31,100.0,249,0,100.0,Broad full-year representation,E.A.Cables,Liquid
+CABL,2025,208,208,2025-01-02,2025-10-31,100.0,208,0,100.0,Broad full-year representation,E.A.Cables,Liquid
+CARB,2009,247,227,2009-01-04,2009-12-31,91.90283400809717,247,20,91.90283400809717,Broad full-year representation,Carbacid Investments,Liquid
+CARB,2010,253,253,2010-01-02,2010-12-31,100.0,253,0,100.0,Broad full-year representation,Carbacid Investments,Liquid
+CARB,2011,250,250,2011-01-02,2011-12-30,100.0,250,0,100.0,Broad full-year representation,Carbacid Investments,Liquid
+CARB,2012,251,251,2012-01-02,2012-12-31,100.0,251,0,100.0,Broad full-year representation,Carbacid Investments,Liquid
+CARB,2013,247,247,2013-01-02,2013-12-31,100.0,247,0,100.0,Broad full-year representation,Carbacid Investments,Liquid
+CARB,2014,251,251,2014-01-02,2014-12-31,100.0,251,0,100.0,Broad full-year representation,Carbacid Investments,Liquid
+CARB,2015,251,251,2015-01-02,2015-12-31,100.0,251,0,100.0,Broad full-year representation,Carbacid Investments,Liquid
+CARB,2016,248,248,2016-01-04,2016-12-30,100.0,248,0,100.0,Broad full-year representation,Carbacid Investments,Liquid
+CARB,2017,242,242,2017-01-03,2017-12-29,100.0,242,0,100.0,Broad full-year representation,Carbacid Investments,Liquid
+CARB,2018,250,250,2018-01-02,2018-12-31,100.0,250,0,100.0,Broad full-year representation,Carbacid Investments,Liquid
+CARB,2019,250,250,2019-01-02,2019-12-31,100.0,250,0,100.0,Broad full-year representation,Carbacid Investments,Liquid
+CARB,2020,252,252,2020-01-02,2020-12-31,100.0,252,0,100.0,Broad full-year representation,Carbacid Investments,Liquid
+CARB,2021,250,250,2021-01-04,2021-12-31,100.0,250,0,100.0,Broad full-year representation,Carbacid Investments,Liquid
+CARB,2022,246,246,2022-01-03,2022-12-30,100.0,246,0,100.0,Broad full-year representation,Carbacid Investments,Liquid
+CARB,2023,243,243,2023-01-03,2023-12-29,100.0,243,0,100.0,Broad full-year representation,Carbacid Investments,Liquid
+CARB,2024,249,249,2024-01-02,2024-12-31,100.0,249,0,100.0,Broad full-year representation,Carbacid Investments,Liquid
+CARB,2025,208,208,2025-01-02,2025-10-31,100.0,208,0,100.0,Broad full-year representation,Carbacid Investments,Liquid
+CFC,2007,248,242,2007-01-03,2007-12-24,97.58064516129032,247,5,97.97570850202429,Broad full-year representation,CFC Stanbic Holdings,Liquid
+CFC,2008,249,243,2008-01-02,2008-12-31,97.59036144578313,249,6,97.59036144578313,Broad full-year representation,CFC Stanbic Holdings,Liquid
+CFC,2009,247,247,2009-01-04,2009-12-31,100.0,247,0,100.0,Broad full-year representation,CFC Stanbic Holdings,Liquid
+CFC,2010,253,253,2010-01-02,2010-12-31,100.0,253,0,100.0,Broad full-year representation,CFC Stanbic Holdings,Liquid
+CFC,2011,250,250,2011-01-02,2011-12-30,100.0,250,0,100.0,Broad full-year representation,CFC Stanbic Holdings,Liquid
+CFC,2012,251,251,2012-01-02,2012-12-31,100.0,251,0,100.0,Broad full-year representation,CFC Stanbic Holdings,Liquid
+CFCI,2012,251,251,2012-01-02,2012-12-31,100.0,251,0,100.0,Broad full-year representation,Liberty Kenya Holdings,Liquid
+CGEN,2013,247,247,2013-01-02,2013-12-31,100.0,247,0,100.0,Broad full-year representation,Car and General (K) Ltd,Insufficient Data
+CGEN,2014,251,251,2014-01-02,2014-12-31,100.0,251,0,100.0,Broad full-year representation,Car and General (K) Ltd,Insufficient Data
+CGEN,2015,251,251,2015-01-02,2015-12-31,100.0,251,0,100.0,Broad full-year representation,Car and General (K) Ltd,Insufficient Data
+CGEN,2016,248,248,2016-01-04,2016-12-30,100.0,248,0,100.0,Broad full-year representation,Car and General (K) Ltd,Insufficient Data
+CGEN,2017,242,242,2017-01-03,2017-12-29,100.0,242,0,100.0,Broad full-year representation,Car and General (K) Ltd,Insufficient Data
+CGEN,2018,250,250,2018-01-02,2018-12-31,100.0,250,0,100.0,Broad full-year representation,Car and General (K) Ltd,Insufficient Data
+CGEN,2019,250,250,2019-01-02,2019-12-31,100.0,250,0,100.0,Broad full-year representation,Car and General (K) Ltd,Insufficient Data
+CGEN,2020,252,252,2020-01-02,2020-12-31,100.0,252,0,100.0,Broad full-year representation,Car and General (K) Ltd,Insufficient Data
+CGEN,2021,250,250,2021-01-04,2021-12-31,100.0,250,0,100.0,Broad full-year representation,Car and General (K) Ltd,Insufficient Data
+CGEN,2022,246,246,2022-01-03,2022-12-30,100.0,246,0,100.0,Broad full-year representation,Car and General (K) Ltd,Insufficient Data
+CGEN,2023,243,243,2023-01-03,2023-12-29,100.0,243,0,100.0,Broad full-year representation,Car and General (K) Ltd,Insufficient Data
+CGEN,2024,249,249,2024-01-02,2024-12-31,100.0,249,0,100.0,Broad full-year representation,Car and General (K) Ltd,Insufficient Data
+CGEN,2025,208,208,2025-01-02,2025-10-31,100.0,208,0,100.0,Broad full-year representation,Car and General (K) Ltd,Insufficient Data
+CIC,2012,251,211,2012-01-02,2012-12-31,84.06374501992032,251,40,84.06374501992032,Broad full-year representation,CIC Insurance Group,Liquid
+CIC,2013,247,247,2013-01-02,2013-12-31,100.0,247,0,100.0,Broad full-year representation,CIC Insurance Group,Liquid
+CIC,2014,251,251,2014-01-02,2014-12-31,100.0,251,0,100.0,Broad full-year representation,CIC Insurance Group,Liquid
+CIC,2015,251,251,2015-01-02,2015-12-31,100.0,251,0,100.0,Broad full-year representation,CIC Insurance Group,Liquid
+CIC,2016,248,248,2016-01-04,2016-12-30,100.0,248,0,100.0,Broad full-year representation,CIC Insurance Group,Liquid
+CIC,2017,242,242,2017-01-03,2017-12-29,100.0,242,0,100.0,Broad full-year representation,CIC Insurance Group,Liquid
+CIC,2018,250,250,2018-01-02,2018-12-31,100.0,250,0,100.0,Broad full-year representation,CIC Insurance Group,Liquid
+CIC,2019,250,250,2019-01-02,2019-12-31,100.0,250,0,100.0,Broad full-year representation,CIC Insurance Group,Liquid
+CIC,2020,252,252,2020-01-02,2020-12-31,100.0,252,0,100.0,Broad full-year representation,CIC Insurance Group,Liquid
+CIC,2021,250,250,2021-01-04,2021-12-31,100.0,250,0,100.0,Broad full-year representation,CIC Insurance Group,Liquid
+CIC,2022,246,246,2022-01-03,2022-12-30,100.0,246,0,100.0,Broad full-year representation,CIC Insurance Group,Liquid
+CIC,2023,243,243,2023-01-03,2023-12-29,100.0,243,0,100.0,Broad full-year representation,CIC Insurance Group,Liquid
+CIC,2024,249,249,2024-01-02,2024-12-31,100.0,249,0,100.0,Broad full-year representation,CIC Insurance Group,Liquid
+CIC,2025,208,208,2025-01-02,2025-10-31,100.0,208,0,100.0,Broad full-year representation,CIC Insurance Group,Liquid
+CITY,2007,248,104,2007-01-11,2007-12-24,41.935483870967744,244,140,42.62295081967213,Potential gaps within observed span,City Trust,Moderately Liquid
+CITY,2008,249,53,2008-01-02,2008-12-29,21.285140562248998,247,194,21.45748987854251,Potential gaps within observed span,City Trust,Moderately Liquid
+CITY,2009,247,227,2009-01-04,2009-12-31,91.90283400809717,247,20,91.90283400809717,Broad full-year representation,City Trust,Moderately Liquid
+CITY,2010,253,253,2010-01-02,2010-12-31,100.0,253,0,100.0,Broad full-year representation,City Trust,Moderately Liquid
+CITY,2011,250,250,2011-01-02,2011-12-30,100.0,250,0,100.0,Broad full-year representation,City Trust,Moderately Liquid
+CITY,2012,251,251,2012-01-02,2012-12-31,100.0,251,0,100.0,Broad full-year representation,City Trust,Moderately Liquid
+CMC,2007,248,248,2007-01-02,2007-12-24,100.0,248,0,100.0,Broad full-year representation,CMC Holdings,Liquid
+CMC,2008,249,248,2008-01-02,2008-12-31,99.59839357429718,249,1,99.59839357429718,Broad full-year representation,CMC Holdings,Liquid
+CMC,2009,247,247,2009-01-04,2009-12-31,100.0,247,0,100.0,Broad full-year representation,CMC Holdings,Liquid
+CMC,2010,253,253,2010-01-02,2010-12-31,100.0,253,0,100.0,Broad full-year representation,CMC Holdings,Liquid
+CMC,2011,250,250,2011-01-02,2011-12-30,100.0,250,0,100.0,Broad full-year representation,CMC Holdings,Liquid
+CMC,2012,251,251,2012-01-02,2012-12-31,100.0,251,0,100.0,Broad full-year representation,CMC Holdings,Liquid
+COOP,2008,249,7,2008-11-13,2008-12-31,2.8112449799196786,30,23,23.333333333333332,Potential gaps within observed span,Co-operative Bank of Kenya,Liquid
+COOP,2009,247,247,2009-01-04,2009-12-31,100.0,247,0,100.0,Broad full-year representation,Co-operative Bank of Kenya,Liquid
+COOP,2010,253,253,2010-01-02,2010-12-31,100.0,253,0,100.0,Broad full-year representation,Co-operative Bank of Kenya,Liquid
+COOP,2011,250,250,2011-01-02,2011-12-30,100.0,250,0,100.0,Broad full-year representation,Co-operative Bank of Kenya,Liquid
+COOP,2012,251,251,2012-01-02,2012-12-31,100.0,251,0,100.0,Broad full-year representation,Co-operative Bank of Kenya,Liquid
+COOP,2013,247,247,2013-01-02,2013-12-31,100.0,247,0,100.0,Broad full-year representation,Co-operative Bank of Kenya,Liquid
+COOP,2014,251,251,2014-01-02,2014-12-31,100.0,251,0,100.0,Broad full-year representation,Co-operative Bank of Kenya,Liquid
+COOP,2015,251,251,2015-01-02,2015-12-31,100.0,251,0,100.0,Broad full-year representation,Co-operative Bank of Kenya,Liquid
+COOP,2016,248,248,2016-01-04,2016-12-30,100.0,248,0,100.0,Broad full-year representation,Co-operative Bank of Kenya,Liquid
+COOP,2017,242,242,2017-01-03,2017-12-29,100.0,242,0,100.0,Broad full-year representation,Co-operative Bank of Kenya,Liquid
+COOP,2018,250,250,2018-01-02,2018-12-31,100.0,250,0,100.0,Broad full-year representation,Co-operative Bank of Kenya,Liquid
+COOP,2019,250,250,2019-01-02,2019-12-31,100.0,250,0,100.0,Broad full-year representation,Co-operative Bank of Kenya,Liquid
+COOP,2020,252,252,2020-01-02,2020-12-31,100.0,252,0,100.0,Broad full-year representation,Co-operative Bank of Kenya,Liquid
+COOP,2021,250,250,2021-01-04,2021-12-31,100.0,250,0,100.0,Broad full-year representation,Co-operative Bank of Kenya,Liquid
+COOP,2022,246,246,2022-01-03,2022-12-30,100.0,246,0,100.0,Broad full-year representation,Co-operative Bank of Kenya,Liquid
+COOP,2023,243,243,2023-01-03,2023-12-29,100.0,243,0,100.0,Broad full-year representation,Co-operative Bank of Kenya,Liquid
+COOP,2024,249,249,2024-01-02,2024-12-31,100.0,249,0,100.0,Broad full-year representation,Co-operative Bank of Kenya,Liquid
+COOP,2025,208,208,2025-01-02,2025-10-31,100.0,208,0,100.0,Broad full-year representation,Co-operative Bank of Kenya,Liquid
+CRWN,2013,247,247,2013-01-02,2013-12-31,100.0,247,0,100.0,Broad full-year representation,Crown Paints Kenya Plc,Insufficient Data
+CRWN,2014,251,251,2014-01-02,2014-12-31,100.0,251,0,100.0,Broad full-year representation,Crown Paints Kenya Plc,Insufficient Data
+CRWN,2015,251,251,2015-01-02,2015-12-31,100.0,251,0,100.0,Broad full-year representation,Crown Paints Kenya Plc,Insufficient Data
+CRWN,2016,248,248,2016-01-04,2016-12-30,100.0,248,0,100.0,Broad full-year representation,Crown Paints Kenya Plc,Insufficient Data
+CRWN,2017,242,242,2017-01-03,2017-12-29,100.0,242,0,100.0,Broad full-year representation,Crown Paints Kenya Plc,Insufficient Data
+CRWN,2018,250,250,2018-01-02,2018-12-31,100.0,250,0,100.0,Broad full-year representation,Crown Paints Kenya Plc,Insufficient Data
+CRWN,2019,250,250,2019-01-02,2019-12-31,100.0,250,0,100.0,Broad full-year representation,Crown Paints Kenya Plc,Insufficient Data
+CRWN,2020,252,252,2020-01-02,2020-12-31,100.0,252,0,100.0,Broad full-year representation,Crown Paints Kenya Plc,Insufficient Data
+CRWN,2021,250,250,2021-01-04,2021-12-31,100.0,250,0,100.0,Broad full-year representation,Crown Paints Kenya Plc,Insufficient Data
+CRWN,2022,246,246,2022-01-03,2022-12-30,100.0,246,0,100.0,Broad full-year representation,Crown Paints Kenya Plc,Insufficient Data
+CRWN,2023,243,243,2023-01-03,2023-12-29,100.0,243,0,100.0,Broad full-year representation,Crown Paints Kenya Plc,Insufficient Data
+CRWN,2024,249,249,2024-01-02,2024-12-31,100.0,249,0,100.0,Broad full-year representation,Crown Paints Kenya Plc,Insufficient Data
+CRWN,2025,208,208,2025-01-02,2025-10-31,100.0,208,0,100.0,Broad full-year representation,Crown Paints Kenya Plc,Insufficient Data
+CTUM,2013,247,247,2013-01-02,2013-12-31,100.0,247,0,100.0,Broad full-year representation,Centum Investment Company Plc,Liquid
+CTUM,2014,251,251,2014-01-02,2014-12-31,100.0,251,0,100.0,Broad full-year representation,Centum Investment Company Plc,Liquid
+CTUM,2015,251,251,2015-01-02,2015-12-31,100.0,251,0,100.0,Broad full-year representation,Centum Investment Company Plc,Liquid
+CTUM,2016,248,248,2016-01-04,2016-12-30,100.0,248,0,100.0,Broad full-year representation,Centum Investment Company Plc,Liquid
+CTUM,2017,242,242,2017-01-03,2017-12-29,100.0,242,0,100.0,Broad full-year representation,Centum Investment Company Plc,Liquid
+CTUM,2018,250,250,2018-01-02,2018-12-31,100.0,250,0,100.0,Broad full-year representation,Centum Investment Company Plc,Liquid
+CTUM,2019,250,250,2019-01-02,2019-12-31,100.0,250,0,100.0,Broad full-year representation,Centum Investment Company Plc,Liquid
+CTUM,2020,252,252,2020-01-02,2020-12-31,100.0,252,0,100.0,Broad full-year representation,Centum Investment Company Plc,Liquid
+CTUM,2021,250,250,2021-01-04,2021-12-31,100.0,250,0,100.0,Broad full-year representation,Centum Investment Company Plc,Liquid
+CTUM,2022,246,246,2022-01-03,2022-12-30,100.0,246,0,100.0,Broad full-year representation,Centum Investment Company Plc,Liquid
+CTUM,2023,243,243,2023-01-03,2023-12-29,100.0,243,0,100.0,Broad full-year representation,Centum Investment Company Plc,Liquid
+CTUM,2024,249,249,2024-01-02,2024-12-31,100.0,249,0,100.0,Broad full-year representation,Centum Investment Company Plc,Liquid
+CTUM,2025,208,208,2025-01-02,2025-10-31,100.0,208,0,100.0,Broad full-year representation,Centum Investment Company Plc,Liquid
+DCON,2016,248,103,2016-08-02,2016-12-30,41.53225806451613,103,0,100.0,Partial-year history with good within-span coverage,Deacons (East Africa) Plc,Insufficient Data
+DCON,2017,242,242,2017-01-03,2017-12-29,100.0,242,0,100.0,Broad full-year representation,Deacons (East Africa) Plc,Insufficient Data
+DCON,2018,250,250,2018-01-02,2018-12-31,100.0,250,0,100.0,Broad full-year representation,Deacons (East Africa) Plc,Insufficient Data
+DCON,2019,250,250,2019-01-02,2019-12-31,100.0,250,0,100.0,Broad full-year representation,Deacons (East Africa) Plc,Insufficient Data
+DCON,2020,252,252,2020-01-02,2020-12-31,100.0,252,0,100.0,Broad full-year representation,Deacons (East Africa) Plc,Insufficient Data
+DCON,2021,250,250,2021-01-04,2021-12-31,100.0,250,0,100.0,Broad full-year representation,Deacons (East Africa) Plc,Insufficient Data
+DCON,2022,246,246,2022-01-03,2022-12-30,100.0,246,0,100.0,Broad full-year representation,Deacons (East Africa) Plc,Insufficient Data
+DCON,2023,243,243,2023-01-03,2023-12-29,100.0,243,0,100.0,Broad full-year representation,Deacons (East Africa) Plc,Insufficient Data
+DCON,2024,249,249,2024-01-02,2024-12-31,100.0,249,0,100.0,Broad full-year representation,Deacons (East Africa) Plc,Insufficient Data
+DCON,2025,208,208,2025-01-02,2025-10-31,100.0,208,0,100.0,Broad full-year representation,Deacons (East Africa) Plc,Insufficient Data
+DTK,2007,248,248,2007-01-02,2007-12-24,100.0,248,0,100.0,Broad full-year representation,Diamond Trust Bank Kenya,Liquid
+DTK,2008,249,244,2008-01-02,2008-12-30,97.99196787148594,248,4,98.38709677419355,Broad full-year representation,Diamond Trust Bank Kenya,Liquid
+DTK,2009,247,247,2009-01-04,2009-12-31,100.0,247,0,100.0,Broad full-year representation,Diamond Trust Bank Kenya,Liquid
+DTK,2010,253,253,2010-01-02,2010-12-31,100.0,253,0,100.0,Broad full-year representation,Diamond Trust Bank Kenya,Liquid
+DTK,2011,250,250,2011-01-02,2011-12-30,100.0,250,0,100.0,Broad full-year representation,Diamond Trust Bank Kenya,Liquid
+DTK,2012,251,251,2012-01-02,2012-12-31,100.0,251,0,100.0,Broad full-year representation,Diamond Trust Bank Kenya,Liquid
+DTK,2013,247,247,2013-01-02,2013-12-31,100.0,247,0,100.0,Broad full-year representation,Diamond Trust Bank Kenya,Liquid
+DTK,2014,251,251,2014-01-02,2014-12-31,100.0,251,0,100.0,Broad full-year representation,Diamond Trust Bank Kenya,Liquid
+DTK,2015,251,251,2015-01-02,2015-12-31,100.0,251,0,100.0,Broad full-year representation,Diamond Trust Bank Kenya,Liquid
+DTK,2016,248,248,2016-01-04,2016-12-30,100.0,248,0,100.0,Broad full-year representation,Diamond Trust Bank Kenya,Liquid
+DTK,2017,242,242,2017-01-03,2017-12-29,100.0,242,0,100.0,Broad full-year representation,Diamond Trust Bank Kenya,Liquid
+DTK,2018,250,250,2018-01-02,2018-12-31,100.0,250,0,100.0,Broad full-year representation,Diamond Trust Bank Kenya,Liquid
+DTK,2019,250,250,2019-01-02,2019-12-31,100.0,250,0,100.0,Broad full-year representation,Diamond Trust Bank Kenya,Liquid
+DTK,2020,252,252,2020-01-02,2020-12-31,100.0,252,0,100.0,Broad full-year representation,Diamond Trust Bank Kenya,Liquid
+DTK,2021,250,250,2021-01-04,2021-12-31,100.0,250,0,100.0,Broad full-year representation,Diamond Trust Bank Kenya,Liquid
+DTK,2022,246,246,2022-01-03,2022-12-30,100.0,246,0,100.0,Broad full-year representation,Diamond Trust Bank Kenya,Liquid
+DTK,2023,243,243,2023-01-03,2023-12-29,100.0,243,0,100.0,Broad full-year representation,Diamond Trust Bank Kenya,Liquid
+DTK,2024,249,249,2024-01-02,2024-12-31,100.0,249,0,100.0,Broad full-year representation,Diamond Trust Bank Kenya,Liquid
+DTK,2025,208,208,2025-01-02,2025-10-31,100.0,208,0,100.0,Broad full-year representation,Diamond Trust Bank Kenya,Liquid
+EABL,2007,248,248,2007-01-02,2007-12-24,100.0,248,0,100.0,Broad full-year representation,East African Breweries,Liquid
+EABL,2008,249,247,2008-01-02,2008-12-31,99.19678714859438,249,2,99.19678714859438,Broad full-year representation,East African Breweries,Liquid
+EABL,2009,247,247,2009-01-04,2009-12-31,100.0,247,0,100.0,Broad full-year representation,East African Breweries,Liquid
+EABL,2010,253,253,2010-01-02,2010-12-31,100.0,253,0,100.0,Broad full-year representation,East African Breweries,Liquid
+EABL,2011,250,250,2011-01-02,2011-12-30,100.0,250,0,100.0,Broad full-year representation,East African Breweries,Liquid
+EABL,2012,251,251,2012-01-02,2012-12-31,100.0,251,0,100.0,Broad full-year representation,East African Breweries,Liquid
+EABL,2013,247,247,2013-01-02,2013-12-31,100.0,247,0,100.0,Broad full-year representation,East African Breweries,Liquid
+EABL,2014,251,251,2014-01-02,2014-12-31,100.0,251,0,100.0,Broad full-year representation,East African Breweries,Liquid
+EABL,2015,251,251,2015-01-02,2015-12-31,100.0,251,0,100.0,Broad full-year representation,East African Breweries,Liquid
+EABL,2016,248,248,2016-01-04,2016-12-30,100.0,248,0,100.0,Broad full-year representation,East African Breweries,Liquid
+EABL,2017,242,242,2017-01-03,2017-12-29,100.0,242,0,100.0,Broad full-year representation,East African Breweries,Liquid
+EABL,2018,250,250,2018-01-02,2018-12-31,100.0,250,0,100.0,Broad full-year representation,East African Breweries,Liquid
+EABL,2019,250,250,2019-01-02,2019-12-31,100.0,250,0,100.0,Broad full-year representation,East African Breweries,Liquid
+EABL,2020,252,252,2020-01-02,2020-12-31,100.0,252,0,100.0,Broad full-year representation,East African Breweries,Liquid
+EABL,2021,250,250,2021-01-04,2021-12-31,100.0,250,0,100.0,Broad full-year representation,East African Breweries,Liquid
+EABL,2022,246,246,2022-01-03,2022-12-30,100.0,246,0,100.0,Broad full-year representation,East African Breweries,Liquid
+EABL,2023,243,243,2023-01-03,2023-12-29,100.0,243,0,100.0,Broad full-year representation,East African Breweries,Liquid
+EABL,2024,249,249,2024-01-02,2024-12-31,100.0,249,0,100.0,Broad full-year representation,East African Breweries,Liquid
+EABL,2025,208,208,2025-01-02,2025-10-31,100.0,208,0,100.0,Broad full-year representation,East African Breweries,Liquid
+EGAD,2007,248,60,2007-01-02,2007-12-24,24.193548387096776,248,188,24.193548387096776,Potential gaps within observed span,Eaagads,Insufficient Data
+EGAD,2008,249,29,2008-01-16,2008-12-23,11.646586345381527,237,208,12.236286919831224,Potential gaps within observed span,Eaagads,Insufficient Data
+EGAD,2009,247,229,2009-01-04,2009-12-31,92.71255060728745,247,18,92.71255060728745,Broad full-year representation,Eaagads,Insufficient Data
+EGAD,2010,253,253,2010-01-02,2010-12-31,100.0,253,0,100.0,Broad full-year representation,Eaagads,Insufficient Data
+EGAD,2011,250,250,2011-01-02,2011-12-30,100.0,250,0,100.0,Broad full-year representation,Eaagads,Insufficient Data
+EGAD,2012,251,251,2012-01-02,2012-12-31,100.0,251,0,100.0,Broad full-year representation,Eaagads,Insufficient Data
+EGAD,2013,247,247,2013-01-02,2013-12-31,100.0,247,0,100.0,Broad full-year representation,Eaagads,Insufficient Data
+EGAD,2014,251,251,2014-01-02,2014-12-31,100.0,251,0,100.0,Broad full-year representation,Eaagads,Insufficient Data
+EGAD,2015,251,251,2015-01-02,2015-12-31,100.0,251,0,100.0,Broad full-year representation,Eaagads,Insufficient Data
+EGAD,2016,248,248,2016-01-04,2016-12-30,100.0,248,0,100.0,Broad full-year representation,Eaagads,Insufficient Data
+EGAD,2017,242,242,2017-01-03,2017-12-29,100.0,242,0,100.0,Broad full-year representation,Eaagads,Insufficient Data
+EGAD,2018,250,250,2018-01-02,2018-12-31,100.0,250,0,100.0,Broad full-year representation,Eaagads,Insufficient Data
+EGAD,2019,250,250,2019-01-02,2019-12-31,100.0,250,0,100.0,Broad full-year representation,Eaagads,Insufficient Data
+EGAD,2020,252,252,2020-01-02,2020-12-31,100.0,252,0,100.0,Broad full-year representation,Eaagads,Insufficient Data
+EGAD,2021,250,250,2021-01-04,2021-12-31,100.0,250,0,100.0,Broad full-year representation,Eaagads,Insufficient Data
+EGAD,2022,246,246,2022-01-03,2022-12-30,100.0,246,0,100.0,Broad full-year representation,Eaagads,Insufficient Data
+EGAD,2023,243,243,2023-01-03,2023-12-29,100.0,243,0,100.0,Broad full-year representation,Eaagads,Insufficient Data
+EGAD,2024,249,249,2024-01-02,2024-12-31,100.0,249,0,100.0,Broad full-year representation,Eaagads,Insufficient Data
+EGAD,2025,208,208,2025-01-02,2025-10-31,100.0,208,0,100.0,Broad full-year representation,Eaagads,Insufficient Data
+EQTY,2007,248,248,2007-01-02,2007-12-24,100.0,248,0,100.0,Broad full-year representation,Equity Bank,Liquid
+EQTY,2008,249,248,2008-01-02,2008-12-31,99.59839357429718,249,1,99.59839357429718,Broad full-year representation,Equity Bank,Liquid
+EQTY,2009,247,247,2009-01-04,2009-12-31,100.0,247,0,100.0,Broad full-year representation,Equity Bank,Liquid
+EQTY,2010,253,253,2010-01-02,2010-12-31,100.0,253,0,100.0,Broad full-year representation,Equity Bank,Liquid
+EQTY,2011,250,250,2011-01-02,2011-12-30,100.0,250,0,100.0,Broad full-year representation,Equity Bank,Liquid
+EQTY,2012,251,251,2012-01-02,2012-12-31,100.0,251,0,100.0,Broad full-year representation,Equity Bank,Liquid
+EQTY,2013,247,247,2013-01-02,2013-12-31,100.0,247,0,100.0,Broad full-year representation,Equity Bank,Liquid
+EQTY,2014,251,251,2014-01-02,2014-12-31,100.0,251,0,100.0,Broad full-year representation,Equity Bank,Liquid
+EQTY,2015,251,251,2015-01-02,2015-12-31,100.0,251,0,100.0,Broad full-year representation,Equity Bank,Liquid
+EQTY,2016,248,248,2016-01-04,2016-12-30,100.0,248,0,100.0,Broad full-year representation,Equity Bank,Liquid
+EQTY,2017,242,242,2017-01-03,2017-12-29,100.0,242,0,100.0,Broad full-year representation,Equity Bank,Liquid
+EQTY,2018,250,250,2018-01-02,2018-12-31,100.0,250,0,100.0,Broad full-year representation,Equity Bank,Liquid
+EQTY,2019,250,250,2019-01-02,2019-12-31,100.0,250,0,100.0,Broad full-year representation,Equity Bank,Liquid
+EQTY,2020,252,252,2020-01-02,2020-12-31,100.0,252,0,100.0,Broad full-year representation,Equity Bank,Liquid
+EQTY,2021,250,250,2021-01-04,2021-12-31,100.0,250,0,100.0,Broad full-year representation,Equity Bank,Liquid
+EQTY,2022,246,246,2022-01-03,2022-12-30,100.0,246,0,100.0,Broad full-year representation,Equity Bank,Liquid
+EQTY,2023,243,243,2023-01-03,2023-12-29,100.0,243,0,100.0,Broad full-year representation,Equity Bank,Liquid
+EQTY,2024,249,249,2024-01-02,2024-12-31,100.0,249,0,100.0,Broad full-year representation,Equity Bank,Liquid
+EQTY,2025,208,208,2025-01-02,2025-10-31,100.0,208,0,100.0,Broad full-year representation,Equity Bank,Liquid
+EVRD,2007,248,248,2007-01-02,2007-12-24,100.0,248,0,100.0,Broad full-year representation,Eveready East Africa,Liquid
+EVRD,2008,249,249,2008-01-02,2008-12-31,100.0,249,0,100.0,Broad full-year representation,Eveready East Africa,Liquid
+EVRD,2009,247,247,2009-01-04,2009-12-31,100.0,247,0,100.0,Broad full-year representation,Eveready East Africa,Liquid
+EVRD,2010,253,253,2010-01-02,2010-12-31,100.0,253,0,100.0,Broad full-year representation,Eveready East Africa,Liquid
+EVRD,2011,250,250,2011-01-02,2011-12-30,100.0,250,0,100.0,Broad full-year representation,Eveready East Africa,Liquid
+EVRD,2012,251,251,2012-01-02,2012-12-31,100.0,251,0,100.0,Broad full-year representation,Eveready East Africa,Liquid
+EVRD,2013,247,247,2013-01-02,2013-12-31,100.0,247,0,100.0,Broad full-year representation,Eveready East Africa,Liquid
+EVRD,2014,251,251,2014-01-02,2014-12-31,100.0,251,0,100.0,Broad full-year representation,Eveready East Africa,Liquid
+EVRD,2015,251,251,2015-01-02,2015-12-31,100.0,251,0,100.0,Broad full-year representation,Eveready East Africa,Liquid
+EVRD,2016,248,248,2016-01-04,2016-12-30,100.0,248,0,100.0,Broad full-year representation,Eveready East Africa,Liquid
+EVRD,2017,242,242,2017-01-03,2017-12-29,100.0,242,0,100.0,Broad full-year representation,Eveready East Africa,Liquid
+EVRD,2018,250,250,2018-01-02,2018-12-31,100.0,250,0,100.0,Broad full-year representation,Eveready East Africa,Liquid
+EVRD,2019,250,250,2019-01-02,2019-12-31,100.0,250,0,100.0,Broad full-year representation,Eveready East Africa,Liquid
+EVRD,2020,252,252,2020-01-02,2020-12-31,100.0,252,0,100.0,Broad full-year representation,Eveready East Africa,Liquid
+EVRD,2021,250,250,2021-01-04,2021-12-31,100.0,250,0,100.0,Broad full-year representation,Eveready East Africa,Liquid
+EVRD,2022,246,246,2022-01-03,2022-12-30,100.0,246,0,100.0,Broad full-year representation,Eveready East Africa,Liquid
+EVRD,2023,243,243,2023-01-03,2023-12-29,100.0,243,0,100.0,Broad full-year representation,Eveready East Africa,Liquid
+EVRD,2024,249,249,2024-01-02,2024-12-31,100.0,249,0,100.0,Broad full-year representation,Eveready East Africa,Liquid
+EVRD,2025,208,208,2025-01-02,2025-10-31,100.0,208,0,100.0,Broad full-year representation,Eveready East Africa,Liquid
+FIRE,2007,248,248,2007-01-02,2007-12-24,100.0,248,0,100.0,Broad full-year representation,Sameer Africa,Liquid
+FIRE,2008,249,245,2008-01-02,2008-12-31,98.39357429718876,249,4,98.39357429718876,Broad full-year representation,Sameer Africa,Liquid
+FIRE,2009,247,247,2009-01-04,2009-12-31,100.0,247,0,100.0,Broad full-year representation,Sameer Africa,Liquid
+FIRE,2010,253,253,2010-01-02,2010-12-31,100.0,253,0,100.0,Broad full-year representation,Sameer Africa,Liquid
+FIRE,2011,250,250,2011-01-02,2011-12-30,100.0,250,0,100.0,Broad full-year representation,Sameer Africa,Liquid
+FIRE,2012,251,251,2012-01-02,2012-12-31,100.0,251,0,100.0,Broad full-year representation,Sameer Africa,Liquid
+FTGH,2014,251,37,2014-11-06,2014-12-31,14.741035856573706,37,0,100.0,Partial-year history with good within-span coverage,Flame Tree Group Holdings Ltd,Liquid
+FTGH,2015,251,251,2015-01-02,2015-12-31,100.0,251,0,100.0,Broad full-year representation,Flame Tree Group Holdings Ltd,Liquid
+FTGH,2016,248,248,2016-01-04,2016-12-30,100.0,248,0,100.0,Broad full-year representation,Flame Tree Group Holdings Ltd,Liquid
+FTGH,2017,242,242,2017-01-03,2017-12-29,100.0,242,0,100.0,Broad full-year representation,Flame Tree Group Holdings Ltd,Liquid
+FTGH,2018,250,250,2018-01-02,2018-12-31,100.0,250,0,100.0,Broad full-year representation,Flame Tree Group Holdings Ltd,Liquid
+FTGH,2019,250,250,2019-01-02,2019-12-31,100.0,250,0,100.0,Broad full-year representation,Flame Tree Group Holdings Ltd,Liquid
+FTGH,2020,252,252,2020-01-02,2020-12-31,100.0,252,0,100.0,Broad full-year representation,Flame Tree Group Holdings Ltd,Liquid
+FTGH,2021,250,250,2021-01-04,2021-12-31,100.0,250,0,100.0,Broad full-year representation,Flame Tree Group Holdings Ltd,Liquid
+FTGH,2022,246,246,2022-01-03,2022-12-30,100.0,246,0,100.0,Broad full-year representation,Flame Tree Group Holdings Ltd,Liquid
+FTGH,2023,243,243,2023-01-03,2023-12-29,100.0,243,0,100.0,Broad full-year representation,Flame Tree Group Holdings Ltd,Liquid
+FTGH,2024,249,249,2024-01-02,2024-12-31,100.0,249,0,100.0,Broad full-year representation,Flame Tree Group Holdings Ltd,Liquid
+FTGH,2025,208,208,2025-01-02,2025-10-31,100.0,208,0,100.0,Broad full-year representation,Flame Tree Group Holdings Ltd,Liquid
+HAFR,2013,247,114,2013-07-15,2013-12-31,46.15384615384615,114,0,100.0,Partial-year history with good within-span coverage,Home Afrika Ltd,Liquid
+HAFR,2014,251,251,2014-01-02,2014-12-31,100.0,251,0,100.0,Broad full-year representation,Home Afrika Ltd,Liquid
+HAFR,2015,251,251,2015-01-02,2015-12-31,100.0,251,0,100.0,Broad full-year representation,Home Afrika Ltd,Liquid
+HAFR,2016,248,248,2016-01-04,2016-12-30,100.0,248,0,100.0,Broad full-year representation,Home Afrika Ltd,Liquid
+HAFR,2017,242,242,2017-01-03,2017-12-29,100.0,242,0,100.0,Broad full-year representation,Home Afrika Ltd,Liquid
+HAFR,2018,250,250,2018-01-02,2018-12-31,100.0,250,0,100.0,Broad full-year representation,Home Afrika Ltd,Liquid
+HAFR,2019,250,250,2019-01-02,2019-12-31,100.0,250,0,100.0,Broad full-year representation,Home Afrika Ltd,Liquid
+HAFR,2020,252,252,2020-01-02,2020-12-31,100.0,252,0,100.0,Broad full-year representation,Home Afrika Ltd,Liquid
+HAFR,2021,250,250,2021-01-04,2021-12-31,100.0,250,0,100.0,Broad full-year representation,Home Afrika Ltd,Liquid
+HAFR,2022,246,246,2022-01-03,2022-12-30,100.0,246,0,100.0,Broad full-year representation,Home Afrika Ltd,Liquid
+HAFR,2023,243,243,2023-01-03,2023-12-29,100.0,243,0,100.0,Broad full-year representation,Home Afrika Ltd,Liquid
+HAFR,2024,249,249,2024-01-02,2024-12-31,100.0,249,0,100.0,Broad full-year representation,Home Afrika Ltd,Liquid
+HAFR,2025,208,208,2025-01-02,2025-10-31,100.0,208,0,100.0,Broad full-year representation,Home Afrika Ltd,Liquid
+HBE,2022,246,246,2022-01-03,2022-12-30,100.0,246,0,100.0,Broad full-year representation,Homeboyz Entertainment Plc,Insufficient Data
+HBE,2023,243,243,2023-01-03,2023-12-29,100.0,243,0,100.0,Broad full-year representation,Homeboyz Entertainment Plc,Insufficient Data
+HBE,2024,249,249,2024-01-02,2024-12-31,100.0,249,0,100.0,Broad full-year representation,Homeboyz Entertainment Plc,Insufficient Data
+HBE,2025,208,208,2025-01-02,2025-10-31,100.0,208,0,100.0,Broad full-year representation,Homeboyz Entertainment Plc,Insufficient Data
+HFCK,2007,248,248,2007-01-02,2007-12-24,100.0,248,0,100.0,Broad full-year representation,Housing Finance,Liquid
+HFCK,2008,249,249,2008-01-02,2008-12-31,100.0,249,0,100.0,Broad full-year representation,Housing Finance,Liquid
+HFCK,2009,247,247,2009-01-04,2009-12-31,100.0,247,0,100.0,Broad full-year representation,Housing Finance,Liquid
+HFCK,2010,253,253,2010-01-02,2010-12-31,100.0,253,0,100.0,Broad full-year representation,Housing Finance,Liquid
+HFCK,2011,250,250,2011-01-02,2011-12-30,100.0,250,0,100.0,Broad full-year representation,Housing Finance,Liquid
+HFCK,2012,251,251,2012-01-02,2012-12-31,100.0,251,0,100.0,Broad full-year representation,Housing Finance,Liquid
+HFCK,2013,247,247,2013-01-02,2013-12-31,100.0,247,0,100.0,Broad full-year representation,Housing Finance,Liquid
+HFCK,2014,251,251,2014-01-02,2014-12-31,100.0,251,0,100.0,Broad full-year representation,Housing Finance,Liquid
+HFCK,2015,251,251,2015-01-02,2015-12-31,100.0,251,0,100.0,Broad full-year representation,Housing Finance,Liquid
+HFCK,2016,248,248,2016-01-04,2016-12-30,100.0,248,0,100.0,Broad full-year representation,Housing Finance,Liquid
+HFCK,2017,242,242,2017-01-03,2017-12-29,100.0,242,0,100.0,Broad full-year representation,Housing Finance,Liquid
+HFCK,2018,250,250,2018-01-02,2018-12-31,100.0,250,0,100.0,Broad full-year representation,Housing Finance,Liquid
+HFCK,2019,250,250,2019-01-02,2019-12-31,100.0,250,0,100.0,Broad full-year representation,Housing Finance,Liquid
+HFCK,2020,252,252,2020-01-02,2020-12-31,100.0,252,0,100.0,Broad full-year representation,Housing Finance,Liquid
+HFCK,2021,250,250,2021-01-04,2021-12-31,100.0,250,0,100.0,Broad full-year representation,Housing Finance,Liquid
+HFCK,2022,246,246,2022-01-03,2022-12-30,100.0,246,0,100.0,Broad full-year representation,Housing Finance,Liquid
+HFCK,2023,243,243,2023-01-03,2023-12-29,100.0,243,0,100.0,Broad full-year representation,Housing Finance,Liquid
+HFCK,2024,249,249,2024-01-02,2024-12-31,100.0,249,0,100.0,Broad full-year representation,Housing Finance,Liquid
+HFCK,2025,208,208,2025-01-02,2025-10-31,100.0,208,0,100.0,Broad full-year representation,Housing Finance,Liquid
+ICDC,2007,248,248,2007-01-02,2007-12-24,100.0,248,0,100.0,Broad full-year representation,Centum Investment,Liquid
+ICDC,2008,249,248,2008-01-02,2008-12-31,99.59839357429718,249,1,99.59839357429718,Broad full-year representation,Centum Investment,Liquid
+ICDC,2009,247,247,2009-01-04,2009-12-31,100.0,247,0,100.0,Broad full-year representation,Centum Investment,Liquid
+ICDC,2010,253,253,2010-01-02,2010-12-31,100.0,253,0,100.0,Broad full-year representation,Centum Investment,Liquid
+ICDC,2011,250,250,2011-01-02,2011-12-30,100.0,250,0,100.0,Broad full-year representation,Centum Investment,Liquid
+ICDC,2012,251,251,2012-01-02,2012-12-31,100.0,251,0,100.0,Broad full-year representation,Centum Investment,Liquid
+IMH,2013,247,128,2013-06-25,2013-12-31,51.821862348178136,128,0,100.0,Partial-year history with good within-span coverage,I & M Holdings Plc,Liquid
+IMH,2014,251,251,2014-01-02,2014-12-31,100.0,251,0,100.0,Broad full-year representation,I & M Holdings Plc,Liquid
+IMH,2015,251,251,2015-01-02,2015-12-31,100.0,251,0,100.0,Broad full-year representation,I & M Holdings Plc,Liquid
+IMH,2016,248,248,2016-01-04,2016-12-30,100.0,248,0,100.0,Broad full-year representation,I & M Holdings Plc,Liquid
+IMH,2017,242,242,2017-01-03,2017-12-29,100.0,242,0,100.0,Broad full-year representation,I & M Holdings Plc,Liquid
+IMH,2018,250,250,2018-01-02,2018-12-31,100.0,250,0,100.0,Broad full-year representation,I & M Holdings Plc,Liquid
+IMH,2019,250,250,2019-01-02,2019-12-31,100.0,250,0,100.0,Broad full-year representation,I & M Holdings Plc,Liquid
+IMH,2020,252,252,2020-01-02,2020-12-31,100.0,252,0,100.0,Broad full-year representation,I & M Holdings Plc,Liquid
+IMH,2021,250,250,2021-01-04,2021-12-31,100.0,250,0,100.0,Broad full-year representation,I & M Holdings Plc,Liquid
+IMH,2022,246,246,2022-01-03,2022-12-30,100.0,246,0,100.0,Broad full-year representation,I & M Holdings Plc,Liquid
+IMH,2023,243,243,2023-01-03,2023-12-29,100.0,243,0,100.0,Broad full-year representation,I & M Holdings Plc,Liquid
+IMH,2024,249,249,2024-01-02,2024-12-31,100.0,249,0,100.0,Broad full-year representation,I & M Holdings Plc,Liquid
+IMH,2025,208,208,2025-01-02,2025-10-31,100.0,208,0,100.0,Broad full-year representation,I & M Holdings Plc,Liquid
+JUB,2007,248,247,2007-01-02,2007-12-24,99.59677419354838,248,1,99.59677419354838,Broad full-year representation,Jubilee Holdings,Liquid
+JUB,2008,249,231,2008-01-02,2008-12-30,92.7710843373494,248,17,93.14516129032258,Broad full-year representation,Jubilee Holdings,Liquid
+JUB,2009,247,245,2009-01-04,2009-12-31,99.19028340080972,247,2,99.19028340080972,Broad full-year representation,Jubilee Holdings,Liquid
+JUB,2010,253,253,2010-01-02,2010-12-31,100.0,253,0,100.0,Broad full-year representation,Jubilee Holdings,Liquid
+JUB,2011,250,250,2011-01-02,2011-12-30,100.0,250,0,100.0,Broad full-year representation,Jubilee Holdings,Liquid
+JUB,2012,251,251,2012-01-02,2012-12-31,100.0,251,0,100.0,Broad full-year representation,Jubilee Holdings,Liquid
+JUB,2013,247,247,2013-01-02,2013-12-31,100.0,247,0,100.0,Broad full-year representation,Jubilee Holdings,Liquid
+JUB,2014,251,251,2014-01-02,2014-12-31,100.0,251,0,100.0,Broad full-year representation,Jubilee Holdings,Liquid
+JUB,2015,251,251,2015-01-02,2015-12-31,100.0,251,0,100.0,Broad full-year representation,Jubilee Holdings,Liquid
+JUB,2016,248,248,2016-01-04,2016-12-30,100.0,248,0,100.0,Broad full-year representation,Jubilee Holdings,Liquid
+JUB,2017,242,242,2017-01-03,2017-12-29,100.0,242,0,100.0,Broad full-year representation,Jubilee Holdings,Liquid
+JUB,2018,250,250,2018-01-02,2018-12-31,100.0,250,0,100.0,Broad full-year representation,Jubilee Holdings,Liquid
+JUB,2019,250,250,2019-01-02,2019-12-31,100.0,250,0,100.0,Broad full-year representation,Jubilee Holdings,Liquid
+JUB,2020,252,252,2020-01-02,2020-12-31,100.0,252,0,100.0,Broad full-year representation,Jubilee Holdings,Liquid
+JUB,2021,250,250,2021-01-04,2021-12-31,100.0,250,0,100.0,Broad full-year representation,Jubilee Holdings,Liquid
+JUB,2022,246,246,2022-01-03,2022-12-30,100.0,246,0,100.0,Broad full-year representation,Jubilee Holdings,Liquid
+JUB,2023,243,243,2023-01-03,2023-12-29,100.0,243,0,100.0,Broad full-year representation,Jubilee Holdings,Liquid
+JUB,2024,249,249,2024-01-02,2024-12-31,100.0,249,0,100.0,Broad full-year representation,Jubilee Holdings,Liquid
+JUB,2025,208,208,2025-01-02,2025-10-31,100.0,208,0,100.0,Broad full-year representation,Jubilee Holdings,Liquid
+KAPC,2007,248,127,2007-01-02,2007-12-21,51.20967741935484,247,120,51.417004048582996,Potential gaps within observed span,Kapchorua Tea,Insufficient Data
+KAPC,2008,249,48,2008-01-04,2008-12-31,19.27710843373494,248,200,19.35483870967742,Potential gaps within observed span,Kapchorua Tea,Insufficient Data
+KAPC,2009,247,229,2009-01-04,2009-12-31,92.71255060728745,247,18,92.71255060728745,Broad full-year representation,Kapchorua Tea,Insufficient Data
+KAPC,2010,253,253,2010-01-02,2010-12-31,100.0,253,0,100.0,Broad full-year representation,Kapchorua Tea,Insufficient Data
+KAPC,2011,250,250,2011-01-02,2011-12-30,100.0,250,0,100.0,Broad full-year representation,Kapchorua Tea,Insufficient Data
+KAPC,2012,251,251,2012-01-02,2012-12-31,100.0,251,0,100.0,Broad full-year representation,Kapchorua Tea,Insufficient Data
+KAPC,2013,247,247,2013-01-02,2013-12-31,100.0,247,0,100.0,Broad full-year representation,Kapchorua Tea,Insufficient Data
+KAPC,2014,251,251,2014-01-02,2014-12-31,100.0,251,0,100.0,Broad full-year representation,Kapchorua Tea,Insufficient Data
+KAPC,2015,251,251,2015-01-02,2015-12-31,100.0,251,0,100.0,Broad full-year representation,Kapchorua Tea,Insufficient Data
+KAPC,2016,248,248,2016-01-04,2016-12-30,100.0,248,0,100.0,Broad full-year representation,Kapchorua Tea,Insufficient Data
+KAPC,2017,242,242,2017-01-03,2017-12-29,100.0,242,0,100.0,Broad full-year representation,Kapchorua Tea,Insufficient Data
+KAPC,2018,250,250,2018-01-02,2018-12-31,100.0,250,0,100.0,Broad full-year representation,Kapchorua Tea,Insufficient Data
+KAPC,2019,250,250,2019-01-02,2019-12-31,100.0,250,0,100.0,Broad full-year representation,Kapchorua Tea,Insufficient Data
+KAPC,2020,252,252,2020-01-02,2020-12-31,100.0,252,0,100.0,Broad full-year representation,Kapchorua Tea,Insufficient Data
+KAPC,2021,250,250,2021-01-04,2021-12-31,100.0,250,0,100.0,Broad full-year representation,Kapchorua Tea,Insufficient Data
+KAPC,2022,246,246,2022-01-03,2022-12-30,100.0,246,0,100.0,Broad full-year representation,Kapchorua Tea,Insufficient Data
+KAPC,2023,243,243,2023-01-03,2023-12-29,100.0,243,0,100.0,Broad full-year representation,Kapchorua Tea,Insufficient Data
+KAPC,2024,249,249,2024-01-02,2024-12-31,100.0,249,0,100.0,Broad full-year representation,Kapchorua Tea,Insufficient Data
+KAPC,2025,208,208,2025-01-02,2025-10-31,100.0,208,0,100.0,Broad full-year representation,Kapchorua Tea,Insufficient Data
+KCB,2007,248,248,2007-01-02,2007-12-24,100.0,248,0,100.0,Broad full-year representation,Kenya Commercial Bank,Liquid
+KCB,2008,249,249,2008-01-02,2008-12-31,100.0,249,0,100.0,Broad full-year representation,Kenya Commercial Bank,Liquid
+KCB,2009,247,247,2009-01-04,2009-12-31,100.0,247,0,100.0,Broad full-year representation,Kenya Commercial Bank,Liquid
+KCB,2010,253,253,2010-01-02,2010-12-31,100.0,253,0,100.0,Broad full-year representation,Kenya Commercial Bank,Liquid
+KCB,2011,250,250,2011-01-02,2011-12-30,100.0,250,0,100.0,Broad full-year representation,Kenya Commercial Bank,Liquid
+KCB,2012,251,251,2012-01-02,2012-12-31,100.0,251,0,100.0,Broad full-year representation,Kenya Commercial Bank,Liquid
+KCB,2013,247,247,2013-01-02,2013-12-31,100.0,247,0,100.0,Broad full-year representation,Kenya Commercial Bank,Liquid
+KCB,2014,251,251,2014-01-02,2014-12-31,100.0,251,0,100.0,Broad full-year representation,Kenya Commercial Bank,Liquid
+KCB,2015,251,251,2015-01-02,2015-12-31,100.0,251,0,100.0,Broad full-year representation,Kenya Commercial Bank,Liquid
+KCB,2016,248,248,2016-01-04,2016-12-30,100.0,248,0,100.0,Broad full-year representation,Kenya Commercial Bank,Liquid
+KCB,2017,242,242,2017-01-03,2017-12-29,100.0,242,0,100.0,Broad full-year representation,Kenya Commercial Bank,Liquid
+KCB,2018,250,250,2018-01-02,2018-12-31,100.0,250,0,100.0,Broad full-year representation,Kenya Commercial Bank,Liquid
+KCB,2019,250,250,2019-01-02,2019-12-31,100.0,250,0,100.0,Broad full-year representation,Kenya Commercial Bank,Liquid
+KCB,2020,252,252,2020-01-02,2020-12-31,100.0,252,0,100.0,Broad full-year representation,Kenya Commercial Bank,Liquid
+KCB,2021,250,250,2021-01-04,2021-12-31,100.0,250,0,100.0,Broad full-year representation,Kenya Commercial Bank,Liquid
+KCB,2022,246,246,2022-01-03,2022-12-30,100.0,246,0,100.0,Broad full-year representation,Kenya Commercial Bank,Liquid
+KCB,2023,243,243,2023-01-03,2023-12-29,100.0,243,0,100.0,Broad full-year representation,Kenya Commercial Bank,Liquid
+KCB,2024,249,249,2024-01-02,2024-12-31,100.0,249,0,100.0,Broad full-year representation,Kenya Commercial Bank,Liquid
+KCB,2025,208,208,2025-01-02,2025-10-31,100.0,208,0,100.0,Broad full-year representation,Kenya Commercial Bank,Liquid
+KEGN,2007,248,248,2007-01-02,2007-12-24,100.0,248,0,100.0,Broad full-year representation,KenGen,Liquid
+KEGN,2008,249,249,2008-01-02,2008-12-31,100.0,249,0,100.0,Broad full-year representation,KenGen,Liquid
+KEGN,2009,247,247,2009-01-04,2009-12-31,100.0,247,0,100.0,Broad full-year representation,KenGen,Liquid
+KEGN,2010,253,253,2010-01-02,2010-12-31,100.0,253,0,100.0,Broad full-year representation,KenGen,Liquid
+KEGN,2011,250,250,2011-01-02,2011-12-30,100.0,250,0,100.0,Broad full-year representation,KenGen,Liquid
+KEGN,2012,251,251,2012-01-02,2012-12-31,100.0,251,0,100.0,Broad full-year representation,KenGen,Liquid
+KEGN,2013,247,247,2013-01-02,2013-12-31,100.0,247,0,100.0,Broad full-year representation,KenGen,Liquid
+KEGN,2014,251,251,2014-01-02,2014-12-31,100.0,251,0,100.0,Broad full-year representation,KenGen,Liquid
+KEGN,2015,251,251,2015-01-02,2015-12-31,100.0,251,0,100.0,Broad full-year representation,KenGen,Liquid
+KEGN,2016,248,248,2016-01-04,2016-12-30,100.0,248,0,100.0,Broad full-year representation,KenGen,Liquid
+KEGN,2017,242,242,2017-01-03,2017-12-29,100.0,242,0,100.0,Broad full-year representation,KenGen,Liquid
+KEGN,2018,250,250,2018-01-02,2018-12-31,100.0,250,0,100.0,Broad full-year representation,KenGen,Liquid
+KEGN,2019,250,250,2019-01-02,2019-12-31,100.0,250,0,100.0,Broad full-year representation,KenGen,Liquid
+KEGN,2020,252,252,2020-01-02,2020-12-31,100.0,252,0,100.0,Broad full-year representation,KenGen,Liquid
+KEGN,2021,250,250,2021-01-04,2021-12-31,100.0,250,0,100.0,Broad full-year representation,KenGen,Liquid
+KEGN,2022,246,246,2022-01-03,2022-12-30,100.0,246,0,100.0,Broad full-year representation,KenGen,Liquid
+KEGN,2023,243,243,2023-01-03,2023-12-29,100.0,243,0,100.0,Broad full-year representation,KenGen,Liquid
+KEGN,2024,249,249,2024-01-02,2024-12-31,100.0,249,0,100.0,Broad full-year representation,KenGen,Liquid
+KEGN,2025,208,208,2025-01-02,2025-10-31,100.0,208,0,100.0,Broad full-year representation,KenGen,Liquid
+KENO,2007,248,240,2007-01-02,2007-12-24,96.7741935483871,248,8,96.7741935483871,Broad full-year representation,KenolKobil,Liquid
+KENO,2008,249,231,2008-01-02,2008-12-31,92.7710843373494,249,18,92.7710843373494,Broad full-year representation,KenolKobil,Liquid
+KENO,2009,247,247,2009-01-04,2009-12-31,100.0,247,0,100.0,Broad full-year representation,KenolKobil,Liquid
+KENO,2010,253,253,2010-01-02,2010-12-31,100.0,253,0,100.0,Broad full-year representation,KenolKobil,Liquid
+KENO,2011,250,250,2011-01-02,2011-12-30,100.0,250,0,100.0,Broad full-year representation,KenolKobil,Liquid
+KENO,2012,251,251,2012-01-02,2012-12-31,100.0,251,0,100.0,Broad full-year representation,KenolKobil,Liquid
+KENO,2013,247,247,2013-01-02,2013-12-31,100.0,247,0,100.0,Broad full-year representation,KenolKobil,Liquid
+KENO,2014,251,251,2014-01-02,2014-12-31,100.0,251,0,100.0,Broad full-year representation,KenolKobil,Liquid
+KENO,2015,251,251,2015-01-02,2015-12-31,100.0,251,0,100.0,Broad full-year representation,KenolKobil,Liquid
+KENO,2016,248,248,2016-01-04,2016-12-30,100.0,248,0,100.0,Broad full-year representation,KenolKobil,Liquid
+KENO,2017,242,242,2017-01-03,2017-12-29,100.0,242,0,100.0,Broad full-year representation,KenolKobil,Liquid
+KENO,2018,250,250,2018-01-02,2018-12-31,100.0,250,0,100.0,Broad full-year representation,KenolKobil,Liquid
+KENO,2019,250,197,2019-01-02,2019-10-11,78.8,197,0,100.0,Partial-year history with good within-span coverage,KenolKobil,Liquid
+KNRE,2007,248,84,2007-01-10,2007-12-24,33.87096774193548,245,161,34.285714285714285,Potential gaps within observed span,Kenya Re-Insurance Corporation,Liquid
+KNRE,2008,249,248,2008-01-02,2008-12-31,99.59839357429718,249,1,99.59839357429718,Broad full-year representation,Kenya Re-Insurance Corporation,Liquid
+KNRE,2009,247,247,2009-01-04,2009-12-31,100.0,247,0,100.0,Broad full-year representation,Kenya Re-Insurance Corporation,Liquid
+KNRE,2010,253,253,2010-01-02,2010-12-31,100.0,253,0,100.0,Broad full-year representation,Kenya Re-Insurance Corporation,Liquid
+KNRE,2011,250,250,2011-01-02,2011-12-30,100.0,250,0,100.0,Broad full-year representation,Kenya Re-Insurance Corporation,Liquid
+KNRE,2012,251,251,2012-01-02,2012-12-31,100.0,251,0,100.0,Broad full-year representation,Kenya Re-Insurance Corporation,Liquid
+KNRE,2013,247,247,2013-01-02,2013-12-31,100.0,247,0,100.0,Broad full-year representation,Kenya Re-Insurance Corporation,Liquid
+KNRE,2014,251,251,2014-01-02,2014-12-31,100.0,251,0,100.0,Broad full-year representation,Kenya Re-Insurance Corporation,Liquid
+KNRE,2015,251,251,2015-01-02,2015-12-31,100.0,251,0,100.0,Broad full-year representation,Kenya Re-Insurance Corporation,Liquid
+KNRE,2016,248,248,2016-01-04,2016-12-30,100.0,248,0,100.0,Broad full-year representation,Kenya Re-Insurance Corporation,Liquid
+KNRE,2017,242,242,2017-01-03,2017-12-29,100.0,242,0,100.0,Broad full-year representation,Kenya Re-Insurance Corporation,Liquid
+KNRE,2018,250,250,2018-01-02,2018-12-31,100.0,250,0,100.0,Broad full-year representation,Kenya Re-Insurance Corporation,Liquid
+KNRE,2019,250,250,2019-01-02,2019-12-31,100.0,250,0,100.0,Broad full-year representation,Kenya Re-Insurance Corporation,Liquid
+KNRE,2020,252,252,2020-01-02,2020-12-31,100.0,252,0,100.0,Broad full-year representation,Kenya Re-Insurance Corporation,Liquid
+KNRE,2021,250,250,2021-01-04,2021-12-31,100.0,250,0,100.0,Broad full-year representation,Kenya Re-Insurance Corporation,Liquid
+KNRE,2022,246,246,2022-01-03,2022-12-30,100.0,246,0,100.0,Broad full-year representation,Kenya Re-Insurance Corporation,Liquid
+KNRE,2023,243,243,2023-01-03,2023-12-29,100.0,243,0,100.0,Broad full-year representation,Kenya Re-Insurance Corporation,Liquid
+KNRE,2024,249,249,2024-01-02,2024-12-31,100.0,249,0,100.0,Broad full-year representation,Kenya Re-Insurance Corporation,Liquid
+KNRE,2025,208,208,2025-01-02,2025-10-31,100.0,208,0,100.0,Broad full-year representation,Kenya Re-Insurance Corporation,Liquid
+KPLC,2007,248,248,2007-01-02,2007-12-24,100.0,248,0,100.0,Broad full-year representation,Kenya Power and Lighting,Liquid
+KPLC,2008,249,247,2008-01-02,2008-12-31,99.19678714859438,249,2,99.19678714859438,Broad full-year representation,Kenya Power and Lighting,Liquid
+KPLC,2009,247,246,2009-01-04,2009-12-31,99.59514170040485,247,1,99.59514170040485,Broad full-year representation,Kenya Power and Lighting,Liquid
+KPLC,2010,253,253,2010-01-02,2010-12-31,100.0,253,0,100.0,Broad full-year representation,Kenya Power and Lighting,Liquid
+KPLC,2011,250,250,2011-01-02,2011-12-30,100.0,250,0,100.0,Broad full-year representation,Kenya Power and Lighting,Liquid
+KPLC,2012,251,251,2012-01-02,2012-12-31,100.0,251,0,100.0,Broad full-year representation,Kenya Power and Lighting,Liquid
+KPLC,2013,247,247,2013-01-02,2013-12-31,100.0,247,0,100.0,Broad full-year representation,Kenya Power and Lighting,Liquid
+KPLC,2014,251,251,2014-01-02,2014-12-31,100.0,251,0,100.0,Broad full-year representation,Kenya Power and Lighting,Liquid
+KPLC,2015,251,251,2015-01-02,2015-12-31,100.0,251,0,100.0,Broad full-year representation,Kenya Power and Lighting,Liquid
+KPLC,2016,248,248,2016-01-04,2016-12-30,100.0,248,0,100.0,Broad full-year representation,Kenya Power and Lighting,Liquid
+KPLC,2017,242,242,2017-01-03,2017-12-29,100.0,242,0,100.0,Broad full-year representation,Kenya Power and Lighting,Liquid
+KPLC,2018,250,250,2018-01-02,2018-12-31,100.0,250,0,100.0,Broad full-year representation,Kenya Power and Lighting,Liquid
+KPLC,2019,250,250,2019-01-02,2019-12-31,100.0,250,0,100.0,Broad full-year representation,Kenya Power and Lighting,Liquid
+KPLC,2020,252,252,2020-01-02,2020-12-31,100.0,252,0,100.0,Broad full-year representation,Kenya Power and Lighting,Liquid
+KPLC,2021,250,250,2021-01-04,2021-12-31,100.0,250,0,100.0,Broad full-year representation,Kenya Power and Lighting,Liquid
+KPLC,2022,246,246,2022-01-03,2022-12-30,100.0,246,0,100.0,Broad full-year representation,Kenya Power and Lighting,Liquid
+KPLC,2023,243,243,2023-01-03,2023-12-29,100.0,243,0,100.0,Broad full-year representation,Kenya Power and Lighting,Liquid
+KPLC,2024,249,249,2024-01-02,2024-12-31,100.0,249,0,100.0,Broad full-year representation,Kenya Power and Lighting,Liquid
+KPLC,2025,208,208,2025-01-02,2025-10-31,100.0,208,0,100.0,Broad full-year representation,Kenya Power and Lighting,Liquid
+KQ,2007,248,248,2007-01-02,2007-12-24,100.0,248,0,100.0,Broad full-year representation,Kenya Airways,Insufficient Data
+KQ,2008,249,248,2008-01-02,2008-12-31,99.59839357429718,249,1,99.59839357429718,Broad full-year representation,Kenya Airways,Insufficient Data
+KQ,2009,247,247,2009-01-04,2009-12-31,100.0,247,0,100.0,Broad full-year representation,Kenya Airways,Insufficient Data
+KQ,2010,253,253,2010-01-02,2010-12-31,100.0,253,0,100.0,Broad full-year representation,Kenya Airways,Insufficient Data
+KQ,2011,250,250,2011-01-02,2011-12-30,100.0,250,0,100.0,Broad full-year representation,Kenya Airways,Insufficient Data
+KQ,2012,251,251,2012-01-02,2012-12-31,100.0,251,0,100.0,Broad full-year representation,Kenya Airways,Insufficient Data
+KQ,2013,247,247,2013-01-02,2013-12-31,100.0,247,0,100.0,Broad full-year representation,Kenya Airways,Insufficient Data
+KQ,2014,251,251,2014-01-02,2014-12-31,100.0,251,0,100.0,Broad full-year representation,Kenya Airways,Insufficient Data
+KQ,2015,251,251,2015-01-02,2015-12-31,100.0,251,0,100.0,Broad full-year representation,Kenya Airways,Insufficient Data
+KQ,2016,248,248,2016-01-04,2016-12-30,100.0,248,0,100.0,Broad full-year representation,Kenya Airways,Insufficient Data
+KQ,2017,242,242,2017-01-03,2017-12-29,100.0,242,0,100.0,Broad full-year representation,Kenya Airways,Insufficient Data
+KQ,2018,250,250,2018-01-02,2018-12-31,100.0,250,0,100.0,Broad full-year representation,Kenya Airways,Insufficient Data
+KQ,2019,250,250,2019-01-02,2019-12-31,100.0,250,0,100.0,Broad full-year representation,Kenya Airways,Insufficient Data
+KQ,2020,252,252,2020-01-02,2020-12-31,100.0,252,0,100.0,Broad full-year representation,Kenya Airways,Insufficient Data
+KQ,2021,250,250,2021-01-04,2021-12-31,100.0,250,0,100.0,Broad full-year representation,Kenya Airways,Insufficient Data
+KQ,2022,246,246,2022-01-03,2022-12-30,100.0,246,0,100.0,Broad full-year representation,Kenya Airways,Insufficient Data
+KQ,2023,243,243,2023-01-03,2023-12-29,100.0,243,0,100.0,Broad full-year representation,Kenya Airways,Insufficient Data
+KQ,2024,249,249,2024-01-02,2024-12-31,100.0,249,0,100.0,Broad full-year representation,Kenya Airways,Insufficient Data
+KQ,2025,208,208,2025-01-02,2025-10-31,100.0,208,0,100.0,Broad full-year representation,Kenya Airways,Insufficient Data
+KUKZ,2007,248,190,2007-01-02,2007-12-24,76.61290322580645,248,58,76.61290322580645,Potential gaps within observed span,Kakuzi,Insufficient Data
+KUKZ,2008,249,168,2008-01-07,2008-12-30,67.46987951807229,246,78,68.29268292682927,Potential gaps within observed span,Kakuzi,Insufficient Data
+KUKZ,2009,247,236,2009-01-04,2009-12-31,95.54655870445345,247,11,95.54655870445345,Broad full-year representation,Kakuzi,Insufficient Data
+KUKZ,2010,253,253,2010-01-02,2010-12-31,100.0,253,0,100.0,Broad full-year representation,Kakuzi,Insufficient Data
+KUKZ,2011,250,250,2011-01-02,2011-12-30,100.0,250,0,100.0,Broad full-year representation,Kakuzi,Insufficient Data
+KUKZ,2012,251,251,2012-01-02,2012-12-31,100.0,251,0,100.0,Broad full-year representation,Kakuzi,Insufficient Data
+KUKZ,2013,247,247,2013-01-02,2013-12-31,100.0,247,0,100.0,Broad full-year representation,Kakuzi,Insufficient Data
+KUKZ,2014,251,251,2014-01-02,2014-12-31,100.0,251,0,100.0,Broad full-year representation,Kakuzi,Insufficient Data
+KUKZ,2015,251,251,2015-01-02,2015-12-31,100.0,251,0,100.0,Broad full-year representation,Kakuzi,Insufficient Data
+KUKZ,2016,248,248,2016-01-04,2016-12-30,100.0,248,0,100.0,Broad full-year representation,Kakuzi,Insufficient Data
+KUKZ,2017,242,242,2017-01-03,2017-12-29,100.0,242,0,100.0,Broad full-year representation,Kakuzi,Insufficient Data
+KUKZ,2018,250,250,2018-01-02,2018-12-31,100.0,250,0,100.0,Broad full-year representation,Kakuzi,Insufficient Data
+KUKZ,2019,250,250,2019-01-02,2019-12-31,100.0,250,0,100.0,Broad full-year representation,Kakuzi,Insufficient Data
+KUKZ,2020,252,252,2020-01-02,2020-12-31,100.0,252,0,100.0,Broad full-year representation,Kakuzi,Insufficient Data
+KUKZ,2021,250,250,2021-01-04,2021-12-31,100.0,250,0,100.0,Broad full-year representation,Kakuzi,Insufficient Data
+KUKZ,2022,246,246,2022-01-03,2022-12-30,100.0,246,0,100.0,Broad full-year representation,Kakuzi,Insufficient Data
+KUKZ,2023,243,243,2023-01-03,2023-12-29,100.0,243,0,100.0,Broad full-year representation,Kakuzi,Insufficient Data
+KUKZ,2024,249,249,2024-01-02,2024-12-31,100.0,249,0,100.0,Broad full-year representation,Kakuzi,Insufficient Data
+KUKZ,2025,208,208,2025-01-02,2025-10-31,100.0,208,0,100.0,Broad full-year representation,Kakuzi,Insufficient Data
+KURV,2014,251,32,2014-11-13,2014-12-31,12.749003984063744,32,0,100.0,Partial-year history with good within-span coverage,Kurwitu Ventures Ltd,Insufficient Data
+KURV,2015,251,251,2015-01-02,2015-12-31,100.0,251,0,100.0,Broad full-year representation,Kurwitu Ventures Ltd,Insufficient Data
+KURV,2016,248,248,2016-01-04,2016-12-30,100.0,248,0,100.0,Broad full-year representation,Kurwitu Ventures Ltd,Insufficient Data
+KURV,2017,242,242,2017-01-03,2017-12-29,100.0,242,0,100.0,Broad full-year representation,Kurwitu Ventures Ltd,Insufficient Data
+KURV,2018,250,250,2018-01-02,2018-12-31,100.0,250,0,100.0,Broad full-year representation,Kurwitu Ventures Ltd,Insufficient Data
+KURV,2019,250,250,2019-01-02,2019-12-31,100.0,250,0,100.0,Broad full-year representation,Kurwitu Ventures Ltd,Insufficient Data
+KURV,2020,252,252,2020-01-02,2020-12-31,100.0,252,0,100.0,Broad full-year representation,Kurwitu Ventures Ltd,Insufficient Data
+KURV,2021,250,250,2021-01-04,2021-12-31,100.0,250,0,100.0,Broad full-year representation,Kurwitu Ventures Ltd,Insufficient Data
+KURV,2022,246,246,2022-01-03,2022-12-30,100.0,246,0,100.0,Broad full-year representation,Kurwitu Ventures Ltd,Insufficient Data
+KURV,2023,243,243,2023-01-03,2023-12-29,100.0,243,0,100.0,Broad full-year representation,Kurwitu Ventures Ltd,Insufficient Data
+KURV,2024,249,249,2024-01-02,2024-12-31,100.0,249,0,100.0,Broad full-year representation,Kurwitu Ventures Ltd,Insufficient Data
+KURV,2025,208,208,2025-01-02,2025-10-31,100.0,208,0,100.0,Broad full-year representation,Kurwitu Ventures Ltd,Insufficient Data
+LBTY,2013,247,247,2013-01-02,2013-12-31,100.0,247,0,100.0,Broad full-year representation,Liberty Kenya Holdings Ltd,Liquid
+LBTY,2014,251,251,2014-01-02,2014-12-31,100.0,251,0,100.0,Broad full-year representation,Liberty Kenya Holdings Ltd,Liquid
+LBTY,2015,251,251,2015-01-02,2015-12-31,100.0,251,0,100.0,Broad full-year representation,Liberty Kenya Holdings Ltd,Liquid
+LBTY,2016,248,248,2016-01-04,2016-12-30,100.0,248,0,100.0,Broad full-year representation,Liberty Kenya Holdings Ltd,Liquid
+LBTY,2017,242,242,2017-01-03,2017-12-29,100.0,242,0,100.0,Broad full-year representation,Liberty Kenya Holdings Ltd,Liquid
+LBTY,2018,250,250,2018-01-02,2018-12-31,100.0,250,0,100.0,Broad full-year representation,Liberty Kenya Holdings Ltd,Liquid
+LBTY,2019,250,250,2019-01-02,2019-12-31,100.0,250,0,100.0,Broad full-year representation,Liberty Kenya Holdings Ltd,Liquid
+LBTY,2020,252,252,2020-01-02,2020-12-31,100.0,252,0,100.0,Broad full-year representation,Liberty Kenya Holdings Ltd,Liquid
+LBTY,2021,250,250,2021-01-04,2021-12-31,100.0,250,0,100.0,Broad full-year representation,Liberty Kenya Holdings Ltd,Liquid
+LBTY,2022,246,246,2022-01-03,2022-12-30,100.0,246,0,100.0,Broad full-year representation,Liberty Kenya Holdings Ltd,Liquid
+LBTY,2023,243,243,2023-01-03,2023-12-29,100.0,243,0,100.0,Broad full-year representation,Liberty Kenya Holdings Ltd,Liquid
+LBTY,2024,249,249,2024-01-02,2024-12-31,100.0,249,0,100.0,Broad full-year representation,Liberty Kenya Holdings Ltd,Liquid
+LBTY,2025,208,208,2025-01-02,2025-10-31,100.0,208,0,100.0,Broad full-year representation,Liberty Kenya Holdings Ltd,Liquid
+LIMT,2007,248,7,2007-03-15,2007-07-13,2.82258064516129,86,79,8.13953488372093,Potential gaps within observed span,Limuru Tea,Insufficient Data
+LIMT,2008,249,5,2008-04-12,2008-10-15,2.0080321285140563,130,125,3.8461538461538463,Potential gaps within observed span,Limuru Tea,Insufficient Data
+LIMT,2009,247,227,2009-01-04,2009-12-31,91.90283400809717,247,20,91.90283400809717,Broad full-year representation,Limuru Tea,Insufficient Data
+LIMT,2010,253,253,2010-01-02,2010-12-31,100.0,253,0,100.0,Broad full-year representation,Limuru Tea,Insufficient Data
+LIMT,2011,250,250,2011-01-02,2011-12-30,100.0,250,0,100.0,Broad full-year representation,Limuru Tea,Insufficient Data
+LIMT,2012,251,251,2012-01-02,2012-12-31,100.0,251,0,100.0,Broad full-year representation,Limuru Tea,Insufficient Data
+LIMT,2013,247,247,2013-01-02,2013-12-31,100.0,247,0,100.0,Broad full-year representation,Limuru Tea,Insufficient Data
+LIMT,2014,251,251,2014-01-02,2014-12-31,100.0,251,0,100.0,Broad full-year representation,Limuru Tea,Insufficient Data
+LIMT,2015,251,251,2015-01-02,2015-12-31,100.0,251,0,100.0,Broad full-year representation,Limuru Tea,Insufficient Data
+LIMT,2016,248,248,2016-01-04,2016-12-30,100.0,248,0,100.0,Broad full-year representation,Limuru Tea,Insufficient Data
+LIMT,2017,242,242,2017-01-03,2017-12-29,100.0,242,0,100.0,Broad full-year representation,Limuru Tea,Insufficient Data
+LIMT,2018,250,250,2018-01-02,2018-12-31,100.0,250,0,100.0,Broad full-year representation,Limuru Tea,Insufficient Data
+LIMT,2019,250,250,2019-01-02,2019-12-31,100.0,250,0,100.0,Broad full-year representation,Limuru Tea,Insufficient Data
+LIMT,2020,252,252,2020-01-02,2020-12-31,100.0,252,0,100.0,Broad full-year representation,Limuru Tea,Insufficient Data
+LIMT,2021,250,250,2021-01-04,2021-12-31,100.0,250,0,100.0,Broad full-year representation,Limuru Tea,Insufficient Data
+LIMT,2022,246,246,2022-01-03,2022-12-30,100.0,246,0,100.0,Broad full-year representation,Limuru Tea,Insufficient Data
+LIMT,2023,243,243,2023-01-03,2023-12-29,100.0,243,0,100.0,Broad full-year representation,Limuru Tea,Insufficient Data
+LIMT,2024,249,249,2024-01-02,2024-12-31,100.0,249,0,100.0,Broad full-year representation,Limuru Tea,Insufficient Data
+LIMT,2025,208,208,2025-01-02,2025-10-31,100.0,208,0,100.0,Broad full-year representation,Limuru Tea,Insufficient Data
+LKL,2012,251,238,2012-01-02,2012-12-31,94.82071713147411,251,13,94.82071713147411,Broad full-year representation,Longhorn Kenya,Liquid
+LKL,2013,247,247,2013-01-02,2013-12-31,100.0,247,0,100.0,Broad full-year representation,Longhorn Kenya,Liquid
+LKL,2014,251,251,2014-01-02,2014-12-31,100.0,251,0,100.0,Broad full-year representation,Longhorn Kenya,Liquid
+LKL,2015,251,251,2015-01-02,2015-12-31,100.0,251,0,100.0,Broad full-year representation,Longhorn Kenya,Liquid
+LKL,2016,248,248,2016-01-04,2016-12-30,100.0,248,0,100.0,Broad full-year representation,Longhorn Kenya,Liquid
+LKL,2017,242,242,2017-01-03,2017-12-29,100.0,242,0,100.0,Broad full-year representation,Longhorn Kenya,Liquid
+LKL,2018,250,250,2018-01-02,2018-12-31,100.0,250,0,100.0,Broad full-year representation,Longhorn Kenya,Liquid
+LKL,2019,250,250,2019-01-02,2019-12-31,100.0,250,0,100.0,Broad full-year representation,Longhorn Kenya,Liquid
+LKL,2020,252,252,2020-01-02,2020-12-31,100.0,252,0,100.0,Broad full-year representation,Longhorn Kenya,Liquid
+LKL,2021,250,250,2021-01-04,2021-12-31,100.0,250,0,100.0,Broad full-year representation,Longhorn Kenya,Liquid
+LKL,2022,246,246,2022-01-03,2022-12-30,100.0,246,0,100.0,Broad full-year representation,Longhorn Kenya,Liquid
+LKL,2023,243,243,2023-01-03,2023-12-29,100.0,243,0,100.0,Broad full-year representation,Longhorn Kenya,Liquid
+LKL,2024,249,249,2024-01-02,2024-12-31,100.0,249,0,100.0,Broad full-year representation,Longhorn Kenya,Liquid
+LKL,2025,208,208,2025-01-02,2025-10-31,100.0,208,0,100.0,Broad full-year representation,Longhorn Kenya,Liquid
+MASH,2007,248,129,2007-01-03,2007-12-24,52.016129032258064,247,118,52.226720647773284,Potential gaps within observed span,Marshalls (E.A.),Illiquid
+MASH,2008,249,25,2008-01-07,2008-12-30,10.040160642570282,246,221,10.16260162601626,Potential gaps within observed span,Marshalls (E.A.),Illiquid
+MASH,2009,247,227,2009-01-04,2009-12-31,91.90283400809717,247,20,91.90283400809717,Broad full-year representation,Marshalls (E.A.),Illiquid
+MASH,2010,253,253,2010-01-02,2010-12-31,100.0,253,0,100.0,Broad full-year representation,Marshalls (E.A.),Illiquid
+MASH,2011,250,250,2011-01-02,2011-12-30,100.0,250,0,100.0,Broad full-year representation,Marshalls (E.A.),Illiquid
+MASH,2012,251,251,2012-01-02,2012-12-31,100.0,251,0,100.0,Broad full-year representation,Marshalls (E.A.),Illiquid
+MSC,2007,248,248,2007-01-02,2007-12-24,100.0,248,0,100.0,Broad full-year representation,Mumias Sugar,Insufficient Data
+MSC,2008,249,249,2008-01-02,2008-12-31,100.0,249,0,100.0,Broad full-year representation,Mumias Sugar,Insufficient Data
+MSC,2009,247,247,2009-01-04,2009-12-31,100.0,247,0,100.0,Broad full-year representation,Mumias Sugar,Insufficient Data
+MSC,2010,253,253,2010-01-02,2010-12-31,100.0,253,0,100.0,Broad full-year representation,Mumias Sugar,Insufficient Data
+MSC,2011,250,250,2011-01-02,2011-12-30,100.0,250,0,100.0,Broad full-year representation,Mumias Sugar,Insufficient Data
+MSC,2012,251,251,2012-01-02,2012-12-31,100.0,251,0,100.0,Broad full-year representation,Mumias Sugar,Insufficient Data
+MSC,2013,247,247,2013-01-02,2013-12-31,100.0,247,0,100.0,Broad full-year representation,Mumias Sugar,Insufficient Data
+MSC,2014,251,251,2014-01-02,2014-12-31,100.0,251,0,100.0,Broad full-year representation,Mumias Sugar,Insufficient Data
+MSC,2015,251,251,2015-01-02,2015-12-31,100.0,251,0,100.0,Broad full-year representation,Mumias Sugar,Insufficient Data
+MSC,2016,248,248,2016-01-04,2016-12-30,100.0,248,0,100.0,Broad full-year representation,Mumias Sugar,Insufficient Data
+MSC,2017,242,242,2017-01-03,2017-12-29,100.0,242,0,100.0,Broad full-year representation,Mumias Sugar,Insufficient Data
+MSC,2018,250,250,2018-01-02,2018-12-31,100.0,250,0,100.0,Broad full-year representation,Mumias Sugar,Insufficient Data
+MSC,2019,250,200,2019-01-02,2019-10-16,80.0,200,0,100.0,Broad full-year representation,Mumias Sugar,Insufficient Data
+MSC,2020,252,0,,,0.0,0,0,,"No observations in year - investigate listing, suspension, delisting, or source gap",Mumias Sugar,Insufficient Data
+MSC,2021,250,0,,,0.0,0,0,,"No observations in year - investigate listing, suspension, delisting, or source gap",Mumias Sugar,Insufficient Data
+MSC,2022,246,246,2022-01-03,2022-12-30,100.0,246,0,100.0,Broad full-year representation,Mumias Sugar,Insufficient Data
+MSC,2023,243,243,2023-01-03,2023-12-29,100.0,243,0,100.0,Broad full-year representation,Mumias Sugar,Insufficient Data
+MSC,2024,249,249,2024-01-02,2024-12-31,100.0,249,0,100.0,Broad full-year representation,Mumias Sugar,Insufficient Data
+MSC,2025,208,208,2025-01-02,2025-10-31,100.0,208,0,100.0,Broad full-year representation,Mumias Sugar,Insufficient Data
+NBK,2007,248,248,2007-01-02,2007-12-24,100.0,248,0,100.0,Broad full-year representation,National Bank of Kenya,Insufficient Data
+NBK,2008,249,247,2008-01-02,2008-12-31,99.19678714859438,249,2,99.19678714859438,Broad full-year representation,National Bank of Kenya,Insufficient Data
+NBK,2009,247,247,2009-01-04,2009-12-31,100.0,247,0,100.0,Broad full-year representation,National Bank of Kenya,Insufficient Data
+NBK,2010,253,253,2010-01-02,2010-12-31,100.0,253,0,100.0,Broad full-year representation,National Bank of Kenya,Insufficient Data
+NBK,2011,250,250,2011-01-02,2011-12-30,100.0,250,0,100.0,Broad full-year representation,National Bank of Kenya,Insufficient Data
+NBK,2012,251,251,2012-01-02,2012-12-31,100.0,251,0,100.0,Broad full-year representation,National Bank of Kenya,Insufficient Data
+NBK,2013,247,247,2013-01-02,2013-12-31,100.0,247,0,100.0,Broad full-year representation,National Bank of Kenya,Insufficient Data
+NBK,2014,251,251,2014-01-02,2014-12-31,100.0,251,0,100.0,Broad full-year representation,National Bank of Kenya,Insufficient Data
+NBK,2015,251,251,2015-01-02,2015-12-31,100.0,251,0,100.0,Broad full-year representation,National Bank of Kenya,Insufficient Data
+NBK,2016,248,248,2016-01-04,2016-12-30,100.0,248,0,100.0,Broad full-year representation,National Bank of Kenya,Insufficient Data
+NBK,2017,242,242,2017-01-03,2017-12-29,100.0,242,0,100.0,Broad full-year representation,National Bank of Kenya,Insufficient Data
+NBK,2018,250,250,2018-01-02,2018-12-31,100.0,250,0,100.0,Broad full-year representation,National Bank of Kenya,Insufficient Data
+NBK,2019,250,250,2019-01-02,2019-12-31,100.0,250,0,100.0,Broad full-year representation,National Bank of Kenya,Insufficient Data
+NBK,2020,252,252,2020-01-02,2020-12-31,100.0,252,0,100.0,Broad full-year representation,National Bank of Kenya,Insufficient Data
+NBK,2021,250,250,2021-01-04,2021-12-31,100.0,250,0,100.0,Broad full-year representation,National Bank of Kenya,Insufficient Data
+NBK,2022,246,246,2022-01-03,2022-12-30,100.0,246,0,100.0,Broad full-year representation,National Bank of Kenya,Insufficient Data
+NBK,2023,243,243,2023-01-03,2023-12-29,100.0,243,0,100.0,Broad full-year representation,National Bank of Kenya,Insufficient Data
+NBK,2024,249,249,2024-01-02,2024-12-31,100.0,249,0,100.0,Broad full-year representation,National Bank of Kenya,Insufficient Data
+NBV,2016,248,132,2016-06-21,2016-12-30,53.2258064516129,132,0,100.0,Partial-year history with good within-span coverage,Nairobi Business Ventures Ltd,Liquid
+NBV,2017,242,242,2017-01-03,2017-12-29,100.0,242,0,100.0,Broad full-year representation,Nairobi Business Ventures Ltd,Liquid
+NBV,2018,250,250,2018-01-02,2018-12-31,100.0,250,0,100.0,Broad full-year representation,Nairobi Business Ventures Ltd,Liquid
+NBV,2019,250,250,2019-01-02,2019-12-31,100.0,250,0,100.0,Broad full-year representation,Nairobi Business Ventures Ltd,Liquid
+NBV,2020,252,252,2020-01-02,2020-12-31,100.0,252,0,100.0,Broad full-year representation,Nairobi Business Ventures Ltd,Liquid
+NBV,2021,250,250,2021-01-04,2021-12-31,100.0,250,0,100.0,Broad full-year representation,Nairobi Business Ventures Ltd,Liquid
+NBV,2022,246,246,2022-01-03,2022-12-30,100.0,246,0,100.0,Broad full-year representation,Nairobi Business Ventures Ltd,Liquid
+NBV,2023,243,243,2023-01-03,2023-12-29,100.0,243,0,100.0,Broad full-year representation,Nairobi Business Ventures Ltd,Liquid
+NBV,2024,249,249,2024-01-02,2024-12-31,100.0,249,0,100.0,Broad full-year representation,Nairobi Business Ventures Ltd,Liquid
+NBV,2025,208,208,2025-01-02,2025-10-31,100.0,208,0,100.0,Broad full-year representation,Nairobi Business Ventures Ltd,Liquid
+NCBA,2013,247,247,2013-01-02,2013-12-31,100.0,247,0,100.0,Broad full-year representation,NCBA Group Plc,Liquid
+NCBA,2014,251,251,2014-01-02,2014-12-31,100.0,251,0,100.0,Broad full-year representation,NCBA Group Plc,Liquid
+NCBA,2015,251,251,2015-01-02,2015-12-31,100.0,251,0,100.0,Broad full-year representation,NCBA Group Plc,Liquid
+NCBA,2016,248,248,2016-01-04,2016-12-30,100.0,248,0,100.0,Broad full-year representation,NCBA Group Plc,Liquid
+NCBA,2017,242,242,2017-01-03,2017-12-29,100.0,242,0,100.0,Broad full-year representation,NCBA Group Plc,Liquid
+NCBA,2018,250,250,2018-01-02,2018-12-31,100.0,250,0,100.0,Broad full-year representation,NCBA Group Plc,Liquid
+NCBA,2019,250,250,2019-01-02,2019-12-31,100.0,250,0,100.0,Broad full-year representation,NCBA Group Plc,Liquid
+NCBA,2020,252,252,2020-01-02,2020-12-31,100.0,252,0,100.0,Broad full-year representation,NCBA Group Plc,Liquid
+NCBA,2021,250,250,2021-01-04,2021-12-31,100.0,250,0,100.0,Broad full-year representation,NCBA Group Plc,Liquid
+NCBA,2022,246,246,2022-01-03,2022-12-30,100.0,246,0,100.0,Broad full-year representation,NCBA Group Plc,Liquid
+NCBA,2023,243,243,2023-01-03,2023-12-29,100.0,243,0,100.0,Broad full-year representation,NCBA Group Plc,Liquid
+NCBA,2024,249,249,2024-01-02,2024-12-31,100.0,249,0,100.0,Broad full-year representation,NCBA Group Plc,Liquid
+NCBA,2025,208,208,2025-01-02,2025-10-31,100.0,208,0,100.0,Broad full-year representation,NCBA Group Plc,Liquid
+NIC,2007,248,248,2007-01-02,2007-12-24,100.0,248,0,100.0,Broad full-year representation,NIC Bank,Liquid
+NIC,2008,249,248,2008-01-02,2008-12-31,99.59839357429718,249,1,99.59839357429718,Broad full-year representation,NIC Bank,Liquid
+NIC,2009,247,247,2009-01-04,2009-12-31,100.0,247,0,100.0,Broad full-year representation,NIC Bank,Liquid
+NIC,2010,253,253,2010-01-02,2010-12-31,100.0,253,0,100.0,Broad full-year representation,NIC Bank,Liquid
+NIC,2011,250,250,2011-01-02,2011-12-30,100.0,250,0,100.0,Broad full-year representation,NIC Bank,Liquid
+NIC,2012,251,251,2012-01-02,2012-12-31,100.0,251,0,100.0,Broad full-year representation,NIC Bank,Liquid
+NMG,2007,248,248,2007-01-02,2007-12-24,100.0,248,0,100.0,Broad full-year representation,Nation Media Group,Liquid
+NMG,2008,249,247,2008-01-02,2008-12-31,99.19678714859438,249,2,99.19678714859438,Broad full-year representation,Nation Media Group,Liquid
+NMG,2009,247,247,2009-01-04,2009-12-31,100.0,247,0,100.0,Broad full-year representation,Nation Media Group,Liquid
+NMG,2010,253,253,2010-01-02,2010-12-31,100.0,253,0,100.0,Broad full-year representation,Nation Media Group,Liquid
+NMG,2011,250,250,2011-01-02,2011-12-30,100.0,250,0,100.0,Broad full-year representation,Nation Media Group,Liquid
+NMG,2012,251,251,2012-01-02,2012-12-31,100.0,251,0,100.0,Broad full-year representation,Nation Media Group,Liquid
+NMG,2013,247,247,2013-01-02,2013-12-31,100.0,247,0,100.0,Broad full-year representation,Nation Media Group,Liquid
+NMG,2014,251,251,2014-01-02,2014-12-31,100.0,251,0,100.0,Broad full-year representation,Nation Media Group,Liquid
+NMG,2015,251,251,2015-01-02,2015-12-31,100.0,251,0,100.0,Broad full-year representation,Nation Media Group,Liquid
+NMG,2016,248,248,2016-01-04,2016-12-30,100.0,248,0,100.0,Broad full-year representation,Nation Media Group,Liquid
+NMG,2017,242,242,2017-01-03,2017-12-29,100.0,242,0,100.0,Broad full-year representation,Nation Media Group,Liquid
+NMG,2018,250,250,2018-01-02,2018-12-31,100.0,250,0,100.0,Broad full-year representation,Nation Media Group,Liquid
+NMG,2019,250,250,2019-01-02,2019-12-31,100.0,250,0,100.0,Broad full-year representation,Nation Media Group,Liquid
+NMG,2020,252,252,2020-01-02,2020-12-31,100.0,252,0,100.0,Broad full-year representation,Nation Media Group,Liquid
+NMG,2021,250,250,2021-01-04,2021-12-31,100.0,250,0,100.0,Broad full-year representation,Nation Media Group,Liquid
+NMG,2022,246,246,2022-01-03,2022-12-30,100.0,246,0,100.0,Broad full-year representation,Nation Media Group,Liquid
+NMG,2023,243,243,2023-01-03,2023-12-29,100.0,243,0,100.0,Broad full-year representation,Nation Media Group,Liquid
+NMG,2024,249,249,2024-01-02,2024-12-31,100.0,249,0,100.0,Broad full-year representation,Nation Media Group,Liquid
+NMG,2025,208,208,2025-01-02,2025-10-31,100.0,208,0,100.0,Broad full-year representation,Nation Media Group,Liquid
+NSE,2014,251,78,2014-09-09,2014-12-31,31.07569721115538,78,0,100.0,Partial-year history with good within-span coverage,Nairobi Securities Exchange Plc,Liquid
+NSE,2015,251,251,2015-01-02,2015-12-31,100.0,251,0,100.0,Broad full-year representation,Nairobi Securities Exchange Plc,Liquid
+NSE,2016,248,248,2016-01-04,2016-12-30,100.0,248,0,100.0,Broad full-year representation,Nairobi Securities Exchange Plc,Liquid
+NSE,2017,242,242,2017-01-03,2017-12-29,100.0,242,0,100.0,Broad full-year representation,Nairobi Securities Exchange Plc,Liquid
+NSE,2018,250,250,2018-01-02,2018-12-31,100.0,250,0,100.0,Broad full-year representation,Nairobi Securities Exchange Plc,Liquid
+NSE,2019,250,250,2019-01-02,2019-12-31,100.0,250,0,100.0,Broad full-year representation,Nairobi Securities Exchange Plc,Liquid
+NSE,2020,252,252,2020-01-02,2020-12-31,100.0,252,0,100.0,Broad full-year representation,Nairobi Securities Exchange Plc,Liquid
+NSE,2021,250,250,2021-01-04,2021-12-31,100.0,250,0,100.0,Broad full-year representation,Nairobi Securities Exchange Plc,Liquid
+NSE,2022,246,246,2022-01-03,2022-12-30,100.0,246,0,100.0,Broad full-year representation,Nairobi Securities Exchange Plc,Liquid
+NSE,2023,243,243,2023-01-03,2023-12-29,100.0,243,0,100.0,Broad full-year representation,Nairobi Securities Exchange Plc,Liquid
+NSE,2024,249,249,2024-01-02,2024-12-31,100.0,249,0,100.0,Broad full-year representation,Nairobi Securities Exchange Plc,Liquid
+NSE,2025,208,208,2025-01-02,2025-10-31,100.0,208,0,100.0,Broad full-year representation,Nairobi Securities Exchange Plc,Liquid
+OCH,2007,248,235,2007-01-02,2007-12-24,94.75806451612904,248,13,94.75806451612904,Broad full-year representation,Olympia Capital Holdings,Liquid
+OCH,2008,249,232,2008-01-02,2008-12-31,93.17269076305222,249,17,93.17269076305222,Broad full-year representation,Olympia Capital Holdings,Liquid
+OCH,2009,247,246,2009-01-04,2009-12-31,99.59514170040485,247,1,99.59514170040485,Broad full-year representation,Olympia Capital Holdings,Liquid
+OCH,2010,253,253,2010-01-02,2010-12-31,100.0,253,0,100.0,Broad full-year representation,Olympia Capital Holdings,Liquid
+OCH,2011,250,250,2011-01-02,2011-12-30,100.0,250,0,100.0,Broad full-year representation,Olympia Capital Holdings,Liquid
+OCH,2012,251,251,2012-01-02,2012-12-31,100.0,251,0,100.0,Broad full-year representation,Olympia Capital Holdings,Liquid
+OCH,2013,247,247,2013-01-02,2013-12-31,100.0,247,0,100.0,Broad full-year representation,Olympia Capital Holdings,Liquid
+OCH,2014,251,251,2014-01-02,2014-12-31,100.0,251,0,100.0,Broad full-year representation,Olympia Capital Holdings,Liquid
+OCH,2015,251,251,2015-01-02,2015-12-31,100.0,251,0,100.0,Broad full-year representation,Olympia Capital Holdings,Liquid
+OCH,2016,248,248,2016-01-04,2016-12-30,100.0,248,0,100.0,Broad full-year representation,Olympia Capital Holdings,Liquid
+OCH,2017,242,242,2017-01-03,2017-12-29,100.0,242,0,100.0,Broad full-year representation,Olympia Capital Holdings,Liquid
+OCH,2018,250,250,2018-01-02,2018-12-31,100.0,250,0,100.0,Broad full-year representation,Olympia Capital Holdings,Liquid
+OCH,2019,250,250,2019-01-02,2019-12-31,100.0,250,0,100.0,Broad full-year representation,Olympia Capital Holdings,Liquid
+OCH,2020,252,252,2020-01-02,2020-12-31,100.0,252,0,100.0,Broad full-year representation,Olympia Capital Holdings,Liquid
+OCH,2021,250,250,2021-01-04,2021-12-31,100.0,250,0,100.0,Broad full-year representation,Olympia Capital Holdings,Liquid
+OCH,2022,246,246,2022-01-03,2022-12-30,100.0,246,0,100.0,Broad full-year representation,Olympia Capital Holdings,Liquid
+OCH,2023,243,243,2023-01-03,2023-12-29,100.0,243,0,100.0,Broad full-year representation,Olympia Capital Holdings,Liquid
+OCH,2024,249,249,2024-01-02,2024-12-31,100.0,249,0,100.0,Broad full-year representation,Olympia Capital Holdings,Liquid
+OCH,2025,208,208,2025-01-02,2025-10-31,100.0,208,0,100.0,Broad full-year representation,Olympia Capital Holdings,Liquid
+ORCH,2007,248,4,2007-03-12,2007-11-29,1.6129032258064515,185,181,2.1621621621621623,Potential gaps within observed span,Kenya Orchards,Insufficient Data
+ORCH,2008,249,0,,,0.0,0,0,,"No observations in year - investigate listing, suspension, delisting, or source gap",Kenya Orchards,Insufficient Data
+ORCH,2009,247,227,2009-01-04,2009-12-31,91.90283400809717,247,20,91.90283400809717,Broad full-year representation,Kenya Orchards,Insufficient Data
+ORCH,2010,253,253,2010-01-02,2010-12-31,100.0,253,0,100.0,Broad full-year representation,Kenya Orchards,Insufficient Data
+ORCH,2011,250,250,2011-01-02,2011-12-30,100.0,250,0,100.0,Broad full-year representation,Kenya Orchards,Insufficient Data
+ORCH,2012,251,251,2012-01-02,2012-12-31,100.0,251,0,100.0,Broad full-year representation,Kenya Orchards,Insufficient Data
+ORCH,2013,247,247,2013-01-02,2013-12-31,100.0,247,0,100.0,Broad full-year representation,Kenya Orchards,Insufficient Data
+ORCH,2014,251,251,2014-01-02,2014-12-31,100.0,251,0,100.0,Broad full-year representation,Kenya Orchards,Insufficient Data
+ORCH,2015,251,251,2015-01-02,2015-12-31,100.0,251,0,100.0,Broad full-year representation,Kenya Orchards,Insufficient Data
+ORCH,2016,248,248,2016-01-04,2016-12-30,100.0,248,0,100.0,Broad full-year representation,Kenya Orchards,Insufficient Data
+ORCH,2017,242,242,2017-01-03,2017-12-29,100.0,242,0,100.0,Broad full-year representation,Kenya Orchards,Insufficient Data
+ORCH,2018,250,250,2018-01-02,2018-12-31,100.0,250,0,100.0,Broad full-year representation,Kenya Orchards,Insufficient Data
+ORCH,2019,250,250,2019-01-02,2019-12-31,100.0,250,0,100.0,Broad full-year representation,Kenya Orchards,Insufficient Data
+ORCH,2020,252,252,2020-01-02,2020-12-31,100.0,252,0,100.0,Broad full-year representation,Kenya Orchards,Insufficient Data
+ORCH,2021,250,250,2021-01-04,2021-12-31,100.0,250,0,100.0,Broad full-year representation,Kenya Orchards,Insufficient Data
+ORCH,2022,246,246,2022-01-03,2022-12-30,100.0,246,0,100.0,Broad full-year representation,Kenya Orchards,Insufficient Data
+ORCH,2023,243,243,2023-01-03,2023-12-29,100.0,243,0,100.0,Broad full-year representation,Kenya Orchards,Insufficient Data
+ORCH,2024,249,249,2024-01-02,2024-12-31,100.0,249,0,100.0,Broad full-year representation,Kenya Orchards,Insufficient Data
+PAFR,2007,248,211,2007-01-02,2007-12-24,85.08064516129032,248,37,85.08064516129032,Broad full-year representation,Pan Africa Insurance Holdings,Liquid
+PAFR,2008,249,150,2008-01-02,2008-12-30,60.24096385542169,248,98,60.483870967741936,Potential gaps within observed span,Pan Africa Insurance Holdings,Liquid
+PAFR,2009,247,236,2009-01-04,2009-12-31,95.54655870445345,247,11,95.54655870445345,Broad full-year representation,Pan Africa Insurance Holdings,Liquid
+PAFR,2010,253,253,2010-01-02,2010-12-31,100.0,253,0,100.0,Broad full-year representation,Pan Africa Insurance Holdings,Liquid
+PAFR,2011,250,250,2011-01-02,2011-12-30,100.0,250,0,100.0,Broad full-year representation,Pan Africa Insurance Holdings,Liquid
+PAFR,2012,251,251,2012-01-02,2012-12-31,100.0,251,0,100.0,Broad full-year representation,Pan Africa Insurance Holdings,Liquid
+PORT,2007,248,171,2007-01-02,2007-12-24,68.95161290322581,248,77,68.95161290322581,Potential gaps within observed span,E.A.Portland Cement,Insufficient Data
+PORT,2008,249,131,2008-01-02,2008-12-29,52.610441767068274,247,116,53.036437246963565,Potential gaps within observed span,E.A.Portland Cement,Insufficient Data
+PORT,2009,247,235,2009-01-04,2009-12-31,95.1417004048583,247,12,95.1417004048583,Broad full-year representation,E.A.Portland Cement,Insufficient Data
+PORT,2010,253,253,2010-01-02,2010-12-31,100.0,253,0,100.0,Broad full-year representation,E.A.Portland Cement,Insufficient Data
+PORT,2011,250,250,2011-01-02,2011-12-30,100.0,250,0,100.0,Broad full-year representation,E.A.Portland Cement,Insufficient Data
+PORT,2012,251,251,2012-01-02,2012-12-31,100.0,251,0,100.0,Broad full-year representation,E.A.Portland Cement,Insufficient Data
+PORT,2013,247,247,2013-01-02,2013-12-31,100.0,247,0,100.0,Broad full-year representation,E.A.Portland Cement,Insufficient Data
+PORT,2014,251,251,2014-01-02,2014-12-31,100.0,251,0,100.0,Broad full-year representation,E.A.Portland Cement,Insufficient Data
+PORT,2015,251,251,2015-01-02,2015-12-31,100.0,251,0,100.0,Broad full-year representation,E.A.Portland Cement,Insufficient Data
+PORT,2016,248,248,2016-01-04,2016-12-30,100.0,248,0,100.0,Broad full-year representation,E.A.Portland Cement,Insufficient Data
+PORT,2017,242,242,2017-01-03,2017-12-29,100.0,242,0,100.0,Broad full-year representation,E.A.Portland Cement,Insufficient Data
+PORT,2018,250,250,2018-01-02,2018-12-31,100.0,250,0,100.0,Broad full-year representation,E.A.Portland Cement,Insufficient Data
+PORT,2019,250,250,2019-01-02,2019-12-31,100.0,250,0,100.0,Broad full-year representation,E.A.Portland Cement,Insufficient Data
+PORT,2020,252,252,2020-01-02,2020-12-31,100.0,252,0,100.0,Broad full-year representation,E.A.Portland Cement,Insufficient Data
+PORT,2021,250,250,2021-01-04,2021-12-31,100.0,250,0,100.0,Broad full-year representation,E.A.Portland Cement,Insufficient Data
+PORT,2022,246,246,2022-01-03,2022-12-30,100.0,246,0,100.0,Broad full-year representation,E.A.Portland Cement,Insufficient Data
+PORT,2023,243,243,2023-01-03,2023-12-29,100.0,243,0,100.0,Broad full-year representation,E.A.Portland Cement,Insufficient Data
+PORT,2024,249,249,2024-01-02,2024-12-31,100.0,249,0,100.0,Broad full-year representation,E.A.Portland Cement,Insufficient Data
+PORT,2025,208,208,2025-01-02,2025-10-31,100.0,208,0,100.0,Broad full-year representation,E.A.Portland Cement,Insufficient Data
+REA,2007,248,248,2007-01-02,2007-12-24,100.0,248,0,100.0,Broad full-year representation,Rea Vipingo Plantations,Liquid
+REA,2008,249,234,2008-01-02,2008-12-31,93.97590361445783,249,15,93.97590361445783,Broad full-year representation,Rea Vipingo Plantations,Liquid
+REA,2009,247,244,2009-01-04,2009-12-31,98.78542510121457,247,3,98.78542510121457,Broad full-year representation,Rea Vipingo Plantations,Liquid
+REA,2010,253,253,2010-01-02,2010-12-31,100.0,253,0,100.0,Broad full-year representation,Rea Vipingo Plantations,Liquid
+REA,2011,250,250,2011-01-02,2011-12-30,100.0,250,0,100.0,Broad full-year representation,Rea Vipingo Plantations,Liquid
+REA,2012,251,251,2012-01-02,2012-12-31,100.0,251,0,100.0,Broad full-year representation,Rea Vipingo Plantations,Liquid
+SASN,2007,248,248,2007-01-02,2007-12-24,100.0,248,0,100.0,Broad full-year representation,Sasini Tea and Coffee,Liquid
+SASN,2008,249,248,2008-01-02,2008-12-31,99.59839357429718,249,1,99.59839357429718,Broad full-year representation,Sasini Tea and Coffee,Liquid
+SASN,2009,247,247,2009-01-04,2009-12-31,100.0,247,0,100.0,Broad full-year representation,Sasini Tea and Coffee,Liquid
+SASN,2010,253,253,2010-01-02,2010-12-31,100.0,253,0,100.0,Broad full-year representation,Sasini Tea and Coffee,Liquid
+SASN,2011,250,250,2011-01-02,2011-12-30,100.0,250,0,100.0,Broad full-year representation,Sasini Tea and Coffee,Liquid
+SASN,2012,251,251,2012-01-02,2012-12-31,100.0,251,0,100.0,Broad full-year representation,Sasini Tea and Coffee,Liquid
+SASN,2013,247,247,2013-01-02,2013-12-31,100.0,247,0,100.0,Broad full-year representation,Sasini Tea and Coffee,Liquid
+SASN,2014,251,251,2014-01-02,2014-12-31,100.0,251,0,100.0,Broad full-year representation,Sasini Tea and Coffee,Liquid
+SASN,2015,251,251,2015-01-02,2015-12-31,100.0,251,0,100.0,Broad full-year representation,Sasini Tea and Coffee,Liquid
+SASN,2016,248,248,2016-01-04,2016-12-30,100.0,248,0,100.0,Broad full-year representation,Sasini Tea and Coffee,Liquid
+SASN,2017,242,242,2017-01-03,2017-12-29,100.0,242,0,100.0,Broad full-year representation,Sasini Tea and Coffee,Liquid
+SASN,2018,250,250,2018-01-02,2018-12-31,100.0,250,0,100.0,Broad full-year representation,Sasini Tea and Coffee,Liquid
+SASN,2019,250,250,2019-01-02,2019-12-31,100.0,250,0,100.0,Broad full-year representation,Sasini Tea and Coffee,Liquid
+SASN,2020,252,252,2020-01-02,2020-12-31,100.0,252,0,100.0,Broad full-year representation,Sasini Tea and Coffee,Liquid
+SASN,2021,250,250,2021-01-04,2021-12-31,100.0,250,0,100.0,Broad full-year representation,Sasini Tea and Coffee,Liquid
+SASN,2022,246,246,2022-01-03,2022-12-30,100.0,246,0,100.0,Broad full-year representation,Sasini Tea and Coffee,Liquid
+SASN,2023,243,243,2023-01-03,2023-12-29,100.0,243,0,100.0,Broad full-year representation,Sasini Tea and Coffee,Liquid
+SASN,2024,249,249,2024-01-02,2024-12-31,100.0,249,0,100.0,Broad full-year representation,Sasini Tea and Coffee,Liquid
+SASN,2025,208,208,2025-01-02,2025-10-31,100.0,208,0,100.0,Broad full-year representation,Sasini Tea and Coffee,Liquid
+SBIC,2013,247,247,2013-01-02,2013-12-31,100.0,247,0,100.0,Broad full-year representation,Stanbic Holdings Plc,Liquid
+SBIC,2014,251,251,2014-01-02,2014-12-31,100.0,251,0,100.0,Broad full-year representation,Stanbic Holdings Plc,Liquid
+SBIC,2015,251,251,2015-01-02,2015-12-31,100.0,251,0,100.0,Broad full-year representation,Stanbic Holdings Plc,Liquid
+SBIC,2016,248,248,2016-01-04,2016-12-30,100.0,248,0,100.0,Broad full-year representation,Stanbic Holdings Plc,Liquid
+SBIC,2017,242,242,2017-01-03,2017-12-29,100.0,242,0,100.0,Broad full-year representation,Stanbic Holdings Plc,Liquid
+SBIC,2018,250,250,2018-01-02,2018-12-31,100.0,250,0,100.0,Broad full-year representation,Stanbic Holdings Plc,Liquid
+SBIC,2019,250,250,2019-01-02,2019-12-31,100.0,250,0,100.0,Broad full-year representation,Stanbic Holdings Plc,Liquid
+SBIC,2020,252,252,2020-01-02,2020-12-31,100.0,252,0,100.0,Broad full-year representation,Stanbic Holdings Plc,Liquid
+SBIC,2021,250,250,2021-01-04,2021-12-31,100.0,250,0,100.0,Broad full-year representation,Stanbic Holdings Plc,Liquid
+SBIC,2022,246,246,2022-01-03,2022-12-30,100.0,246,0,100.0,Broad full-year representation,Stanbic Holdings Plc,Liquid
+SBIC,2023,243,243,2023-01-03,2023-12-29,100.0,243,0,100.0,Broad full-year representation,Stanbic Holdings Plc,Liquid
+SBIC,2024,249,249,2024-01-02,2024-12-31,100.0,249,0,100.0,Broad full-year representation,Stanbic Holdings Plc,Liquid
+SBIC,2025,208,208,2025-01-02,2025-10-31,100.0,208,0,100.0,Broad full-year representation,Stanbic Holdings Plc,Liquid
+SCAN,2007,248,248,2007-01-02,2007-12-24,100.0,248,0,100.0,Broad full-year representation,ScanGroup,Liquid
+SCAN,2008,249,248,2008-01-02,2008-12-31,99.59839357429718,249,1,99.59839357429718,Broad full-year representation,ScanGroup,Liquid
+SCAN,2009,247,247,2009-01-04,2009-12-31,100.0,247,0,100.0,Broad full-year representation,ScanGroup,Liquid
+SCAN,2010,253,253,2010-01-02,2010-12-31,100.0,253,0,100.0,Broad full-year representation,ScanGroup,Liquid
+SCAN,2011,250,250,2011-01-02,2011-12-30,100.0,250,0,100.0,Broad full-year representation,ScanGroup,Liquid
+SCAN,2012,251,251,2012-01-02,2012-12-31,100.0,251,0,100.0,Broad full-year representation,ScanGroup,Liquid
+SCAN,2013,247,247,2013-01-02,2013-12-31,100.0,247,0,100.0,Broad full-year representation,ScanGroup,Liquid
+SCAN,2014,251,251,2014-01-02,2014-12-31,100.0,251,0,100.0,Broad full-year representation,ScanGroup,Liquid
+SCAN,2015,251,251,2015-01-02,2015-12-31,100.0,251,0,100.0,Broad full-year representation,ScanGroup,Liquid
+SCAN,2016,248,248,2016-01-04,2016-12-30,100.0,248,0,100.0,Broad full-year representation,ScanGroup,Liquid
+SCAN,2017,242,242,2017-01-03,2017-12-29,100.0,242,0,100.0,Broad full-year representation,ScanGroup,Liquid
+SCAN,2018,250,250,2018-01-02,2018-12-31,100.0,250,0,100.0,Broad full-year representation,ScanGroup,Liquid
+SCAN,2019,250,250,2019-01-02,2019-12-31,100.0,250,0,100.0,Broad full-year representation,ScanGroup,Liquid
+SCAN,2020,252,252,2020-01-02,2020-12-31,100.0,252,0,100.0,Broad full-year representation,ScanGroup,Liquid
+SCAN,2021,250,250,2021-01-04,2021-12-31,100.0,250,0,100.0,Broad full-year representation,ScanGroup,Liquid
+SCAN,2022,246,246,2022-01-03,2022-12-30,100.0,246,0,100.0,Broad full-year representation,ScanGroup,Liquid
+SCAN,2023,243,243,2023-01-03,2023-12-29,100.0,243,0,100.0,Broad full-year representation,ScanGroup,Liquid
+SCAN,2024,249,249,2024-01-02,2024-12-31,100.0,249,0,100.0,Broad full-year representation,ScanGroup,Liquid
+SCAN,2025,208,208,2025-01-02,2025-10-31,100.0,208,0,100.0,Broad full-year representation,ScanGroup,Liquid
+SCBK,2007,248,248,2007-01-02,2007-12-24,100.0,248,0,100.0,Broad full-year representation,Standard Chartered Bank,Liquid
+SCBK,2008,249,248,2008-01-02,2008-12-31,99.59839357429718,249,1,99.59839357429718,Broad full-year representation,Standard Chartered Bank,Liquid
+SCBK,2009,247,247,2009-01-04,2009-12-31,100.0,247,0,100.0,Broad full-year representation,Standard Chartered Bank,Liquid
+SCBK,2010,253,253,2010-01-02,2010-12-31,100.0,253,0,100.0,Broad full-year representation,Standard Chartered Bank,Liquid
+SCBK,2011,250,250,2011-01-02,2011-12-30,100.0,250,0,100.0,Broad full-year representation,Standard Chartered Bank,Liquid
+SCBK,2012,251,251,2012-01-02,2012-12-31,100.0,251,0,100.0,Broad full-year representation,Standard Chartered Bank,Liquid
+SCBK,2013,247,247,2013-01-02,2013-12-31,100.0,247,0,100.0,Broad full-year representation,Standard Chartered Bank,Liquid
+SCBK,2014,251,251,2014-01-02,2014-12-31,100.0,251,0,100.0,Broad full-year representation,Standard Chartered Bank,Liquid
+SCBK,2015,251,251,2015-01-02,2015-12-31,100.0,251,0,100.0,Broad full-year representation,Standard Chartered Bank,Liquid
+SCBK,2016,248,248,2016-01-04,2016-12-30,100.0,248,0,100.0,Broad full-year representation,Standard Chartered Bank,Liquid
+SCBK,2017,242,242,2017-01-03,2017-12-29,100.0,242,0,100.0,Broad full-year representation,Standard Chartered Bank,Liquid
+SCBK,2018,250,250,2018-01-02,2018-12-31,100.0,250,0,100.0,Broad full-year representation,Standard Chartered Bank,Liquid
+SCBK,2019,250,250,2019-01-02,2019-12-31,100.0,250,0,100.0,Broad full-year representation,Standard Chartered Bank,Liquid
+SCBK,2020,252,252,2020-01-02,2020-12-31,100.0,252,0,100.0,Broad full-year representation,Standard Chartered Bank,Liquid
+SCBK,2021,250,250,2021-01-04,2021-12-31,100.0,250,0,100.0,Broad full-year representation,Standard Chartered Bank,Liquid
+SCBK,2022,246,246,2022-01-03,2022-12-30,100.0,246,0,100.0,Broad full-year representation,Standard Chartered Bank,Liquid
+SCBK,2023,243,243,2023-01-03,2023-12-29,100.0,243,0,100.0,Broad full-year representation,Standard Chartered Bank,Liquid
+SCBK,2024,249,249,2024-01-02,2024-12-31,100.0,249,0,100.0,Broad full-year representation,Standard Chartered Bank,Liquid
+SCBK,2025,208,208,2025-01-02,2025-10-31,100.0,208,0,100.0,Broad full-year representation,Standard Chartered Bank,Liquid
+SCOM,2008,249,142,2008-01-07,2008-12-31,57.028112449799195,247,105,57.48987854251012,Potential gaps within observed span,Safaricom,Liquid
+SCOM,2009,247,247,2009-01-04,2009-12-31,100.0,247,0,100.0,Broad full-year representation,Safaricom,Liquid
+SCOM,2010,253,253,2010-01-02,2010-12-31,100.0,253,0,100.0,Broad full-year representation,Safaricom,Liquid
+SCOM,2011,250,250,2011-01-02,2011-12-30,100.0,250,0,100.0,Broad full-year representation,Safaricom,Liquid
+SCOM,2012,251,251,2012-01-02,2012-12-31,100.0,251,0,100.0,Broad full-year representation,Safaricom,Liquid
+SCOM,2013,247,247,2013-01-02,2013-12-31,100.0,247,0,100.0,Broad full-year representation,Safaricom,Liquid
+SCOM,2014,251,251,2014-01-02,2014-12-31,100.0,251,0,100.0,Broad full-year representation,Safaricom,Liquid
+SCOM,2015,251,251,2015-01-02,2015-12-31,100.0,251,0,100.0,Broad full-year representation,Safaricom,Liquid
+SCOM,2016,248,248,2016-01-04,2016-12-30,100.0,248,0,100.0,Broad full-year representation,Safaricom,Liquid
+SCOM,2017,242,242,2017-01-03,2017-12-29,100.0,242,0,100.0,Broad full-year representation,Safaricom,Liquid
+SCOM,2018,250,250,2018-01-02,2018-12-31,100.0,250,0,100.0,Broad full-year representation,Safaricom,Liquid
+SCOM,2019,250,250,2019-01-02,2019-12-31,100.0,250,0,100.0,Broad full-year representation,Safaricom,Liquid
+SCOM,2020,252,252,2020-01-02,2020-12-31,100.0,252,0,100.0,Broad full-year representation,Safaricom,Liquid
+SCOM,2021,250,250,2021-01-04,2021-12-31,100.0,250,0,100.0,Broad full-year representation,Safaricom,Liquid
+SCOM,2022,246,246,2022-01-03,2022-12-30,100.0,246,0,100.0,Broad full-year representation,Safaricom,Liquid
+SCOM,2023,243,243,2023-01-03,2023-12-29,100.0,243,0,100.0,Broad full-year representation,Safaricom,Liquid
+SCOM,2024,249,249,2024-01-02,2024-12-31,100.0,249,0,100.0,Broad full-year representation,Safaricom,Liquid
+SCOM,2025,208,208,2025-01-02,2025-10-31,100.0,208,0,100.0,Broad full-year representation,Safaricom,Liquid
+SGL,2007,248,245,2007-01-02,2007-12-24,98.79032258064517,248,3,98.79032258064517,Broad full-year representation,Standard Group,Insufficient Data
+SGL,2008,249,238,2008-01-02,2008-12-31,95.58232931726907,249,11,95.58232931726907,Broad full-year representation,Standard Group,Insufficient Data
+SGL,2009,247,243,2009-01-04,2009-12-31,98.38056680161942,247,4,98.38056680161942,Broad full-year representation,Standard Group,Insufficient Data
+SGL,2010,253,253,2010-01-02,2010-12-31,100.0,253,0,100.0,Broad full-year representation,Standard Group,Insufficient Data
+SGL,2011,250,250,2011-01-02,2011-12-30,100.0,250,0,100.0,Broad full-year representation,Standard Group,Insufficient Data
+SGL,2012,251,251,2012-01-02,2012-12-31,100.0,251,0,100.0,Broad full-year representation,Standard Group,Insufficient Data
+SGL,2013,247,247,2013-01-02,2013-12-31,100.0,247,0,100.0,Broad full-year representation,Standard Group,Insufficient Data
+SGL,2014,251,251,2014-01-02,2014-12-31,100.0,251,0,100.0,Broad full-year representation,Standard Group,Insufficient Data
+SGL,2015,251,251,2015-01-02,2015-12-31,100.0,251,0,100.0,Broad full-year representation,Standard Group,Insufficient Data
+SGL,2016,248,248,2016-01-04,2016-12-30,100.0,248,0,100.0,Broad full-year representation,Standard Group,Insufficient Data
+SGL,2017,242,242,2017-01-03,2017-12-29,100.0,242,0,100.0,Broad full-year representation,Standard Group,Insufficient Data
+SGL,2018,250,250,2018-01-02,2018-12-31,100.0,250,0,100.0,Broad full-year representation,Standard Group,Insufficient Data
+SGL,2019,250,250,2019-01-02,2019-12-31,100.0,250,0,100.0,Broad full-year representation,Standard Group,Insufficient Data
+SGL,2020,252,252,2020-01-02,2020-12-31,100.0,252,0,100.0,Broad full-year representation,Standard Group,Insufficient Data
+SGL,2021,250,250,2021-01-04,2021-12-31,100.0,250,0,100.0,Broad full-year representation,Standard Group,Insufficient Data
+SGL,2022,246,246,2022-01-03,2022-12-30,100.0,246,0,100.0,Broad full-year representation,Standard Group,Insufficient Data
+SGL,2023,243,243,2023-01-03,2023-12-29,100.0,243,0,100.0,Broad full-year representation,Standard Group,Insufficient Data
+SGL,2024,249,249,2024-01-02,2024-12-31,100.0,249,0,100.0,Broad full-year representation,Standard Group,Insufficient Data
+SGL,2025,208,208,2025-01-02,2025-10-31,100.0,208,0,100.0,Broad full-year representation,Standard Group,Insufficient Data
+SKL,2025,208,69,2025-07-24,2025-10-31,33.17307692307692,69,0,100.0,Partial-year history with good within-span coverage,Shri Krishana Overseas Plc,Insufficient Data
+SLAM,2013,247,247,2013-01-02,2013-12-31,100.0,247,0,100.0,Broad full-year representation,Sanlam Kenya Plc,Insufficient Data
+SLAM,2014,251,251,2014-01-02,2014-12-31,100.0,251,0,100.0,Broad full-year representation,Sanlam Kenya Plc,Insufficient Data
+SLAM,2015,251,251,2015-01-02,2015-12-31,100.0,251,0,100.0,Broad full-year representation,Sanlam Kenya Plc,Insufficient Data
+SLAM,2016,248,248,2016-01-04,2016-12-30,100.0,248,0,100.0,Broad full-year representation,Sanlam Kenya Plc,Insufficient Data
+SLAM,2017,242,242,2017-01-03,2017-12-29,100.0,242,0,100.0,Broad full-year representation,Sanlam Kenya Plc,Insufficient Data
+SLAM,2018,250,250,2018-01-02,2018-12-31,100.0,250,0,100.0,Broad full-year representation,Sanlam Kenya Plc,Insufficient Data
+SLAM,2019,250,250,2019-01-02,2019-12-31,100.0,250,0,100.0,Broad full-year representation,Sanlam Kenya Plc,Insufficient Data
+SLAM,2020,252,252,2020-01-02,2020-12-31,100.0,252,0,100.0,Broad full-year representation,Sanlam Kenya Plc,Insufficient Data
+SLAM,2021,250,250,2021-01-04,2021-12-31,100.0,250,0,100.0,Broad full-year representation,Sanlam Kenya Plc,Insufficient Data
+SLAM,2022,246,246,2022-01-03,2022-12-30,100.0,246,0,100.0,Broad full-year representation,Sanlam Kenya Plc,Insufficient Data
+SLAM,2023,243,243,2023-01-03,2023-12-29,100.0,243,0,100.0,Broad full-year representation,Sanlam Kenya Plc,Insufficient Data
+SLAM,2024,249,249,2024-01-02,2024-12-31,100.0,249,0,100.0,Broad full-year representation,Sanlam Kenya Plc,Insufficient Data
+SLAM,2025,208,208,2025-01-02,2025-10-31,100.0,208,0,100.0,Broad full-year representation,Sanlam Kenya Plc,Insufficient Data
+SMER,2013,247,247,2013-01-02,2013-12-31,100.0,247,0,100.0,Broad full-year representation,Sameer Africa Plc,Liquid
+SMER,2014,251,251,2014-01-02,2014-12-31,100.0,251,0,100.0,Broad full-year representation,Sameer Africa Plc,Liquid
+SMER,2015,251,251,2015-01-02,2015-12-31,100.0,251,0,100.0,Broad full-year representation,Sameer Africa Plc,Liquid
+SMER,2016,248,248,2016-01-04,2016-12-30,100.0,248,0,100.0,Broad full-year representation,Sameer Africa Plc,Liquid
+SMER,2017,242,242,2017-01-03,2017-12-29,100.0,242,0,100.0,Broad full-year representation,Sameer Africa Plc,Liquid
+SMER,2018,250,250,2018-01-02,2018-12-31,100.0,250,0,100.0,Broad full-year representation,Sameer Africa Plc,Liquid
+SMER,2019,250,250,2019-01-02,2019-12-31,100.0,250,0,100.0,Broad full-year representation,Sameer Africa Plc,Liquid
+SMER,2020,252,252,2020-01-02,2020-12-31,100.0,252,0,100.0,Broad full-year representation,Sameer Africa Plc,Liquid
+SMER,2021,250,250,2021-01-04,2021-12-31,100.0,250,0,100.0,Broad full-year representation,Sameer Africa Plc,Liquid
+SMER,2022,246,246,2022-01-03,2022-12-30,100.0,246,0,100.0,Broad full-year representation,Sameer Africa Plc,Liquid
+SMER,2023,243,243,2023-01-03,2023-12-29,100.0,243,0,100.0,Broad full-year representation,Sameer Africa Plc,Liquid
+SMER,2024,249,249,2024-01-02,2024-12-31,100.0,249,0,100.0,Broad full-year representation,Sameer Africa Plc,Liquid
+SMER,2025,208,208,2025-01-02,2025-10-31,100.0,208,0,100.0,Broad full-year representation,Sameer Africa Plc,Liquid
+TCL,2011,250,117,2011-01-08,2011-12-30,46.800000000000004,246,129,47.5609756097561,Potential gaps within observed span,Trans-Century,Liquid
+TCL,2012,251,251,2012-01-02,2012-12-31,100.0,251,0,100.0,Broad full-year representation,Trans-Century,Liquid
+TCL,2013,247,247,2013-01-02,2013-12-31,100.0,247,0,100.0,Broad full-year representation,Trans-Century,Liquid
+TCL,2014,251,251,2014-01-02,2014-12-31,100.0,251,0,100.0,Broad full-year representation,Trans-Century,Liquid
+TCL,2015,251,251,2015-01-02,2015-12-31,100.0,251,0,100.0,Broad full-year representation,Trans-Century,Liquid
+TCL,2016,248,248,2016-01-04,2016-12-30,100.0,248,0,100.0,Broad full-year representation,Trans-Century,Liquid
+TCL,2017,242,242,2017-01-03,2017-12-29,100.0,242,0,100.0,Broad full-year representation,Trans-Century,Liquid
+TCL,2018,250,250,2018-01-02,2018-12-31,100.0,250,0,100.0,Broad full-year representation,Trans-Century,Liquid
+TCL,2019,250,250,2019-01-02,2019-12-31,100.0,250,0,100.0,Broad full-year representation,Trans-Century,Liquid
+TCL,2020,252,252,2020-01-02,2020-12-31,100.0,252,0,100.0,Broad full-year representation,Trans-Century,Liquid
+TCL,2021,250,250,2021-01-04,2021-12-31,100.0,250,0,100.0,Broad full-year representation,Trans-Century,Liquid
+TCL,2022,246,246,2022-01-03,2022-12-30,100.0,246,0,100.0,Broad full-year representation,Trans-Century,Liquid
+TCL,2023,243,243,2023-01-03,2023-12-29,100.0,243,0,100.0,Broad full-year representation,Trans-Century,Liquid
+TCL,2024,249,249,2024-01-02,2024-12-31,100.0,249,0,100.0,Broad full-year representation,Trans-Century,Liquid
+TCL,2025,208,208,2025-01-02,2025-10-31,100.0,208,0,100.0,Broad full-year representation,Trans-Century,Liquid
+TOTL,2007,248,247,2007-01-02,2007-12-24,99.59677419354838,248,1,99.59677419354838,Broad full-year representation,Total Kenya,Liquid
+TOTL,2008,249,246,2008-01-02,2008-12-31,98.79518072289156,249,3,98.79518072289156,Broad full-year representation,Total Kenya,Liquid
+TOTL,2009,247,247,2009-01-04,2009-12-31,100.0,247,0,100.0,Broad full-year representation,Total Kenya,Liquid
+TOTL,2010,253,253,2010-01-02,2010-12-31,100.0,253,0,100.0,Broad full-year representation,Total Kenya,Liquid
+TOTL,2011,250,250,2011-01-02,2011-12-30,100.0,250,0,100.0,Broad full-year representation,Total Kenya,Liquid
+TOTL,2012,251,251,2012-01-02,2012-12-31,100.0,251,0,100.0,Broad full-year representation,Total Kenya,Liquid
+TOTL,2013,247,247,2013-01-02,2013-12-31,100.0,247,0,100.0,Broad full-year representation,Total Kenya,Liquid
+TOTL,2014,251,251,2014-01-02,2014-12-31,100.0,251,0,100.0,Broad full-year representation,Total Kenya,Liquid
+TOTL,2015,251,251,2015-01-02,2015-12-31,100.0,251,0,100.0,Broad full-year representation,Total Kenya,Liquid
+TOTL,2016,248,248,2016-01-04,2016-12-30,100.0,248,0,100.0,Broad full-year representation,Total Kenya,Liquid
+TOTL,2017,242,242,2017-01-03,2017-12-29,100.0,242,0,100.0,Broad full-year representation,Total Kenya,Liquid
+TOTL,2018,250,250,2018-01-02,2018-12-31,100.0,250,0,100.0,Broad full-year representation,Total Kenya,Liquid
+TOTL,2019,250,250,2019-01-02,2019-12-31,100.0,250,0,100.0,Broad full-year representation,Total Kenya,Liquid
+TOTL,2020,252,252,2020-01-02,2020-12-31,100.0,252,0,100.0,Broad full-year representation,Total Kenya,Liquid
+TOTL,2021,250,250,2021-01-04,2021-12-31,100.0,250,0,100.0,Broad full-year representation,Total Kenya,Liquid
+TOTL,2022,246,246,2022-01-03,2022-12-30,100.0,246,0,100.0,Broad full-year representation,Total Kenya,Liquid
+TOTL,2023,243,243,2023-01-03,2023-12-29,100.0,243,0,100.0,Broad full-year representation,Total Kenya,Liquid
+TOTL,2024,249,249,2024-01-02,2024-12-31,100.0,249,0,100.0,Broad full-year representation,Total Kenya,Liquid
+TOTL,2025,208,208,2025-01-02,2025-10-31,100.0,208,0,100.0,Broad full-year representation,Total Kenya,Liquid
+TPSE,2007,248,248,2007-01-02,2007-12-24,100.0,248,0,100.0,Broad full-year representation,TPS Eastern Africa (Serena),Liquid
+TPSE,2008,249,245,2008-01-02,2008-12-31,98.39357429718876,249,4,98.39357429718876,Broad full-year representation,TPS Eastern Africa (Serena),Liquid
+TPSE,2009,247,246,2009-01-04,2009-12-31,99.59514170040485,247,1,99.59514170040485,Broad full-year representation,TPS Eastern Africa (Serena),Liquid
+TPSE,2010,253,253,2010-01-02,2010-12-31,100.0,253,0,100.0,Broad full-year representation,TPS Eastern Africa (Serena),Liquid
+TPSE,2011,250,250,2011-01-02,2011-12-30,100.0,250,0,100.0,Broad full-year representation,TPS Eastern Africa (Serena),Liquid
+TPSE,2012,251,251,2012-01-02,2012-12-31,100.0,251,0,100.0,Broad full-year representation,TPS Eastern Africa (Serena),Liquid
+TPSE,2013,247,247,2013-01-02,2013-12-31,100.0,247,0,100.0,Broad full-year representation,TPS Eastern Africa (Serena),Liquid
+TPSE,2014,251,251,2014-01-02,2014-12-31,100.0,251,0,100.0,Broad full-year representation,TPS Eastern Africa (Serena),Liquid
+TPSE,2015,251,251,2015-01-02,2015-12-31,100.0,251,0,100.0,Broad full-year representation,TPS Eastern Africa (Serena),Liquid
+TPSE,2016,248,248,2016-01-04,2016-12-30,100.0,248,0,100.0,Broad full-year representation,TPS Eastern Africa (Serena),Liquid
+TPSE,2017,242,242,2017-01-03,2017-12-29,100.0,242,0,100.0,Broad full-year representation,TPS Eastern Africa (Serena),Liquid
+TPSE,2018,250,250,2018-01-02,2018-12-31,100.0,250,0,100.0,Broad full-year representation,TPS Eastern Africa (Serena),Liquid
+TPSE,2019,250,250,2019-01-02,2019-12-31,100.0,250,0,100.0,Broad full-year representation,TPS Eastern Africa (Serena),Liquid
+TPSE,2020,252,252,2020-01-02,2020-12-31,100.0,252,0,100.0,Broad full-year representation,TPS Eastern Africa (Serena),Liquid
+TPSE,2021,250,250,2021-01-04,2021-12-31,100.0,250,0,100.0,Broad full-year representation,TPS Eastern Africa (Serena),Liquid
+TPSE,2022,246,246,2022-01-03,2022-12-30,100.0,246,0,100.0,Broad full-year representation,TPS Eastern Africa (Serena),Liquid
+TPSE,2023,243,243,2023-01-03,2023-12-29,100.0,243,0,100.0,Broad full-year representation,TPS Eastern Africa (Serena),Liquid
+TPSE,2024,249,249,2024-01-02,2024-12-31,100.0,249,0,100.0,Broad full-year representation,TPS Eastern Africa (Serena),Liquid
+TPSE,2025,208,208,2025-01-02,2025-10-31,100.0,208,0,100.0,Broad full-year representation,TPS Eastern Africa (Serena),Liquid
+UCHM,2009,247,227,2009-01-04,2009-12-31,91.90283400809717,247,20,91.90283400809717,Broad full-year representation,Uchumi Supermarket,Liquid
+UCHM,2010,253,253,2010-01-02,2010-12-31,100.0,253,0,100.0,Broad full-year representation,Uchumi Supermarket,Liquid
+UCHM,2011,250,250,2011-01-02,2011-12-30,100.0,250,0,100.0,Broad full-year representation,Uchumi Supermarket,Liquid
+UCHM,2012,251,251,2012-01-02,2012-12-31,100.0,251,0,100.0,Broad full-year representation,Uchumi Supermarket,Liquid
+UCHM,2013,247,247,2013-01-02,2013-12-31,100.0,247,0,100.0,Broad full-year representation,Uchumi Supermarket,Liquid
+UCHM,2014,251,251,2014-01-02,2014-12-31,100.0,251,0,100.0,Broad full-year representation,Uchumi Supermarket,Liquid
+UCHM,2015,251,251,2015-01-02,2015-12-31,100.0,251,0,100.0,Broad full-year representation,Uchumi Supermarket,Liquid
+UCHM,2016,248,248,2016-01-04,2016-12-30,100.0,248,0,100.0,Broad full-year representation,Uchumi Supermarket,Liquid
+UCHM,2017,242,242,2017-01-03,2017-12-29,100.0,242,0,100.0,Broad full-year representation,Uchumi Supermarket,Liquid
+UCHM,2018,250,250,2018-01-02,2018-12-31,100.0,250,0,100.0,Broad full-year representation,Uchumi Supermarket,Liquid
+UCHM,2019,250,250,2019-01-02,2019-12-31,100.0,250,0,100.0,Broad full-year representation,Uchumi Supermarket,Liquid
+UCHM,2020,252,252,2020-01-02,2020-12-31,100.0,252,0,100.0,Broad full-year representation,Uchumi Supermarket,Liquid
+UCHM,2021,250,250,2021-01-04,2021-12-31,100.0,250,0,100.0,Broad full-year representation,Uchumi Supermarket,Liquid
+UCHM,2022,246,246,2022-01-03,2022-12-30,100.0,246,0,100.0,Broad full-year representation,Uchumi Supermarket,Liquid
+UCHM,2023,243,243,2023-01-03,2023-12-29,100.0,243,0,100.0,Broad full-year representation,Uchumi Supermarket,Liquid
+UCHM,2024,249,249,2024-01-02,2024-12-31,100.0,249,0,100.0,Broad full-year representation,Uchumi Supermarket,Liquid
+UCHM,2025,208,208,2025-01-02,2025-10-31,100.0,208,0,100.0,Broad full-year representation,Uchumi Supermarket,Liquid
+UMME,2013,247,102,2013-07-31,2013-12-31,41.29554655870445,102,0,100.0,Partial-year history with good within-span coverage,Umeme Ltd,Insufficient Data
+UMME,2014,251,251,2014-01-02,2014-12-31,100.0,251,0,100.0,Broad full-year representation,Umeme Ltd,Insufficient Data
+UMME,2015,251,251,2015-01-02,2015-12-31,100.0,251,0,100.0,Broad full-year representation,Umeme Ltd,Insufficient Data
+UMME,2016,248,248,2016-01-04,2016-12-30,100.0,248,0,100.0,Broad full-year representation,Umeme Ltd,Insufficient Data
+UMME,2017,242,242,2017-01-03,2017-12-29,100.0,242,0,100.0,Broad full-year representation,Umeme Ltd,Insufficient Data
+UMME,2018,250,250,2018-01-02,2018-12-31,100.0,250,0,100.0,Broad full-year representation,Umeme Ltd,Insufficient Data
+UMME,2019,250,250,2019-01-02,2019-12-31,100.0,250,0,100.0,Broad full-year representation,Umeme Ltd,Insufficient Data
+UMME,2020,252,252,2020-01-02,2020-12-31,100.0,252,0,100.0,Broad full-year representation,Umeme Ltd,Insufficient Data
+UMME,2021,250,250,2021-01-04,2021-12-31,100.0,250,0,100.0,Broad full-year representation,Umeme Ltd,Insufficient Data
+UMME,2022,246,246,2022-01-03,2022-12-30,100.0,246,0,100.0,Broad full-year representation,Umeme Ltd,Insufficient Data
+UMME,2023,243,243,2023-01-03,2023-12-29,100.0,243,0,100.0,Broad full-year representation,Umeme Ltd,Insufficient Data
+UMME,2024,249,249,2024-01-02,2024-12-31,100.0,249,0,100.0,Broad full-year representation,Umeme Ltd,Insufficient Data
+UMME,2025,208,208,2025-01-02,2025-10-31,100.0,208,0,100.0,Broad full-year representation,Umeme Ltd,Insufficient Data
+UNGA,2007,248,243,2007-01-02,2007-12-24,97.98387096774194,248,5,97.98387096774194,Broad full-year representation,Unga Group,Insufficient Data
+UNGA,2008,249,244,2008-01-02,2008-12-31,97.99196787148594,249,5,97.99196787148594,Broad full-year representation,Unga Group,Insufficient Data
+UNGA,2009,247,247,2009-01-04,2009-12-31,100.0,247,0,100.0,Broad full-year representation,Unga Group,Insufficient Data
+UNGA,2010,253,253,2010-01-02,2010-12-31,100.0,253,0,100.0,Broad full-year representation,Unga Group,Insufficient Data
+UNGA,2011,250,250,2011-01-02,2011-12-30,100.0,250,0,100.0,Broad full-year representation,Unga Group,Insufficient Data
+UNGA,2012,251,251,2012-01-02,2012-12-31,100.0,251,0,100.0,Broad full-year representation,Unga Group,Insufficient Data
+UNGA,2013,247,247,2013-01-02,2013-12-31,100.0,247,0,100.0,Broad full-year representation,Unga Group,Insufficient Data
+UNGA,2014,251,251,2014-01-02,2014-12-31,100.0,251,0,100.0,Broad full-year representation,Unga Group,Insufficient Data
+UNGA,2015,251,251,2015-01-02,2015-12-31,100.0,251,0,100.0,Broad full-year representation,Unga Group,Insufficient Data
+UNGA,2016,248,248,2016-01-04,2016-12-30,100.0,248,0,100.0,Broad full-year representation,Unga Group,Insufficient Data
+UNGA,2017,242,242,2017-01-03,2017-12-29,100.0,242,0,100.0,Broad full-year representation,Unga Group,Insufficient Data
+UNGA,2018,250,250,2018-01-02,2018-12-31,100.0,250,0,100.0,Broad full-year representation,Unga Group,Insufficient Data
+UNGA,2019,250,250,2019-01-02,2019-12-31,100.0,250,0,100.0,Broad full-year representation,Unga Group,Insufficient Data
+UNGA,2020,252,252,2020-01-02,2020-12-31,100.0,252,0,100.0,Broad full-year representation,Unga Group,Insufficient Data
+UNGA,2021,250,250,2021-01-04,2021-12-31,100.0,250,0,100.0,Broad full-year representation,Unga Group,Insufficient Data
+UNGA,2022,246,246,2022-01-03,2022-12-30,100.0,246,0,100.0,Broad full-year representation,Unga Group,Insufficient Data
+UNGA,2023,243,243,2023-01-03,2023-12-29,100.0,243,0,100.0,Broad full-year representation,Unga Group,Insufficient Data
+UNGA,2024,249,249,2024-01-02,2024-12-31,100.0,249,0,100.0,Broad full-year representation,Unga Group,Insufficient Data
+UNGA,2025,208,208,2025-01-02,2025-10-31,100.0,208,0,100.0,Broad full-year representation,Unga Group,Insufficient Data
+UTK,2007,248,171,2007-01-02,2007-12-24,68.95161290322581,248,77,68.95161290322581,Potential gaps within observed span,Unilever Tea Kenya,Illiquid
+UTK,2008,249,70,2008-01-04,2008-12-06,28.11244979919679,234,164,29.914529914529915,Potential gaps within observed span,Unilever Tea Kenya,Illiquid
+UTK,2009,247,227,2009-01-04,2009-12-31,91.90283400809717,247,20,91.90283400809717,Broad full-year representation,Unilever Tea Kenya,Illiquid
+UTK,2010,253,253,2010-01-02,2010-12-31,100.0,253,0,100.0,Broad full-year representation,Unilever Tea Kenya,Illiquid
+UTK,2011,250,250,2011-01-02,2011-12-30,100.0,250,0,100.0,Broad full-year representation,Unilever Tea Kenya,Illiquid
+UTK,2012,251,251,2012-01-02,2012-12-31,100.0,251,0,100.0,Broad full-year representation,Unilever Tea Kenya,Illiquid
+WTK,2007,248,153,2007-01-02,2007-12-21,61.693548387096776,247,94,61.943319838056674,Potential gaps within observed span,Williamson Tea Kenya,Liquid
+WTK,2008,249,91,2008-01-02,2008-12-31,36.54618473895582,249,158,36.54618473895582,Potential gaps within observed span,Williamson Tea Kenya,Liquid
+WTK,2009,247,235,2009-01-04,2009-12-31,95.1417004048583,247,12,95.1417004048583,Broad full-year representation,Williamson Tea Kenya,Liquid
+WTK,2010,253,253,2010-01-02,2010-12-31,100.0,253,0,100.0,Broad full-year representation,Williamson Tea Kenya,Liquid
+WTK,2011,250,250,2011-01-02,2011-12-30,100.0,250,0,100.0,Broad full-year representation,Williamson Tea Kenya,Liquid
+WTK,2012,251,251,2012-01-02,2012-12-31,100.0,251,0,100.0,Broad full-year representation,Williamson Tea Kenya,Liquid
+WTK,2013,247,247,2013-01-02,2013-12-31,100.0,247,0,100.0,Broad full-year representation,Williamson Tea Kenya,Liquid
+WTK,2014,251,251,2014-01-02,2014-12-31,100.0,251,0,100.0,Broad full-year representation,Williamson Tea Kenya,Liquid
+WTK,2015,251,251,2015-01-02,2015-12-31,100.0,251,0,100.0,Broad full-year representation,Williamson Tea Kenya,Liquid
+WTK,2016,248,248,2016-01-04,2016-12-30,100.0,248,0,100.0,Broad full-year representation,Williamson Tea Kenya,Liquid
+WTK,2017,242,242,2017-01-03,2017-12-29,100.0,242,0,100.0,Broad full-year representation,Williamson Tea Kenya,Liquid
+WTK,2018,250,250,2018-01-02,2018-12-31,100.0,250,0,100.0,Broad full-year representation,Williamson Tea Kenya,Liquid
+WTK,2019,250,250,2019-01-02,2019-12-31,100.0,250,0,100.0,Broad full-year representation,Williamson Tea Kenya,Liquid
+WTK,2020,252,252,2020-01-02,2020-12-31,100.0,252,0,100.0,Broad full-year representation,Williamson Tea Kenya,Liquid
+WTK,2021,250,250,2021-01-04,2021-12-31,100.0,250,0,100.0,Broad full-year representation,Williamson Tea Kenya,Liquid
+WTK,2022,246,246,2022-01-03,2022-12-30,100.0,246,0,100.0,Broad full-year representation,Williamson Tea Kenya,Liquid
+WTK,2023,243,243,2023-01-03,2023-12-29,100.0,243,0,100.0,Broad full-year representation,Williamson Tea Kenya,Liquid
+WTK,2024,249,249,2024-01-02,2024-12-31,100.0,249,0,100.0,Broad full-year representation,Williamson Tea Kenya,Liquid
+WTK,2025,208,208,2025-01-02,2025-10-31,100.0,208,0,100.0,Broad full-year representation,Williamson Tea Kenya,Liquid
+XPRS,2007,248,246,2007-01-02,2007-12-24,99.19354838709677,248,2,99.19354838709677,Broad full-year representation,Express,Insufficient Data
+XPRS,2008,249,230,2008-01-02,2008-12-31,92.3694779116466,249,19,92.3694779116466,Broad full-year representation,Express,Insufficient Data
+XPRS,2009,247,242,2009-01-04,2009-12-31,97.97570850202429,247,5,97.97570850202429,Broad full-year representation,Express,Insufficient Data
+XPRS,2010,253,253,2010-01-02,2010-12-31,100.0,253,0,100.0,Broad full-year representation,Express,Insufficient Data
+XPRS,2011,250,250,2011-01-02,2011-12-30,100.0,250,0,100.0,Broad full-year representation,Express,Insufficient Data
+XPRS,2012,251,251,2012-01-02,2012-12-31,100.0,251,0,100.0,Broad full-year representation,Express,Insufficient Data
+XPRS,2013,247,247,2013-01-02,2013-12-31,100.0,247,0,100.0,Broad full-year representation,Express,Insufficient Data
+XPRS,2014,251,251,2014-01-02,2014-12-31,100.0,251,0,100.0,Broad full-year representation,Express,Insufficient Data
+XPRS,2015,251,251,2015-01-02,2015-12-31,100.0,251,0,100.0,Broad full-year representation,Express,Insufficient Data
+XPRS,2016,248,248,2016-01-04,2016-12-30,100.0,248,0,100.0,Broad full-year representation,Express,Insufficient Data
+XPRS,2017,242,242,2017-01-03,2017-12-29,100.0,242,0,100.0,Broad full-year representation,Express,Insufficient Data
+XPRS,2018,250,250,2018-01-02,2018-12-31,100.0,250,0,100.0,Broad full-year representation,Express,Insufficient Data
+XPRS,2019,250,250,2019-01-02,2019-12-31,100.0,250,0,100.0,Broad full-year representation,Express,Insufficient Data
+XPRS,2020,252,252,2020-01-02,2020-12-31,100.0,252,0,100.0,Broad full-year representation,Express,Insufficient Data
+XPRS,2021,250,250,2021-01-04,2021-12-31,100.0,250,0,100.0,Broad full-year representation,Express,Insufficient Data
+XPRS,2022,246,246,2022-01-03,2022-12-30,100.0,246,0,100.0,Broad full-year representation,Express,Insufficient Data
+XPRS,2023,243,243,2023-01-03,2023-12-29,100.0,243,0,100.0,Broad full-year representation,Express,Insufficient Data
+XPRS,2024,249,249,2024-01-02,2024-12-31,100.0,249,0,100.0,Broad full-year representation,Express,Insufficient Data
+XPRS,2025,208,208,2025-01-02,2025-10-31,100.0,208,0,100.0,Broad full-year representation,Express,Insufficient Data

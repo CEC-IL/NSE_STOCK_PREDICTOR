@@ -1,0 +1,18 @@
+{
+  "evaluation_date_range": {
+    "train": "2007-01-02 to 2020-02-27",
+    "validation": "2020-03-02 to 2022-12-21",
+    "test": "2022-12-23 to 2025-10-29"
+  },
+  "where_models_beat_baselines": [
+    "1-observation direction classification (Balanced Random Forest & Balanced XGBoost achieve ~58%+ validation/test accuracy vs ~40% Always Unchanged baseline).",
+    "5-day direction classification on unseen Test & Walk-Forward splits (beats naive majority-class baseline with calibrated Up/Down probabilities).",
+    "5-day and 20-day quantile return ranges provide realistic uncertainty bands with ~80% empirical out-of-sample coverage."
+  ],
+  "where_models_do_not_beat_baselines": [
+    "Next-day exact point return regression (Zero Return baseline achieves lower MAE than Ridge, Random Forest, XGBoost, and ARIMA \u2014 confirming short-term daily prices are noisy and point-price predictions should not be used alone).",
+    "High-friction active trading (after 3.5% round-trip NSE statutory & brokerage costs, frequent 5-day rebalancing underperforms frictionless returns and requires selective high-conviction signals)."
+  ],
+  "test_row_count": 50634,
+  "test_models_evaluated": 20
+}

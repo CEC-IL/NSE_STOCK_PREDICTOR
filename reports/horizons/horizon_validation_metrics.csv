@@ -1,0 +1,5 @@
+model,target,validation_rows,accuracy,balanced_accuracy,f1,roc_auc,baseline_majority_accuracy,best_iteration,mae_return_pp,baseline_zero_mae_pp,interval_coverage_80pct,median_interval_width_pp,rmse_vol_pp,baseline_persistence_mae_pp
+XGBoost 5D Direction,direction_5d,48815,0.6553108675612005,0.5628971501977253,0.332089552238806,0.6868149429369058,0.6431629622042405,195,,,,,,
+XGBoost 5D Return Range (Q10-Q90),return_5d_range,48815,,,,,,349,3.1848815074140635,3.196340676546032,0.8402130492676432,11.43939208984375,,
+XGBoost 20D Return Range (Q10-Q90),return_20d_range,47720,,,,,,314,5.95145937033041,5.95424219439287,0.8516764459346186,20.488000869750977,,
+XGBoost 20D Volatility,volatility_20d,47720,,,,,,349,0.7760788140561309,,,,3.1158506203343275,0.8862524781911191

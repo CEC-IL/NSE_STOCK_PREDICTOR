@@ -1,0 +1,9 @@
+﻿fastapi
+uvicorn[standard]
+pydantic-settings
+pandas
+numpy
+joblib
+scikit-learn
+xgboost
+statsmodels

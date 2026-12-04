@@ -1,0 +1,19 @@
+model,actual_class,predicted_class,records
+Logistic Regression,Up,Up,2608
+Logistic Regression,Up,Down,7168
+Logistic Regression,Up,Unchanged,4428
+Logistic Regression,Down,Up,2440
+Logistic Regression,Down,Down,8037
+Logistic Regression,Down,Unchanged,4595
+Logistic Regression,Unchanged,Up,974
+Logistic Regression,Unchanged,Down,3515
+Logistic Regression,Unchanged,Unchanged,15415
+Balanced Logistic Regression,Up,Up,3845
+Balanced Logistic Regression,Up,Down,5403
+Balanced Logistic Regression,Up,Unchanged,4956
+Balanced Logistic Regression,Down,Up,3623
+Balanced Logistic Regression,Down,Down,6265
+Balanced Logistic Regression,Down,Unchanged,5184
+Balanced Logistic Regression,Unchanged,Up,1413
+Balanced Logistic Regression,Unchanged,Down,2530
+Balanced Logistic Regression,Unchanged,Unchanged,15961

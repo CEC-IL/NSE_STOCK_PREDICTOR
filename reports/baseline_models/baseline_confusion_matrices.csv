@@ -1,0 +1,19 @@
+model,actual_class,predicted_class,records
+Most Frequent Class,Up,Up,0
+Most Frequent Class,Up,Down,14204
+Most Frequent Class,Up,Unchanged,0
+Most Frequent Class,Down,Up,0
+Most Frequent Class,Down,Down,15072
+Most Frequent Class,Down,Unchanged,0
+Most Frequent Class,Unchanged,Up,0
+Most Frequent Class,Unchanged,Down,19904
+Most Frequent Class,Unchanged,Unchanged,0
+Always Unchanged,Up,Up,0
+Always Unchanged,Up,Down,0
+Always Unchanged,Up,Unchanged,14204
+Always Unchanged,Down,Up,0
+Always Unchanged,Down,Down,0
+Always Unchanged,Down,Unchanged,15072
+Always Unchanged,Unchanged,Up,0
+Always Unchanged,Unchanged,Down,0
+Always Unchanged,Unchanged,Unchanged,19904
