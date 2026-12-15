@@ -4,14 +4,10 @@ import { formatKES, formatPercent, changeColor } from "@/lib/format";
 import DirectionBadge from "@/components/DirectionBadge";
 
 // The home page: every liquid stock with its price and 5-day signal.
-// It is "async" because it waits for the backend. While it waits,
-// Next.js shows src/app/loading.tsx.
 export default async function HomePage() {
   const stocks = await getStocks();
 
-  // Ask for every stock's forecast AT THE SAME TIME.
-  // Promise.all starts all the requests together and waits for all of
-  // them, which is much faster than asking one by one in a loop.
+  // Ask for every stock's forecast at once
   const predictions = await Promise.all(
     stocks.map((stock) => getPrediction(stock.symbol))
   );
@@ -29,7 +25,7 @@ export default async function HomePage() {
         </p>
       </div>
 
-      {/* Summary boxes: a tinted background and border instead of shadows */}
+      {/* Summary boxes: a tinted background and border */}
       <div className="grid gap-4 sm:grid-cols-3">
         <SummaryBox label="Stocks covered" value={stocks.length} tone="bg-white" />
         <SummaryBox label="Signals pointing up" value={upCount} tone="bg-emerald-50" />
@@ -40,53 +36,52 @@ export default async function HomePage() {
         <p className="text-slate-500">
           No stocks found. Load the data first: <code>python -m app.services.data_loader</code>
         </p>
-      ) : (
-        <div className="overflow-x-auto rounded-xl border border-slate-200 bg-white">
-          <table className="w-full text-sm">
-            <thead className="bg-slate-50 text-left text-slate-600">
-              <tr>
-                <th className="px-4 py-3 font-medium">Stock</th>
-                <th className="px-4 py-3 font-medium">Sector</th>
-                <th className="px-4 py-3 text-right font-medium">Price</th>
-                <th className="px-4 py-3 text-right font-medium">Day change</th>
-                <th className="px-4 py-3 font-medium">5-day signal</th>
-                <th className="px-4 py-3 text-right font-medium">Chance up</th>
-              </tr>
-            </thead>
-            <tbody className="divide-y divide-slate-100">
-              {/* stocks and predictions are in the same order, so the
-                  index i links each stock to its forecast */}
-              {stocks.map((stock, i) => {
-                const prediction = predictions[i];
-                return (
-                  <tr key={stock.symbol} className="hover:bg-slate-50">
-                    <td className="px-4 py-3">
-                      <Link href={`/stocks/${stock.symbol}`} className="group">
-                        <span className="font-semibold text-emerald-700 group-hover:underline">
-                          {stock.symbol}
-                        </span>
-                        <span className="block text-xs text-slate-500">{stock.name}</span>
-                      </Link>
-                    </td>
-                    <td className="px-4 py-3 text-slate-600">{stock.sector}</td>
-                    <td className="px-4 py-3 text-right">{formatKES(stock.latest_price)}</td>
-                    <td className={`px-4 py-3 text-right font-medium ${changeColor(stock.change_pct)}`}>
-                      {formatPercent(stock.change_pct)}
-                    </td>
-                    <td className="px-4 py-3">
-                      {/* "?." and "&&" only show the badge if a forecast exists */}
-                      {prediction && <DirectionBadge direction={prediction.prediction_direction} />}
-                    </td>
-                    <td className="px-4 py-3 text-right">
-                      {prediction ? `${prediction.up_probability.toFixed(0)}%` : "—"}
-                    </td>
-                  </tr>
-                );
-              })}
-            </tbody>
-          </table>
-        </div>
-      )}
+        ) : (
+          <div className="overflow-x-auto rounded-xl border border-slate-200 bg-white">
+            <table className="w-full text-sm">
+              <thead className="bg-slate-50 text-left text-slate-600">
+                <tr>
+                  <th className="px-4 py-3 font-medium">Stock</th>
+                  <th className="px-4 py-3 font-medium">Sector</th>
+                  <th className="px-4 py-3 text-right font-medium">Price</th>
+                  <th className="px-4 py-3 text-right font-medium">Day change</th>
+                  <th className="px-4 py-3 font-medium">5-day signal</th>
+                  <th className="px-4 py-3 text-right font-medium">Chance up</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-slate-100">
+                {/* stocks and predictions are in the same order, so the index i links each stock to its forecast */}
+                {stocks.map((stock, i) => {
+                  const prediction = predictions[i];
+                  return (
+                    <tr key={stock.symbol} className="hover:bg-slate-50">
+                      <td className="px-4 py-3">
+                        <Link href={`/stocks/${stock.symbol}`} className="group">
+                          <span className="font-semibold text-emerald-700 group-hover:underline">
+                            {stock.symbol}
+                          </span>
+                          <span className="block text-xs text-slate-500">{stock.name}</span>
+                        </Link>
+                      </td>
+                      <td className="px-4 py-3 text-slate-600">{stock.sector}</td>
+                      <td className="px-4 py-3 text-right">{formatKES(stock.latest_price)}</td>
+                      <td className={`px-4 py-3 text-right font-medium ${changeColor(stock.change_pct)}`}>
+                        {formatPercent(stock.change_pct)}
+                      </td>
+                      <td className="px-4 py-3">
+                        {prediction && <DirectionBadge direction={prediction.prediction_direction} />}
+                      </td>
+                      <td className="px-4 py-3 text-right">
+                        {prediction ? `${prediction.up_probability.toFixed(0)}%` : "—"}
+                      </td>
+                    </tr>
+                  );
+                })}
+              </tbody>
+            </table>
+          </div>
+        )
+      }
     </div>
   );
 }

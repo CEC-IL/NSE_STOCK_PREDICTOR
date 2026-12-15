@@ -1,7 +1,6 @@
 import type { Direction } from "@/lib/types";
 
-// Colours for each forecast direction. Using a lookup object keeps the
-// JSX below short instead of writing three if-statements.
+// Colours for each forecast direction. Using a lookup object keeps the JSX below short instead of writing three if-statements.
 const STYLES: Record<Direction, string> = {
   UP: "bg-emerald-50 text-emerald-800 border-emerald-200",
   DOWN: "bg-red-50 text-red-800 border-red-200",
@@ -14,8 +13,7 @@ const ARROWS: Record<Direction, string> = {
   UNCHANGED: "▬",
 };
 
-// A small coloured label such as "▲ UP".
-// Instead of shadows we use a tinted background + a matching border.
+// A small coloured label.
 export default function DirectionBadge({ direction }: { direction: Direction }) {
   return (
     <span

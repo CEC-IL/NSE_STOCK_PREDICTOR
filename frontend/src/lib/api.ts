@@ -1,5 +1,4 @@
 // Every request to the FastAPI backend goes through here
-// since the browser never talks to FastAPI directly, so CORS is not needed
 
 import type {
   StockSummary,
@@ -8,7 +7,7 @@ import type {
   ModelMetrics,
 } from "@/lib/types";
 
-// Read the backend address from frontend/.env.local, with a fallback
+// Read the backend address from frontend
 const API_URL = process.env.API_URL ?? "http://127.0.0.1:8000/api/v1";
 
 // One shared helper for all GET requests.
